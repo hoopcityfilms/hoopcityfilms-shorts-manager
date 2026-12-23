@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-23T22:03:23+00:00",
- "generated_at_et": "Dec 23, 2026 5:03 PM ET",
+ "generated_at_utc": "2026-12-23T23:02:28+00:00",
+ "generated_at_et": "Dec 23, 2026 6:02 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,46 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 35,
-  "second": 25
+  "main": 34,
+  "second": 26
  },
  "shorts": [
+  {
+   "id": "xQWlGjRZF9U",
+   "title": "Remember When Darrius Hawkins Was Doing This?",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-23T23:00:20Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/xQWlGjRZF9U",
+   "embed_url": "https://www.youtube.com/embed/xQWlGjRZF9U?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/xQWlGjRZF9U/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/xQWlGjRZF9U/hqdefault.jpg"
+  },
+  {
+   "id": "KbjE_bHd0Bg",
+   "title": "Chase Davis Is Quietly Putting On a Show",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-23T22:30:19Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/KbjE_bHd0Bg",
+   "embed_url": "https://www.youtube.com/embed/KbjE_bHd0Bg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/KbjE_bHd0Bg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KbjE_bHd0Bg/hqdefault.jpg"
+  },
+  {
+   "id": "9OMGAFHbLDQ",
+   "title": "This Kid Is Different… Austin Goosby in High School was amazing to watch‼️",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-23T22:15:22Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/9OMGAFHbLDQ",
+   "embed_url": "https://www.youtube.com/embed/9OMGAFHbLDQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/9OMGAFHbLDQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9OMGAFHbLDQ/hqdefault.jpg"
+  },
   {
    "id": "kRbZx-CKDkQ",
    "title": "Don't Blink When JQ Blackwell Has the Ball 👀",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/6x40oLtWBtI?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/6x40oLtWBtI/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/6x40oLtWBtI/hqdefault.jpg"
-  },
-  {
-   "id": "FnPIv75981M",
-   "title": "OMG Tyran Stokes 😳",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-18T04:20:10Z",
-   "duration_seconds": 7,
-   "url": "https://www.youtube.com/shorts/FnPIv75981M",
-   "embed_url": "https://www.youtube.com/embed/FnPIv75981M?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/FnPIv75981M/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/FnPIv75981M/hqdefault.jpg"
-  },
-  {
-   "id": "JDIZDtMZTvw",
-   "title": "Deloni Pughsley Broke his Ankle 😳",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-17T18:00:17Z",
-   "duration_seconds": 25,
-   "url": "https://www.youtube.com/shorts/JDIZDtMZTvw",
-   "embed_url": "https://www.youtube.com/embed/JDIZDtMZTvw?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/JDIZDtMZTvw/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/JDIZDtMZTvw/hqdefault.jpg"
-  },
-  {
-   "id": "vNX8rF7AoRo",
-   "title": "Spin Cycle 🔄",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-17T17:00:23Z",
-   "duration_seconds": 12,
-   "url": "https://www.youtube.com/shorts/vNX8rF7AoRo",
-   "embed_url": "https://www.youtube.com/embed/vNX8rF7AoRo?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/vNX8rF7AoRo/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/vNX8rF7AoRo/hqdefault.jpg"
   }
  ]
 }
