@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-23T19:38:24+00:00",
- "generated_at_et": "Dec 23, 2026 2:38 PM ET",
+ "generated_at_utc": "2026-12-23T20:27:26+00:00",
+ "generated_at_et": "Dec 23, 2026 3:27 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 23
  },
  "shorts": [
+  {
+   "id": "1oV-aKpMX0Q",
+   "title": "We've Been Watching Deloni Pughsley for a Minute!",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-23T20:15:35Z",
+   "duration_seconds": 54,
+   "url": "https://www.youtube.com/shorts/1oV-aKpMX0Q",
+   "embed_url": "https://www.youtube.com/embed/1oV-aKpMX0Q?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/1oV-aKpMX0Q/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/1oV-aKpMX0Q/hqdefault.jpg"
+  },
+  {
+   "id": "nlzRxwE2En4",
+   "title": "May you NEVER Forget his Name: Cayden Daughtry, 50 Points vs RWE.😳",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-23T20:00:25Z",
+   "duration_seconds": 64,
+   "url": "https://www.youtube.com/shorts/nlzRxwE2En4",
+   "embed_url": "https://www.youtube.com/embed/nlzRxwE2En4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/nlzRxwE2En4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/nlzRxwE2En4/hqdefault.jpg"
+  },
   {
    "id": "m-q3rJRoRBU",
    "title": "Miles Simpson Is Not Your Average Hooper",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/LFTOoz8krts?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/LFTOoz8krts/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/LFTOoz8krts/hqdefault.jpg"
-  },
-  {
-   "id": "yfU_9x7WnKY",
-   "title": "Deloni said I got this. 😮‍💨😂",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-16T23:45:39Z",
-   "duration_seconds": 25,
-   "url": "https://www.youtube.com/shorts/yfU_9x7WnKY",
-   "embed_url": "https://www.youtube.com/embed/yfU_9x7WnKY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/yfU_9x7WnKY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/yfU_9x7WnKY/hqdefault.jpg"
-  },
-  {
-   "id": "LRPYb1RoUgI",
-   "title": "Deloni said I got this. 😏",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-16T23:30:13Z",
-   "duration_seconds": 26,
-   "url": "https://www.youtube.com/shorts/LRPYb1RoUgI",
-   "embed_url": "https://www.youtube.com/embed/LRPYb1RoUgI?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/LRPYb1RoUgI/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/LRPYb1RoUgI/hqdefault.jpg"
   }
  ]
 }
