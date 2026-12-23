@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-23T23:02:28+00:00",
- "generated_at_et": "Dec 23, 2026 6:02 PM ET",
+ "generated_at_utc": "2026-12-23T23:57:49+00:00",
+ "generated_at_et": "Dec 23, 2026 6:57 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,46 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 34,
-  "second": 26
+  "main": 32,
+  "second": 28
  },
  "shorts": [
+  {
+   "id": "QTkyFv0yVRY",
+   "title": "Sebastian Moreno is ONLY a freshman 😯",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-23T23:50:19Z",
+   "duration_seconds": 62,
+   "url": "https://www.youtube.com/shorts/QTkyFv0yVRY",
+   "embed_url": "https://www.youtube.com/embed/QTkyFv0yVRY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/QTkyFv0yVRY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/QTkyFv0yVRY/hqdefault.jpg"
+  },
+  {
+   "id": "COwIWSn45G8",
+   "title": "Just like pops. 🔥 Thad Young Jr. At CP3 Camp",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-23T23:45:25Z",
+   "duration_seconds": 15,
+   "url": "https://www.youtube.com/shorts/COwIWSn45G8",
+   "embed_url": "https://www.youtube.com/embed/COwIWSn45G8?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/COwIWSn45G8/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/COwIWSn45G8/hqdefault.jpg"
+  },
+  {
+   "id": "uiODhCNw3KE",
+   "title": "How Good Can Jayden Jeudy Become?",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-23T23:15:20Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/uiODhCNw3KE",
+   "embed_url": "https://www.youtube.com/embed/uiODhCNw3KE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/uiODhCNw3KE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/uiODhCNw3KE/hqdefault.jpg"
+  },
   {
    "id": "xQWlGjRZF9U",
    "title": "Remember When Darrius Hawkins Was Doing This?",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/SoaNWcIoPWM?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/SoaNWcIoPWM/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/SoaNWcIoPWM/hqdefault.jpg"
-  },
-  {
-   "id": "iehgMNZM_RY",
-   "title": "Christian Bell in 7th Grade was RIDICULOUS 🫣",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-19T14:00:07Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/iehgMNZM_RY",
-   "embed_url": "https://www.youtube.com/embed/iehgMNZM_RY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/iehgMNZM_RY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/iehgMNZM_RY/hqdefault.jpg"
-  },
-  {
-   "id": "6FZx0ZBvBQY",
-   "title": "It look so much better in slow motion. 😮‍💨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-19T13:00:18Z",
-   "duration_seconds": 47,
-   "url": "https://www.youtube.com/shorts/6FZx0ZBvBQY",
-   "embed_url": "https://www.youtube.com/embed/6FZx0ZBvBQY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/6FZx0ZBvBQY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/6FZx0ZBvBQY/hqdefault.jpg"
-  },
-  {
-   "id": "6x40oLtWBtI",
-   "title": "Bro is a Mink Kyire. 🤣",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-18T13:00:28Z",
-   "duration_seconds": 8,
-   "url": "https://www.youtube.com/shorts/6x40oLtWBtI",
-   "embed_url": "https://www.youtube.com/embed/6x40oLtWBtI?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/6x40oLtWBtI/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/6x40oLtWBtI/hqdefault.jpg"
   }
  ]
 }
