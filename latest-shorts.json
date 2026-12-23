@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-23T18:33:44+00:00",
- "generated_at_et": "Dec 23, 2026 1:33 PM ET",
+ "generated_at_utc": "2026-12-23T19:38:24+00:00",
+ "generated_at_et": "Dec 23, 2026 2:38 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,46 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 39,
-  "second": 21
+  "main": 37,
+  "second": 23
  },
  "shorts": [
+  {
+   "id": "m-q3rJRoRBU",
+   "title": "Miles Simpson Is Not Your Average Hooper",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-23T19:30:16Z",
+   "duration_seconds": 68,
+   "url": "https://www.youtube.com/shorts/m-q3rJRoRBU",
+   "embed_url": "https://www.youtube.com/embed/m-q3rJRoRBU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/m-q3rJRoRBU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/m-q3rJRoRBU/hqdefault.jpg"
+  },
+  {
+   "id": "t8lnkYKe0BQ",
+   "title": "CJ Rosser Jr. is READY for College Basketball!!🚨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-23T19:15:13Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/t8lnkYKe0BQ",
+   "embed_url": "https://www.youtube.com/embed/t8lnkYKe0BQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/t8lnkYKe0BQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/t8lnkYKe0BQ/hqdefault.jpg"
+  },
+  {
+   "id": "zgDbTXLsJRQ",
+   "title": "This Is What Real Potential Looks Like — Davion Thompson",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-23T18:45:10Z",
+   "duration_seconds": 41,
+   "url": "https://www.youtube.com/shorts/zgDbTXLsJRQ",
+   "embed_url": "https://www.youtube.com/embed/zgDbTXLsJRQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/zgDbTXLsJRQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/zgDbTXLsJRQ/hqdefault.jpg"
+  },
   {
    "id": "R4xVbq7GGqA",
    "title": "Taylen Kinney had Serious Game before Kansas. #67",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/LRPYb1RoUgI?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/LRPYb1RoUgI/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/LRPYb1RoUgI/hqdefault.jpg"
-  },
-  {
-   "id": "13_yECqh3SU",
-   "title": "Clean or Travel??? 👀",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-16T23:15:38Z",
-   "duration_seconds": 7,
-   "url": "https://www.youtube.com/shorts/13_yECqh3SU",
-   "embed_url": "https://www.youtube.com/embed/13_yECqh3SU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/13_yECqh3SU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/13_yECqh3SU/hqdefault.jpg"
-  },
-  {
-   "id": "MbySopqxz04",
-   "title": "Christian Bell 360 Alley Oops it to himself. 😂🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-16T22:45:16Z",
-   "duration_seconds": 6,
-   "url": "https://www.youtube.com/shorts/MbySopqxz04",
-   "embed_url": "https://www.youtube.com/embed/MbySopqxz04?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/MbySopqxz04/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/MbySopqxz04/hqdefault.jpg"
-  },
-  {
-   "id": "sIbeBGnfgc0",
-   "title": "Are these clean or Goaltending?? 👀",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-16T22:40:33Z",
-   "duration_seconds": 7,
-   "url": "https://www.youtube.com/shorts/sIbeBGnfgc0",
-   "embed_url": "https://www.youtube.com/embed/sIbeBGnfgc0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/sIbeBGnfgc0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/sIbeBGnfgc0/hqdefault.jpg"
   }
  ]
 }
