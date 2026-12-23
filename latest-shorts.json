@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-23T21:08:47+00:00",
- "generated_at_et": "Dec 23, 2026 4:08 PM ET",
+ "generated_at_utc": "2026-12-23T22:03:23+00:00",
+ "generated_at_et": "Dec 23, 2026 5:03 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,34 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 36,
-  "second": 24
+  "main": 35,
+  "second": 25
  },
  "shorts": [
+  {
+   "id": "kRbZx-CKDkQ",
+   "title": "Don't Blink When JQ Blackwell Has the Ball 👀",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-23T21:45:29Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/kRbZx-CKDkQ",
+   "embed_url": "https://www.youtube.com/embed/kRbZx-CKDkQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/kRbZx-CKDkQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/kRbZx-CKDkQ/hqdefault.jpg"
+  },
+  {
+   "id": "fSnbB21CUU0",
+   "title": "Reese Alston Makes It Look Easy!",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-23T21:30:15Z",
+   "duration_seconds": 70,
+   "url": "https://www.youtube.com/shorts/fSnbB21CUU0",
+   "embed_url": "https://www.youtube.com/embed/fSnbB21CUU0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/fSnbB21CUU0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/fSnbB21CUU0/hqdefault.jpg"
+  },
   {
    "id": "yOR11q19mcA",
    "title": "The Gym Got Loud When Zaire Colbert Got Going",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/vNX8rF7AoRo?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/vNX8rF7AoRo/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/vNX8rF7AoRo/hqdefault.jpg"
-  },
-  {
-   "id": "xqhfFM6D6P4",
-   "title": "Dekoda Ray cruises Coast to Coast.",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-17T16:00:06Z",
-   "duration_seconds": 5,
-   "url": "https://www.youtube.com/shorts/xqhfFM6D6P4",
-   "embed_url": "https://www.youtube.com/embed/xqhfFM6D6P4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/xqhfFM6D6P4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/xqhfFM6D6P4/hqdefault.jpg"
-  },
-  {
-   "id": "qcs6by_edMs",
-   "title": "Grant Griffin is bound to have a bounce back summer!!",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-17T14:00:11Z",
-   "duration_seconds": 9,
-   "url": "https://www.youtube.com/shorts/qcs6by_edMs",
-   "embed_url": "https://www.youtube.com/embed/qcs6by_edMs?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/qcs6by_edMs/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/qcs6by_edMs/hqdefault.jpg"
   }
  ]
 }
