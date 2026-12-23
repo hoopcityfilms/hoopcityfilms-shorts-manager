@@ -1,0 +1,41 @@
+name: Sync Daily Shorts feed
+
+# Rebuilds latest-shorts.json (served at https://shorts.hoopcityfilms.com/latest-shorts.json)
+# from the public YouTube RSS feeds of both HoopCityFilms channels every 30 minutes.
+# Zero secrets: uses only the built-in GITHUB_TOKEN. $0 on public repositories.
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-shorts
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Sync latest-shorts.json from public YouTube RSS feeds
+        run: python3 scripts/sync_shorts_public.py
+
+      - name: Commit and push only if the feed changed
+        run: |
+          if git diff --quiet -- latest-shorts.json && git diff --cached --quiet -- latest-shorts.json; then
+            echo "No feed changes - nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest-shorts.json
+          git commit -m "Auto-sync Daily Shorts feed ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
