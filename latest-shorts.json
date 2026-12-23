@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-23T20:27:26+00:00",
- "generated_at_et": "Dec 23, 2026 3:27 PM ET",
+ "generated_at_utc": "2026-12-23T21:08:47+00:00",
+ "generated_at_et": "Dec 23, 2026 4:08 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,34 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 37,
-  "second": 23
+  "main": 36,
+  "second": 24
  },
  "shorts": [
+  {
+   "id": "yOR11q19mcA",
+   "title": "The Gym Got Loud When Zaire Colbert Got Going",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-23T21:00:14Z",
+   "duration_seconds": 58,
+   "url": "https://www.youtube.com/shorts/yOR11q19mcA",
+   "embed_url": "https://www.youtube.com/embed/yOR11q19mcA?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/yOR11q19mcA/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/yOR11q19mcA/hqdefault.jpg"
+  },
+  {
+   "id": "YS_Zm5ZMt3o",
+   "title": "2027 Lottery pick? 👀 Marcus Spears Jr. has been killing at Texas,",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-23T20:45:06Z",
+   "duration_seconds": 38,
+   "url": "https://www.youtube.com/shorts/YS_Zm5ZMt3o",
+   "embed_url": "https://www.youtube.com/embed/YS_Zm5ZMt3o?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/YS_Zm5ZMt3o/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/YS_Zm5ZMt3o/hqdefault.jpg"
+  },
   {
    "id": "1oV-aKpMX0Q",
    "title": "We've Been Watching Deloni Pughsley for a Minute!",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/qcs6by_edMs?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/qcs6by_edMs/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/qcs6by_edMs/hqdefault.jpg"
-  },
-  {
-   "id": "ycNvxlX8R58",
-   "title": "Gravity wasn’t an option. 😅",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-17T13:09:48Z",
-   "duration_seconds": 9,
-   "url": "https://www.youtube.com/shorts/ycNvxlX8R58",
-   "embed_url": "https://www.youtube.com/embed/ycNvxlX8R58?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ycNvxlX8R58/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ycNvxlX8R58/hqdefault.jpg"
-  },
-  {
-   "id": "LFTOoz8krts",
-   "title": "Hit him with the 1-2 (OMG) 🤮",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-17T00:00:19Z",
-   "duration_seconds": 17,
-   "url": "https://www.youtube.com/shorts/LFTOoz8krts",
-   "embed_url": "https://www.youtube.com/embed/LFTOoz8krts?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/LFTOoz8krts/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/LFTOoz8krts/hqdefault.jpg"
   }
  ]
 }
