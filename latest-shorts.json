@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-23T17:34:36+00:00",
- "generated_at_et": "Dec 23, 2026 12:34 PM ET",
+ "generated_at_utc": "2026-12-23T18:33:44+00:00",
+ "generated_at_et": "Dec 23, 2026 1:33 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,46 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 40,
-  "second": 20
+  "main": 39,
+  "second": 21
  },
  "shorts": [
+  {
+   "id": "R4xVbq7GGqA",
+   "title": "Taylen Kinney had Serious Game before Kansas. #67",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-23T18:30:19Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/R4xVbq7GGqA",
+   "embed_url": "https://www.youtube.com/embed/R4xVbq7GGqA?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/R4xVbq7GGqA/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/R4xVbq7GGqA/hqdefault.jpg"
+  },
+  {
+   "id": "pbARg-3wM0w",
+   "title": "A Look Back at Will Conroy Jr.",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-23T18:00:33Z",
+   "duration_seconds": 46,
+   "url": "https://www.youtube.com/shorts/pbARg-3wM0w",
+   "embed_url": "https://www.youtube.com/embed/pbARg-3wM0w?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/pbARg-3wM0w/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/pbARg-3wM0w/hqdefault.jpg"
+  },
+  {
+   "id": "Vb5Al7JZ8LM",
+   "title": "6’8” Point Guard 😳 Dalano Banton was efficient.",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-23T17:45:06Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/Vb5Al7JZ8LM",
+   "embed_url": "https://www.youtube.com/embed/Vb5Al7JZ8LM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Vb5Al7JZ8LM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Vb5Al7JZ8LM/hqdefault.jpg"
+  },
   {
    "id": "deztaeETw-Y",
    "title": "Jaden Nunn's Game Speaks for Itself",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/sIbeBGnfgc0?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/sIbeBGnfgc0/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/sIbeBGnfgc0/hqdefault.jpg"
-  },
-  {
-   "id": "_kesMxSC1LE",
-   "title": "Deloni Pughsley BROKE HIS ANKLE 🤯🚨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-16T22:00:35Z",
-   "duration_seconds": 25,
-   "url": "https://www.youtube.com/shorts/_kesMxSC1LE",
-   "embed_url": "https://www.youtube.com/embed/_kesMxSC1LE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/_kesMxSC1LE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/_kesMxSC1LE/hqdefault.jpg"
-  },
-  {
-   "id": "HSxVBGf1_e4",
-   "title": "Both Teams trading Buckets…",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-16T21:40:28Z",
-   "duration_seconds": 18,
-   "url": "https://www.youtube.com/shorts/HSxVBGf1_e4",
-   "embed_url": "https://www.youtube.com/embed/HSxVBGf1_e4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/HSxVBGf1_e4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/HSxVBGf1_e4/hqdefault.jpg"
-  },
-  {
-   "id": "cwvpf62_t_A",
-   "title": "DEFENSE ➡️ OFFENSE 🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-16T20:40:03Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/cwvpf62_t_A",
-   "embed_url": "https://www.youtube.com/embed/cwvpf62_t_A?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/cwvpf62_t_A/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/cwvpf62_t_A/hqdefault.jpg"
   }
  ]
 }
