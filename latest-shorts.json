@@ -1,9 +1,9 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-23T15:22:58+00:00",
- "generated_at_et": "Dec 23, 2026 10:22 AM ET",
- "source": "YouTube Data API v3 (read-only, GuardedAuthorizedHttp)",
- "filter": "privacyStatus=public, uploadStatus=processed, embeddable=true, duration<=180s",
+ "generated_at_utc": "2026-12-23T17:34:36+00:00",
+ "generated_at_et": "Dec 23, 2026 12:34 PM ET",
+ "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
+ "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
   "main": {
    "channel_id": "UCUd8qamM-t3Edn17MW0x2uQ",
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 41,
-  "second": 19
+  "main": 40,
+  "second": 20
  },
  "shorts": [
+  {
+   "id": "deztaeETw-Y",
+   "title": "Jaden Nunn's Game Speaks for Itself",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-23T17:15:11Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/deztaeETw-Y",
+   "embed_url": "https://www.youtube.com/embed/deztaeETw-Y?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/deztaeETw-Y/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/deztaeETw-Y/hqdefault.jpg"
+  },
   {
    "id": "JzGNLa0Vb1w",
    "title": "Cooper Flagg was a 100% CHEAT CODE in High School. 🔥",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/cwvpf62_t_A?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/cwvpf62_t_A/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/cwvpf62_t_A/hqdefault.jpg"
-  },
-  {
-   "id": "3fIzJt3HUcs",
-   "title": "That Block was vicious.",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-16T19:45:28Z",
-   "duration_seconds": 12,
-   "url": "https://www.youtube.com/shorts/3fIzJt3HUcs",
-   "embed_url": "https://www.youtube.com/embed/3fIzJt3HUcs?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/3fIzJt3HUcs/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/3fIzJt3HUcs/hqdefault.jpg"
   }
  ]
 }
