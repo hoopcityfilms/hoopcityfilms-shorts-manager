@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T20:03:29+00:00",
- "generated_at_et": "Dec 24, 2026 3:03 PM ET",
+ "generated_at_utc": "2026-12-24T21:04:53+00:00",
+ "generated_at_et": "Dec 24, 2026 4:04 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,42 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "ay-_jjZX1J4",
+   "title": "Max Damas Introduces Himself",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T21:00:28Z",
+   "duration_seconds": 44,
+   "url": "https://www.youtube.com/shorts/ay-_jjZX1J4",
+   "embed_url": "https://www.youtube.com/embed/ay-_jjZX1J4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ay-_jjZX1J4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ay-_jjZX1J4/hqdefault.jpg"
+  },
+  {
+   "id": "RxPm3J1gR2A",
+   "title": "The Full Picture of Jaxon Davis 🎬",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T20:45:12Z",
+   "duration_seconds": 52,
+   "url": "https://www.youtube.com/shorts/RxPm3J1gR2A",
+   "embed_url": "https://www.youtube.com/embed/RxPm3J1gR2A?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/RxPm3J1gR2A/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/RxPm3J1gR2A/hqdefault.jpg"
+  },
+  {
+   "id": "4K9dGqZXBQM",
+   "title": "Baby Rob Dillingham?! 👀😬",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T20:15:20Z",
+   "duration_seconds": 46,
+   "url": "https://www.youtube.com/shorts/4K9dGqZXBQM",
+   "embed_url": "https://www.youtube.com/embed/4K9dGqZXBQM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/4K9dGqZXBQM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/4K9dGqZXBQM/hqdefault.jpg"
+  },
   {
    "id": "ev6HfqDIqic",
    "title": "Loud and Clear From King Gibson",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/asBnr5Udj9s?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/asBnr5Udj9s/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/asBnr5Udj9s/hqdefault.jpg"
-  },
-  {
-   "id": "k-Z2o8qALEs",
-   "title": "Q Giran MAYBE the #1 PG in 2029👀 | Nike Top 100 Camp 2025",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T22:30:03Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/k-Z2o8qALEs",
-   "embed_url": "https://www.youtube.com/embed/k-Z2o8qALEs?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/k-Z2o8qALEs/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/k-Z2o8qALEs/hqdefault.jpg"
-  },
-  {
-   "id": "U6NSQcKsUZw",
-   "title": "Jay Coleman is Smooth | Nike Top 100 Camp 2026",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T22:15:29Z",
-   "duration_seconds": 15,
-   "url": "https://www.youtube.com/shorts/U6NSQcKsUZw",
-   "embed_url": "https://www.youtube.com/embed/U6NSQcKsUZw?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/U6NSQcKsUZw/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/U6NSQcKsUZw/hqdefault.jpg"
-  },
-  {
-   "id": "XMleta6NzBs",
-   "title": "Dekoda Ray COOKS defender at Nike Top 100 Camp 2025",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T21:45:02Z",
-   "duration_seconds": 13,
-   "url": "https://www.youtube.com/shorts/XMleta6NzBs",
-   "embed_url": "https://www.youtube.com/embed/XMleta6NzBs?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/XMleta6NzBs/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/XMleta6NzBs/hqdefault.jpg"
   }
  ]
 }
