@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T06:47:47+00:00",
- "generated_at_et": "Dec 24, 2026 1:47 AM ET",
+ "generated_at_utc": "2026-12-24T12:38:52+00:00",
+ "generated_at_et": "Dec 24, 2026 7:38 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 28,
-  "second": 32
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "SPPgPnH_Vi8",
+   "title": "Timmy Thomas Is proving He REALLY Like That! 😳🔥",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T12:21:02Z",
+   "duration_seconds": 50,
+   "url": "https://www.youtube.com/shorts/SPPgPnH_Vi8",
+   "embed_url": "https://www.youtube.com/embed/SPPgPnH_Vi8?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/SPPgPnH_Vi8/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/SPPgPnH_Vi8/hqdefault.jpg"
+  },
   {
    "id": "_GFff0i4vkY",
    "title": "Yakai Craig was FLOATING… 😮‍💨",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/e2h_b-OwoEk?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/e2h_b-OwoEk/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/e2h_b-OwoEk/hqdefault.jpg"
-  },
-  {
-   "id": "CPRShmCVD9s",
-   "title": "Jeremiah Fears Handled business at NBPA Top 100",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T18:00:13Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/CPRShmCVD9s",
-   "embed_url": "https://www.youtube.com/embed/CPRShmCVD9s?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/CPRShmCVD9s/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/CPRShmCVD9s/hqdefault.jpg"
   }
  ]
 }
