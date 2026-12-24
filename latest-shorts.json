@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T23:04:49+00:00",
- "generated_at_et": "Dec 24, 2026 6:04 PM ET",
+ "generated_at_utc": "2026-12-24T23:57:14+00:00",
+ "generated_at_et": "Dec 24, 2026 6:57 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,42 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "K2jhhgRRoDc",
+   "title": "What Do the Comments Think About JJ Carrier?",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T23:50:37Z",
+   "duration_seconds": 50,
+   "url": "https://www.youtube.com/shorts/K2jhhgRRoDc",
+   "embed_url": "https://www.youtube.com/embed/K2jhhgRRoDc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/K2jhhgRRoDc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/K2jhhgRRoDc/hqdefault.jpg"
+  },
+  {
+   "id": "UodlPXGyq1Q",
+   "title": "Isaiah Mason was on one at NEO Camp. 😮‍💨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T23:45:21Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/UodlPXGyq1Q",
+   "embed_url": "https://www.youtube.com/embed/UodlPXGyq1Q?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/UodlPXGyq1Q/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/UodlPXGyq1Q/hqdefault.jpg"
+  },
+  {
+   "id": "cZdxm7Nrkk0",
+   "title": "Is Braylon Williams Next in Line Amongst Point Guards?",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T23:15:35Z",
+   "duration_seconds": 56,
+   "url": "https://www.youtube.com/shorts/cZdxm7Nrkk0",
+   "embed_url": "https://www.youtube.com/embed/cZdxm7Nrkk0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/cZdxm7Nrkk0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/cZdxm7Nrkk0/hqdefault.jpg"
+  },
   {
    "id": "KU2MLkFXaJg",
    "title": "Working His Way Up the Ranks: Jeremy Duncan ✨",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/Lc4EfvU6D6M?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/Lc4EfvU6D6M/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/Lc4EfvU6D6M/hqdefault.jpg"
-  },
-  {
-   "id": "GUaqlC3W5iE",
-   "title": "Carter Abrahms is UP NEXT! | JR EYBL 2026",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T00:50:12Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/GUaqlC3W5iE",
-   "embed_url": "https://www.youtube.com/embed/GUaqlC3W5iE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/GUaqlC3W5iE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/GUaqlC3W5iE/hqdefault.jpg"
-  },
-  {
-   "id": "vvvVfsWzZIc",
-   "title": "Arkansas PG Jordan Smith Highlights | EYBL Archive",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T00:45:31Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/vvvVfsWzZIc",
-   "embed_url": "https://www.youtube.com/embed/vvvVfsWzZIc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/vvvVfsWzZIc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/vvvVfsWzZIc/hqdefault.jpg"
-  },
-  {
-   "id": "X9eYS2MtNIM",
-   "title": "8th Grade David Moudouyi was a CHEAT CODE 😳 | JR EYBL 2026",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T00:20:15Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/X9eYS2MtNIM",
-   "embed_url": "https://www.youtube.com/embed/X9eYS2MtNIM?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/X9eYS2MtNIM/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/X9eYS2MtNIM/hqdefault.jpg"
   }
  ]
 }
