@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T00:41:55+00:00",
- "generated_at_et": "Dec 23, 2026 7:41 PM ET",
+ "generated_at_utc": "2026-12-24T01:51:47+00:00",
+ "generated_at_et": "Dec 23, 2026 8:51 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,58 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 31,
-  "second": 29
+  "main": 28,
+  "second": 32
  },
  "shorts": [
+  {
+   "id": "0eFa732zfPY",
+   "title": "Eddie Rios is UNDERRATED | Jr. EYBL Highlights",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T01:50:14Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/0eFa732zfPY",
+   "embed_url": "https://www.youtube.com/embed/0eFa732zfPY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/0eFa732zfPY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/0eFa732zfPY/hqdefault.jpg"
+  },
+  {
+   "id": "WGh2uvWyJ48",
+   "title": "Dylan Jones TAKES on Hoopfest‼️",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T01:20:08Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/WGh2uvWyJ48",
+   "embed_url": "https://www.youtube.com/embed/WGh2uvWyJ48?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/WGh2uvWyJ48/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WGh2uvWyJ48/hqdefault.jpg"
+  },
+  {
+   "id": "7T7zP2G5QVw",
+   "title": "Qayden Samuels Before Alabama. 🤩🔥",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T01:15:18Z",
+   "duration_seconds": 62,
+   "url": "https://www.youtube.com/shorts/7T7zP2G5QVw",
+   "embed_url": "https://www.youtube.com/embed/7T7zP2G5QVw?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/7T7zP2G5QVw/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/7T7zP2G5QVw/hqdefault.jpg"
+  },
+  {
+   "id": "l1T1oQDNtEk",
+   "title": "Sam Israel Is Built for Big Moments 🔥",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T00:50:37Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/l1T1oQDNtEk",
+   "embed_url": "https://www.youtube.com/embed/l1T1oQDNtEk?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/l1T1oQDNtEk/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/l1T1oQDNtEk/hqdefault.jpg"
+  },
   {
    "id": "5O350f4vrcw",
    "title": "More Basketball Fans Need to See Isaiah Ortiz! 🥶",
@@ -695,54 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/qJ3-p00BPDg?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/qJ3-p00BPDg/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/qJ3-p00BPDg/hqdefault.jpg"
-  },
-  {
-   "id": "WaETnZxMc8k",
-   "title": "Codey Bush Big time shot. 🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-20T21:30:38Z",
-   "duration_seconds": 12,
-   "url": "https://www.youtube.com/shorts/WaETnZxMc8k",
-   "embed_url": "https://www.youtube.com/embed/WaETnZxMc8k?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/WaETnZxMc8k/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WaETnZxMc8k/hqdefault.jpg"
-  },
-  {
-   "id": "L78HynsHd58",
-   "title": "Codey Bush Game winning layup.🚨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-20T20:28:55Z",
-   "duration_seconds": 23,
-   "url": "https://www.youtube.com/shorts/L78HynsHd58",
-   "embed_url": "https://www.youtube.com/embed/L78HynsHd58?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/L78HynsHd58/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/L78HynsHd58/hqdefault.jpg"
-  },
-  {
-   "id": "-v3asmLjOz0",
-   "title": "Codey Bush Buzzer Beater 🚨🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-20T00:20:19Z",
-   "duration_seconds": 12,
-   "url": "https://www.youtube.com/shorts/-v3asmLjOz0",
-   "embed_url": "https://www.youtube.com/embed/-v3asmLjOz0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/-v3asmLjOz0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/-v3asmLjOz0/hqdefault.jpg"
-  },
-  {
-   "id": "wzvBBsgnA7Q",
-   "title": "NUTMEG‼️😳 Codey Bush did this in game.",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-19T23:37:05Z",
-   "duration_seconds": 10,
-   "url": "https://www.youtube.com/shorts/wzvBBsgnA7Q",
-   "embed_url": "https://www.youtube.com/embed/wzvBBsgnA7Q?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/wzvBBsgnA7Q/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/wzvBBsgnA7Q/hqdefault.jpg"
   }
  ]
 }
