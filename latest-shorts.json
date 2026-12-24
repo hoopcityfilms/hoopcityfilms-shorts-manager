@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T01:51:47+00:00",
- "generated_at_et": "Dec 23, 2026 8:51 PM ET",
+ "generated_at_utc": "2026-12-24T05:27:26+00:00",
+ "generated_at_et": "Dec 24, 2026 12:27 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,42 @@
   "second": 32
  },
  "shorts": [
+  {
+   "id": "qaZsyQyVK6A",
+   "title": "Did Heir Jackson Just Do That?! 😮",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T02:45:32Z",
+   "duration_seconds": 37,
+   "url": "https://www.youtube.com/shorts/qaZsyQyVK6A",
+   "embed_url": "https://www.youtube.com/embed/qaZsyQyVK6A?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/qaZsyQyVK6A/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/qaZsyQyVK6A/hqdefault.jpg"
+  },
+  {
+   "id": "xCkYjzatuWk",
+   "title": "Corrigan Ajunwa Is Letting His Game Do the Talking",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T02:20:18Z",
+   "duration_seconds": 58,
+   "url": "https://www.youtube.com/shorts/xCkYjzatuWk",
+   "embed_url": "https://www.youtube.com/embed/xCkYjzatuWk?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/xCkYjzatuWk/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/xCkYjzatuWk/hqdefault.jpg"
+  },
+  {
+   "id": "O3_4FaspEp4",
+   "title": "He’s a Player. Donell Stephenson at NEO Camp. 🔥",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T02:00:00Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/O3_4FaspEp4",
+   "embed_url": "https://www.youtube.com/embed/O3_4FaspEp4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/O3_4FaspEp4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/O3_4FaspEp4/hqdefault.jpg"
+  },
   {
    "id": "0eFa732zfPY",
    "title": "Eddie Rios is UNDERRATED | Jr. EYBL Highlights",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/UcDQRVLgLIo?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/UcDQRVLgLIo/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/UcDQRVLgLIo/hqdefault.jpg"
-  },
-  {
-   "id": "pyyUQ3XHTug",
-   "title": "Dallas Mavericks Cooper Flagg Attacks the Rim | 2024 EYBL",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T17:00:16Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/pyyUQ3XHTug",
-   "embed_url": "https://www.youtube.com/embed/pyyUQ3XHTug?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/pyyUQ3XHTug/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/pyyUQ3XHTug/hqdefault.jpg"
-  },
-  {
-   "id": "cmux592-8u4",
-   "title": "Subscribe to Join the Culture. 🚨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T16:20:41Z",
-   "duration_seconds": 31,
-   "url": "https://www.youtube.com/shorts/cmux592-8u4",
-   "embed_url": "https://www.youtube.com/embed/cmux592-8u4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/cmux592-8u4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/cmux592-8u4/hqdefault.jpg"
-  },
-  {
-   "id": "qJ3-p00BPDg",
-   "title": "This Is HoopCity. 🏀 More Than Basketball. Join the Culture. Subscribe!",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T11:56:29Z",
-   "duration_seconds": 25,
-   "url": "https://www.youtube.com/shorts/qJ3-p00BPDg",
-   "embed_url": "https://www.youtube.com/embed/qJ3-p00BPDg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/qJ3-p00BPDg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/qJ3-p00BPDg/hqdefault.jpg"
   }
  ]
 }
