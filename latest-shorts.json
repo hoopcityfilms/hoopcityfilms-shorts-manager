@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T21:04:53+00:00",
- "generated_at_et": "Dec 24, 2026 4:04 PM ET",
+ "generated_at_utc": "2026-12-24T22:00:28+00:00",
+ "generated_at_et": "Dec 24, 2026 5:00 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "ILQL3E6oBsI",
+   "title": "Aiden Groce is a WALKING BUCKET.",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T21:45:10Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/ILQL3E6oBsI",
+   "embed_url": "https://www.youtube.com/embed/ILQL3E6oBsI?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ILQL3E6oBsI/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ILQL3E6oBsI/hqdefault.jpg"
+  },
+  {
+   "id": "MXKWI5jLkfE",
+   "title": "Tyrone Jamison showing off at Hoopfest. 😮‍💨🔥",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T21:30:26Z",
+   "duration_seconds": 64,
+   "url": "https://www.youtube.com/shorts/MXKWI5jLkfE",
+   "embed_url": "https://www.youtube.com/embed/MXKWI5jLkfE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/MXKWI5jLkfE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/MXKWI5jLkfE/hqdefault.jpg"
+  },
   {
    "id": "ay-_jjZX1J4",
    "title": "Max Damas Introduces Himself",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/YwZycNEYi48?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/YwZycNEYi48/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/YwZycNEYi48/hqdefault.jpg"
-  },
-  {
-   "id": "YrxP57fKffs",
-   "title": "Monty Green NY Rens Highlights | JR EYBL 2026",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T23:15:17Z",
-   "duration_seconds": 15,
-   "url": "https://www.youtube.com/shorts/YrxP57fKffs",
-   "embed_url": "https://www.youtube.com/embed/YrxP57fKffs?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/YrxP57fKffs/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/YrxP57fKffs/hqdefault.jpg"
-  },
-  {
-   "id": "asBnr5Udj9s",
-   "title": "2035 Kobe Morgan Highlights | T3TV Tournament Highlight",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T23:00:09Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/asBnr5Udj9s",
-   "embed_url": "https://www.youtube.com/embed/asBnr5Udj9s?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/asBnr5Udj9s/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/asBnr5Udj9s/hqdefault.jpg"
   }
  ]
 }
