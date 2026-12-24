@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T13:48:42+00:00",
- "generated_at_et": "Dec 24, 2026 8:48 AM ET",
+ "generated_at_utc": "2026-12-24T17:30:05+00:00",
+ "generated_at_et": "Dec 24, 2026 12:30 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "XqDIUc0y5P0",
+   "title": "Elijah Ross Brings Something Different to the Floor",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T17:15:24Z",
+   "duration_seconds": 46,
+   "url": "https://www.youtube.com/shorts/XqDIUc0y5P0",
+   "embed_url": "https://www.youtube.com/embed/XqDIUc0y5P0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/XqDIUc0y5P0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/XqDIUc0y5P0/hqdefault.jpg"
+  },
+  {
+   "id": "SfXcg-ykWrw",
+   "title": "Beckham Black's Journey Is Worth Following 🎬",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T17:00:37Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/SfXcg-ykWrw",
+   "embed_url": "https://www.youtube.com/embed/SfXcg-ykWrw?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/SfXcg-ykWrw/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/SfXcg-ykWrw/hqdefault.jpg"
+  },
   {
    "id": "0WhKfYPMH4k",
    "title": "Tory Walker Jr. is a 6 Foot 6 Freshman Dominating the Varsity Level 😳",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/4zmQMS7GXDA?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/4zmQMS7GXDA/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/4zmQMS7GXDA/hqdefault.jpg"
-  },
-  {
-   "id": "mIg0NH4TQTM",
-   "title": "Christian Bell is REALLY Good!! | JR EYBL 2026",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T19:15:21Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/mIg0NH4TQTM",
-   "embed_url": "https://www.youtube.com/embed/mIg0NH4TQTM?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/mIg0NH4TQTM/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/mIg0NH4TQTM/hqdefault.jpg"
-  },
-  {
-   "id": "pO5ywHX4NAA",
-   "title": "Dallas Baldwin ATTACKED all weekend at Nike Top 100 Camp 2025",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T18:45:09Z",
-   "duration_seconds": 15,
-   "url": "https://www.youtube.com/shorts/pO5ywHX4NAA",
-   "embed_url": "https://www.youtube.com/embed/pO5ywHX4NAA?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/pO5ywHX4NAA/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/pO5ywHX4NAA/hqdefault.jpg"
   }
  ]
 }
