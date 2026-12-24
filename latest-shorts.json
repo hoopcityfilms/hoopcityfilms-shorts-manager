@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T12:38:52+00:00",
- "generated_at_et": "Dec 24, 2026 7:38 AM ET",
+ "generated_at_utc": "2026-12-24T13:48:42+00:00",
+ "generated_at_et": "Dec 24, 2026 8:48 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "0WhKfYPMH4k",
+   "title": "Tory Walker Jr. is a 6 Foot 6 Freshman Dominating the Varsity Level 😳",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T13:00:14Z",
+   "duration_seconds": 33,
+   "url": "https://www.youtube.com/shorts/0WhKfYPMH4k",
+   "embed_url": "https://www.youtube.com/embed/0WhKfYPMH4k?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/0WhKfYPMH4k/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/0WhKfYPMH4k/hqdefault.jpg"
+  },
   {
    "id": "SPPgPnH_Vi8",
    "title": "Timmy Thomas Is proving He REALLY Like That! 😳🔥",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/pO5ywHX4NAA?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/pO5ywHX4NAA/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/pO5ywHX4NAA/hqdefault.jpg"
-  },
-  {
-   "id": "e2h_b-OwoEk",
-   "title": "DJ Hunter is Quick | Nike Top 100 Camp 2025",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T18:30:05Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/e2h_b-OwoEk",
-   "embed_url": "https://www.youtube.com/embed/e2h_b-OwoEk?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/e2h_b-OwoEk/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/e2h_b-OwoEk/hqdefault.jpg"
   }
  ]
 }
