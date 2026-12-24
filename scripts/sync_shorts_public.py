@@ -94,11 +94,12 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
 _opener = urllib.request.build_opener(_NoRedirect)
 
 
-def http(url, method="GET"):
+def http(url, method="GET", retries=None):
     """Return (status_code, headers, body). Redirects are NOT followed.
     Network errors / timeouts return (None, {}, b'')."""
     last = None
-    for attempt in range(RETRIES + 1):
+    retries = RETRIES if retries is None else retries
+    for attempt in range(retries + 1):
         req = urllib.request.Request(url, method=method, headers={
             "User-Agent": USER_AGENT,
             "Accept-Language": "en-US,en;q=0.9",
@@ -140,13 +141,11 @@ def iso_z(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def fetch_rss(channel_key):
-    cid = CHANNELS[channel_key]["channel_id"]
-    url = "https://www.youtube.com/feeds/videos.xml?channel_id=%s" % cid
-    status, _, body = http(url)
-    if status != 200 or not body:
-        log("WARN  RSS %s (%s) failed: HTTP %s" % (channel_key, cid, status))
-        return None
+FEED_RETRIES = 4  # 5 attempts per feed URL, backoff 1.5s, 3s, 4.5s, 6s
+
+
+def _parse_atom_entries(body, channel_key, cid):
+    """Parse a YouTube Atom feed body into entries, or None on parse/channel mismatch."""
     try:
         root = ET.fromstring(body)
     except ET.ParseError as e:
@@ -161,6 +160,9 @@ def fetch_rss(channel_key):
         vid = (entry.findtext(YT + "videoId") or "").strip()
         if not vid:
             continue
+        entry_cid = (entry.findtext(YT + "channelId") or "").strip()
+        if entry_cid and not cid.endswith(entry_cid):
+            continue
         link = entry.find(ATOM + "link")
         entries.append({
             "id": vid,
@@ -169,9 +171,120 @@ def fetch_rss(channel_key):
             "channel": channel_key,
             "rss_link": link.get("href") if link is not None else "",
         })
-    log("RSS   %-6s %d entries (newest: %s)" % (channel_key, len(entries),
-        entries[0]["published_at"] if entries else "-"))
     return entries
+
+
+def fetch_publish_date(vid):
+    """Publish time (UTC ISO 'Z') from the public /shorts/<id> page, or None."""
+    status, _, body = http("https://www.youtube.com/shorts/%s" % urllib.request.quote(vid))
+    if status != 200 or not body:
+        return None
+    html = body.decode("utf-8", "replace")
+    m = re.search(r'"publishDate":"([^"]+)"', html) or re.search(r'itemprop="datePublished" content="([^"]+)"', html)
+    if not m:
+        return None
+    return iso_z(parse_time(m.group(1)))
+
+
+def _fetch_shorts_tab(channel_key, cid, known):
+    """Fallback discovery from the public channel Shorts tab (no API key).
+    The tab lists the newest Shorts with id + title but no publish time, so the
+    publish time is taken from the existing library when known, otherwise read
+    from the public /shorts/<id> page ("publishDate")."""
+    url = "https://www.youtube.com/channel/%s/shorts" % cid
+    data = None
+    for page_attempt in range(3):  # YouTube occasionally serves a variant page without ytInitialData
+        status, _, body = http(url, retries=FEED_RETRIES)
+        if status != 200 or not body:
+            log("WARN  Shorts tab %s (%s) failed: HTTP %s" % (channel_key, cid, status))
+            time.sleep(2.0 * (page_attempt + 1))
+            continue
+        html = body.decode("utf-8", "replace")
+        m = re.search(r"var ytInitialData = (\{.*?\});<\/script>", html, re.S)
+        if not m:
+            log("WARN  Shorts tab %s: ytInitialData not found (attempt %d)" % (channel_key, page_attempt + 1))
+            time.sleep(2.0 * (page_attempt + 1))
+            continue
+        try:
+            data = json.loads(m.group(1))
+            break
+        except ValueError as e:
+            log("WARN  Shorts tab %s parse error: %s" % (channel_key, e))
+            time.sleep(2.0 * (page_attempt + 1))
+    if data is None:
+        return None
+    found = []
+
+    def walk(o):
+        if isinstance(o, dict):
+            v = o.get("shortsLockupViewModel")
+            if isinstance(v, dict):
+                vid = (((v.get("onTap") or {}).get("innertubeCommand") or {})
+                       .get("reelWatchEndpoint") or {}).get("videoId")
+                title = ((v.get("overlayMetadata") or {}).get("primaryText") or {}).get("content") or ""
+                if vid and VIDEO_ID_RE.match(vid):
+                    found.append((vid, title.strip()))
+            for x in o.values():
+                walk(x)
+        elif isinstance(o, list):
+            for x in o:
+                walk(x)
+
+    walk(data)
+    if not found:
+        log("WARN  Shorts tab %s: no Shorts found" % channel_key)
+        return None
+    entries, seen = [], set()
+    for vid, title in found:
+        if vid in seen:
+            continue
+        seen.add(vid)
+        published = (known.get(vid) or {}).get("published_at")
+        if not published:
+            published = fetch_publish_date(vid)
+        if not published:
+            log("HOLD  %s publish date unknown from Shorts tab - will retry next run" % vid)
+            continue
+        entries.append({
+            "id": vid,
+            "title": title,
+            "published_at": published,
+            "channel": channel_key,
+            "rss_link": "https://www.youtube.com/shorts/%s" % vid,
+        })
+    return entries or None
+
+
+def fetch_rss(channel_key, known=None):
+    """Discover recent uploads for one channel.
+    Order: channel RSS -> 'Short videos' playlist RSS (UUSH...) -> channel Shorts tab.
+    YouTube's public RSS endpoints intermittently answer HTTP 503, so each feed URL
+    gets extra retries and alternate public sources are tried before giving up."""
+    known = known or {}
+    cid = CHANNELS[channel_key]["channel_id"]
+    suffix = cid[2:] if cid.startswith("UC") else cid
+    sources = [
+        ("RSS", "https://www.youtube.com/feeds/videos.xml?channel_id=%s" % cid),
+        ("Shorts-playlist RSS", "https://www.youtube.com/feeds/videos.xml?playlist_id=UUSH%s" % suffix),
+    ]
+    last_status = None
+    for label, url in sources:
+        status, _, body = http(url, retries=FEED_RETRIES)
+        if status == 200 and body:
+            entries = _parse_atom_entries(body, channel_key, cid)
+            if entries is not None:
+                log("RSS   %-6s %d entries via %s (newest: %s)" % (channel_key, len(entries), label,
+                    entries[0]["published_at"] if entries else "-"))
+                return entries
+        last_status = status
+        log("WARN  %s %s (%s) failed: HTTP %s" % (label, channel_key, cid, status))
+    entries = _fetch_shorts_tab(channel_key, cid, known)
+    if entries is not None:
+        log("RSS   %-6s %d entries via Shorts-tab fallback (newest: %s)" % (channel_key, len(entries),
+            entries[0]["published_at"] if entries else "-"))
+        return entries
+    log("WARN  all discovery sources failed for %s (last RSS HTTP %s)" % (channel_key, last_status))
+    return None
 
 
 def check_oembed(vid):
@@ -271,7 +384,7 @@ def main():
     rss_ok = 0
     rss_by_id = {}
     for key in CHANNELS:
-        entries = fetch_rss(key)
+        entries = fetch_rss(key, library)
         if entries is None:
             continue
         rss_ok += 1
