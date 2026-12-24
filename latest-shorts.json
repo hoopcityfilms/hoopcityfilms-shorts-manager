@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T05:27:26+00:00",
- "generated_at_et": "Dec 24, 2026 12:27 AM ET",
+ "generated_at_utc": "2026-12-24T06:47:47+00:00",
+ "generated_at_et": "Dec 24, 2026 1:47 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 32
  },
  "shorts": [
+  {
+   "id": "_GFff0i4vkY",
+   "title": "Yakai Craig was FLOATING… 😮‍💨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T06:30:44Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/_GFff0i4vkY",
+   "embed_url": "https://www.youtube.com/embed/_GFff0i4vkY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/_GFff0i4vkY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/_GFff0i4vkY/hqdefault.jpg"
+  },
+  {
+   "id": "-20qyKAF0m4",
+   "title": "Deloni Pughsley first game back, He’s READY to GO!",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T06:21:51Z",
+   "duration_seconds": 37,
+   "url": "https://www.youtube.com/shorts/-20qyKAF0m4",
+   "embed_url": "https://www.youtube.com/embed/-20qyKAF0m4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/-20qyKAF0m4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/-20qyKAF0m4/hqdefault.jpg"
+  },
   {
    "id": "qaZsyQyVK6A",
    "title": "Did Heir Jackson Just Do That?! 😮",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/CPRShmCVD9s?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/CPRShmCVD9s/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/CPRShmCVD9s/hqdefault.jpg"
-  },
-  {
-   "id": "DXI_n-IHbSY",
-   "title": "Before Kansas!! Tyran Stokes Handles EYBL | Oakland Soldiers",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T17:45:13Z",
-   "duration_seconds": 15,
-   "url": "https://www.youtube.com/shorts/DXI_n-IHbSY",
-   "embed_url": "https://www.youtube.com/embed/DXI_n-IHbSY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/DXI_n-IHbSY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/DXI_n-IHbSY/hqdefault.jpg"
-  },
-  {
-   "id": "UcDQRVLgLIo",
-   "title": "Flory Kuminga wasn’t playing fair. | JR EYBL Academy",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T17:15:11Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/UcDQRVLgLIo",
-   "embed_url": "https://www.youtube.com/embed/UcDQRVLgLIo?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/UcDQRVLgLIo/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/UcDQRVLgLIo/hqdefault.jpg"
   }
  ]
 }
