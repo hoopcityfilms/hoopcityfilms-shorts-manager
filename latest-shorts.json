@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T22:00:28+00:00",
- "generated_at_et": "Dec 24, 2026 5:00 PM ET",
+ "generated_at_utc": "2026-12-24T23:04:49+00:00",
+ "generated_at_et": "Dec 24, 2026 6:04 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,42 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "KU2MLkFXaJg",
+   "title": "Working His Way Up the Ranks: Jeremy Duncan ✨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T23:00:05Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/KU2MLkFXaJg",
+   "embed_url": "https://www.youtube.com/embed/KU2MLkFXaJg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/KU2MLkFXaJg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KU2MLkFXaJg/hqdefault.jpg"
+  },
+  {
+   "id": "hG49Cu5AC6U",
+   "title": "Jordan Hopkins wind Tournament MVP! 🔥",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T22:30:24Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/hG49Cu5AC6U",
+   "embed_url": "https://www.youtube.com/embed/hG49Cu5AC6U?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/hG49Cu5AC6U/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/hG49Cu5AC6U/hqdefault.jpg"
+  },
+  {
+   "id": "tgtplhp1hcU",
+   "title": "Tyson Bucher Was a Hidden Gem",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T22:15:32Z",
+   "duration_seconds": 54,
+   "url": "https://www.youtube.com/shorts/tgtplhp1hcU",
+   "embed_url": "https://www.youtube.com/embed/tgtplhp1hcU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/tgtplhp1hcU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/tgtplhp1hcU/hqdefault.jpg"
+  },
   {
    "id": "ILQL3E6oBsI",
    "title": "Aiden Groce is a WALKING BUCKET.",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/X9eYS2MtNIM?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/X9eYS2MtNIM/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/X9eYS2MtNIM/hqdefault.jpg"
-  },
-  {
-   "id": "DDpFe8S8AwY",
-   "title": "Peach Jam Champ Eddie Braswell III Takes over Philly| JR EYBL 2026",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T00:15:01Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/DDpFe8S8AwY",
-   "embed_url": "https://www.youtube.com/embed/DDpFe8S8AwY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/DDpFe8S8AwY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/DDpFe8S8AwY/hqdefault.jpg"
-  },
-  {
-   "id": "amB_mezIEQ4",
-   "title": "Danye Upchurch | JR EYBL 2026",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T23:50:33Z",
-   "duration_seconds": 15,
-   "url": "https://www.youtube.com/shorts/amB_mezIEQ4",
-   "embed_url": "https://www.youtube.com/embed/amB_mezIEQ4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/amB_mezIEQ4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/amB_mezIEQ4/hqdefault.jpg"
-  },
-  {
-   "id": "YwZycNEYi48",
-   "title": "Decari Palmer Buckets at | CP3 Camp 2026",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T23:45:27Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/YwZycNEYi48",
-   "embed_url": "https://www.youtube.com/embed/YwZycNEYi48?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/YwZycNEYi48/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/YwZycNEYi48/hqdefault.jpg"
   }
  ]
 }
