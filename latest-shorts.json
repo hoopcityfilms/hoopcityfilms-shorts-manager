@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T18:08:42+00:00",
- "generated_at_et": "Dec 24, 2026 1:08 PM ET",
+ "generated_at_utc": "2026-12-24T19:17:17+00:00",
+ "generated_at_et": "Dec 24, 2026 2:17 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,34 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 29,
-  "second": 31
+  "main": 30,
+  "second": 30
  },
  "shorts": [
+  {
+   "id": "JYjQo8VHQNs",
+   "title": "Brayden Adams was showing off at NEO Camp. 🤩",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T18:45:20Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/JYjQo8VHQNs",
+   "embed_url": "https://www.youtube.com/embed/JYjQo8VHQNs?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/JYjQo8VHQNs/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/JYjQo8VHQNs/hqdefault.jpg"
+  },
+  {
+   "id": "3j0-mVW4UyY",
+   "title": "Old Footage, Same Ikena Alozie Energy",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T18:30:12Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/3j0-mVW4UyY",
+   "embed_url": "https://www.youtube.com/embed/3j0-mVW4UyY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/3j0-mVW4UyY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/3j0-mVW4UyY/hqdefault.jpg"
+  },
   {
    "id": "dcprUS-iyLc",
    "title": "Tristian Former Is MIXTAPE Ready",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/Bu09wC_Gr3w?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/Bu09wC_Gr3w/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/Bu09wC_Gr3w/hqdefault.jpg"
-  },
-  {
-   "id": "BETmn79hI-Q",
-   "title": "SUBSCRIBE FOR MORE CONTENT!🚨",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T20:34:07Z",
-   "duration_seconds": 31,
-   "url": "https://www.youtube.com/shorts/BETmn79hI-Q",
-   "embed_url": "https://www.youtube.com/embed/BETmn79hI-Q?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/BETmn79hI-Q/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/BETmn79hI-Q/hqdefault.jpg"
-  },
-  {
-   "id": "Ev-z_f83qVE",
-   "title": "Kaden Williams Jr. EYBL Buckets | Houston Hoops EYBL",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T20:15:04Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/Ev-z_f83qVE",
-   "embed_url": "https://www.youtube.com/embed/Ev-z_f83qVE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Ev-z_f83qVE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Ev-z_f83qVE/hqdefault.jpg"
   }
  ]
 }
