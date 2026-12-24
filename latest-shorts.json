@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-23T23:57:49+00:00",
- "generated_at_et": "Dec 23, 2026 6:57 PM ET",
+ "generated_at_utc": "2026-12-24T00:41:55+00:00",
+ "generated_at_et": "Dec 23, 2026 7:41 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,34 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 32,
-  "second": 28
+  "main": 31,
+  "second": 29
  },
  "shorts": [
+  {
+   "id": "5O350f4vrcw",
+   "title": "More Basketball Fans Need to See Isaiah Ortiz! 🥶",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T00:20:00Z",
+   "duration_seconds": 63,
+   "url": "https://www.youtube.com/shorts/5O350f4vrcw",
+   "embed_url": "https://www.youtube.com/embed/5O350f4vrcw?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/5O350f4vrcw/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/5O350f4vrcw/hqdefault.jpg"
+  },
+  {
+   "id": "G5Ct76uZGF8",
+   "title": "A Young Kam Potts Was Already Hooping 👀",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T00:15:11Z",
+   "duration_seconds": 66,
+   "url": "https://www.youtube.com/shorts/G5Ct76uZGF8",
+   "embed_url": "https://www.youtube.com/embed/G5Ct76uZGF8?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/G5Ct76uZGF8/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/G5Ct76uZGF8/hqdefault.jpg"
+  },
   {
    "id": "QTkyFv0yVRY",
    "title": "Sebastian Moreno is ONLY a freshman 😯",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/wzvBBsgnA7Q?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/wzvBBsgnA7Q/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/wzvBBsgnA7Q/hqdefault.jpg"
-  },
-  {
-   "id": "oprjuoPouAc",
-   "title": "2029 Codey Bush Takes on Roseville High School.",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-19T22:34:25Z",
-   "duration_seconds": 11,
-   "url": "https://www.youtube.com/shorts/oprjuoPouAc",
-   "embed_url": "https://www.youtube.com/embed/oprjuoPouAc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/oprjuoPouAc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/oprjuoPouAc/hqdefault.jpg"
-  },
-  {
-   "id": "SoaNWcIoPWM",
-   "title": "2029 Codey Bush is a SHOW to watch!!",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-19T18:40:15Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/SoaNWcIoPWM",
-   "embed_url": "https://www.youtube.com/embed/SoaNWcIoPWM?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/SoaNWcIoPWM/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/SoaNWcIoPWM/hqdefault.jpg"
   }
  ]
 }
