@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T17:30:05+00:00",
- "generated_at_et": "Dec 24, 2026 12:30 PM ET",
+ "generated_at_utc": "2026-12-24T18:08:42+00:00",
+ "generated_at_et": "Dec 24, 2026 1:08 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "dcprUS-iyLc",
+   "title": "Tristian Former Is MIXTAPE Ready",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T18:00:23Z",
+   "duration_seconds": 50,
+   "url": "https://www.youtube.com/shorts/dcprUS-iyLc",
+   "embed_url": "https://www.youtube.com/embed/dcprUS-iyLc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/dcprUS-iyLc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dcprUS-iyLc/hqdefault.jpg"
+  },
+  {
+   "id": "KnYHQyyXz2Y",
+   "title": "Junior County was Ready for College school in High School…",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T17:45:21Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/KnYHQyyXz2Y",
+   "embed_url": "https://www.youtube.com/embed/KnYHQyyXz2Y?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/KnYHQyyXz2Y/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KnYHQyyXz2Y/hqdefault.jpg"
+  },
   {
    "id": "XqDIUc0y5P0",
    "title": "Elijah Ross Brings Something Different to the Floor",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/Ev-z_f83qVE?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/Ev-z_f83qVE/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/Ev-z_f83qVE/hqdefault.jpg"
-  },
-  {
-   "id": "dpUtvS2ilwk",
-   "title": "Amir Richardson at the Rim | Team Melo JR EYBL 2026",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T20:00:13Z",
-   "duration_seconds": 13,
-   "url": "https://www.youtube.com/shorts/dpUtvS2ilwk",
-   "embed_url": "https://www.youtube.com/embed/dpUtvS2ilwk?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/dpUtvS2ilwk/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dpUtvS2ilwk/hqdefault.jpg"
-  },
-  {
-   "id": "4zmQMS7GXDA",
-   "title": "2028 Ethan Vahl made it look easy at EYBL",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T19:30:10Z",
-   "duration_seconds": 15,
-   "url": "https://www.youtube.com/shorts/4zmQMS7GXDA",
-   "embed_url": "https://www.youtube.com/embed/4zmQMS7GXDA?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/4zmQMS7GXDA/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/4zmQMS7GXDA/hqdefault.jpg"
   }
  ]
 }
