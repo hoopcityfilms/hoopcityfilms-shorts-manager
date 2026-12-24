@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T19:17:17+00:00",
- "generated_at_et": "Dec 24, 2026 2:17 PM ET",
+ "generated_at_utc": "2026-12-24T20:03:29+00:00",
+ "generated_at_et": "Dec 24, 2026 3:03 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,42 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "ev6HfqDIqic",
+   "title": "Loud and Clear From King Gibson",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T20:00:16Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/ev6HfqDIqic",
+   "embed_url": "https://www.youtube.com/embed/ev6HfqDIqic?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ev6HfqDIqic/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ev6HfqDIqic/hqdefault.jpg"
+  },
+  {
+   "id": "bY9GOJRAOuk",
+   "title": "AJ Burns highlights at NEO Camp one year ago. 🤑",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-24T19:30:19Z",
+   "duration_seconds": 42,
+   "url": "https://www.youtube.com/shorts/bY9GOJRAOuk",
+   "embed_url": "https://www.youtube.com/embed/bY9GOJRAOuk?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/bY9GOJRAOuk/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/bY9GOJRAOuk/hqdefault.jpg"
+  },
+  {
+   "id": "ZBZVzR-n65k",
+   "title": "Mixtape Material From Anthony Felesi",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-24T19:15:03Z",
+   "duration_seconds": 36,
+   "url": "https://www.youtube.com/shorts/ZBZVzR-n65k",
+   "embed_url": "https://www.youtube.com/embed/ZBZVzR-n65k?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ZBZVzR-n65k/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ZBZVzR-n65k/hqdefault.jpg"
+  },
   {
    "id": "JYjQo8VHQNs",
    "title": "Brayden Adams was showing off at NEO Camp. 🤩",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/XMleta6NzBs?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/XMleta6NzBs/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/XMleta6NzBs/hqdefault.jpg"
-  },
-  {
-   "id": "T8u7GNMU8RU",
-   "title": "Marcus Johnson Highlights | 35-Point Archive",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T21:30:10Z",
-   "duration_seconds": 15,
-   "url": "https://www.youtube.com/shorts/T8u7GNMU8RU",
-   "embed_url": "https://www.youtube.com/embed/T8u7GNMU8RU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/T8u7GNMU8RU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/T8u7GNMU8RU/hqdefault.jpg"
-  },
-  {
-   "id": "dthAQRAQ-bo",
-   "title": "Jordan McDaniel is a BUCKET 😮‍💨| Nike Top 100 Camp 2025",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-22T21:00:27Z",
-   "duration_seconds": 15,
-   "url": "https://www.youtube.com/shorts/dthAQRAQ-bo",
-   "embed_url": "https://www.youtube.com/embed/dthAQRAQ-bo?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/dthAQRAQ-bo/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dthAQRAQ-bo/hqdefault.jpg"
-  },
-  {
-   "id": "Bu09wC_Gr3w",
-   "title": "Pierre Rondo 8th Grade | JR EYBL 2026",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-22T20:45:08Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/Bu09wC_Gr3w",
-   "embed_url": "https://www.youtube.com/embed/Bu09wC_Gr3w?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Bu09wC_Gr3w/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Bu09wC_Gr3w/hqdefault.jpg"
   }
  ]
 }
