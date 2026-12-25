@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T01:51:10+00:00",
- "generated_at_et": "Dec 24, 2026 8:51 PM ET",
+ "generated_at_utc": "2026-12-25T02:39:47+00:00",
+ "generated_at_et": "Dec 24, 2026 9:39 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,34 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 29,
-  "second": 31
+  "main": 30,
+  "second": 30
  },
  "shorts": [
+  {
+   "id": "sx9mjpbBmlA",
+   "title": "Press Play and Thank Us Later — Koi Wilkins Served at Jr. EYBL",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T02:20:32Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/sx9mjpbBmlA",
+   "embed_url": "https://www.youtube.com/embed/sx9mjpbBmlA?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/sx9mjpbBmlA/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/sx9mjpbBmlA/hqdefault.jpg"
+  },
+  {
+   "id": "l9Jpok_Pu4Q",
+   "title": "Steven Reynolds is NICE 😬",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T02:00:05Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/l9Jpok_Pu4Q",
+   "embed_url": "https://www.youtube.com/embed/l9Jpok_Pu4Q?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/l9Jpok_Pu4Q/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/l9Jpok_Pu4Q/hqdefault.jpg"
+  },
   {
    "id": "pTGh8foe4v4",
    "title": "His IQ & Bag is HEAVY: Levi Moore 👀",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/Vb5Al7JZ8LM?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/Vb5Al7JZ8LM/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/Vb5Al7JZ8LM/hqdefault.jpg"
-  },
-  {
-   "id": "deztaeETw-Y",
-   "title": "Jaden Nunn's Game Speaks for Itself",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T17:15:11Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/deztaeETw-Y",
-   "embed_url": "https://www.youtube.com/embed/deztaeETw-Y?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/deztaeETw-Y/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/deztaeETw-Y/hqdefault.jpg"
-  },
-  {
-   "id": "JzGNLa0Vb1w",
-   "title": "Cooper Flagg was a 100% CHEAT CODE in High School. 🔥",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T15:02:53Z",
-   "duration_seconds": 18,
-   "url": "https://www.youtube.com/shorts/JzGNLa0Vb1w",
-   "embed_url": "https://www.youtube.com/embed/JzGNLa0Vb1w?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/JzGNLa0Vb1w/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/JzGNLa0Vb1w/hqdefault.jpg"
   }
  ]
 }
