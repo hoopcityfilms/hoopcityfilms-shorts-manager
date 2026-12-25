@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T23:24:33+00:00",
- "generated_at_et": "Dec 25, 2026 6:24 PM ET",
+ "generated_at_utc": "2026-12-25T23:56:18+00:00",
+ "generated_at_et": "Dec 25, 2026 6:56 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,34 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 31,
+  "second": 29
  },
  "shorts": [
+  {
+   "id": "MQx0NkDb-5g",
+   "title": "Don’t Sleep on RJ Ried, CP3 Camp Highlights… 😮‍💨🔥",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T23:50:17Z",
+   "duration_seconds": 66,
+   "url": "https://www.youtube.com/shorts/MQx0NkDb-5g",
+   "embed_url": "https://www.youtube.com/embed/MQx0NkDb-5g?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/MQx0NkDb-5g/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/MQx0NkDb-5g/hqdefault.jpg"
+  },
+  {
+   "id": "d2nzt5qFjNI",
+   "title": "Ryker Bugler Gives You Plenty to Dream On",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T23:45:00Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/d2nzt5qFjNI",
+   "embed_url": "https://www.youtube.com/embed/d2nzt5qFjNI?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/d2nzt5qFjNI/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/d2nzt5qFjNI/hqdefault.jpg"
+  },
   {
    "id": "Wccutz9URF4",
    "title": "Who's Guarding Kyle Amadi?",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/7T7zP2G5QVw?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/7T7zP2G5QVw/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/7T7zP2G5QVw/hqdefault.jpg"
-  },
-  {
-   "id": "l1T1oQDNtEk",
-   "title": "Sam Israel Is Built for Big Moments 🔥",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T00:50:37Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/l1T1oQDNtEk",
-   "embed_url": "https://www.youtube.com/embed/l1T1oQDNtEk?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/l1T1oQDNtEk/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/l1T1oQDNtEk/hqdefault.jpg"
-  },
-  {
-   "id": "5O350f4vrcw",
-   "title": "More Basketball Fans Need to See Isaiah Ortiz! 🥶",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T00:20:00Z",
-   "duration_seconds": 63,
-   "url": "https://www.youtube.com/shorts/5O350f4vrcw",
-   "embed_url": "https://www.youtube.com/embed/5O350f4vrcw?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/5O350f4vrcw/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/5O350f4vrcw/hqdefault.jpg"
   }
  ]
 }
