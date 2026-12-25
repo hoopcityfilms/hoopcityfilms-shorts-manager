@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T17:57:49+00:00",
- "generated_at_et": "Dec 25, 2026 12:57 PM ET",
+ "generated_at_utc": "2026-12-25T18:36:42+00:00",
+ "generated_at_et": "Dec 25, 2026 1:36 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "NGcwVlYXqQ0",
+   "title": "Omari Smith is Memphis Finest Star 🤩",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T18:30:08Z",
+   "duration_seconds": 30,
+   "url": "https://www.youtube.com/shorts/NGcwVlYXqQ0",
+   "embed_url": "https://www.youtube.com/embed/NGcwVlYXqQ0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/NGcwVlYXqQ0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/NGcwVlYXqQ0/hqdefault.jpg"
+  },
+  {
+   "id": "6fDoklzJvUU",
+   "title": "Khyri Tomlinson is NEXT UP from the DMV🚨",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T18:00:26Z",
+   "duration_seconds": 32,
+   "url": "https://www.youtube.com/shorts/6fDoklzJvUU",
+   "embed_url": "https://www.youtube.com/embed/6fDoklzJvUU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/6fDoklzJvUU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/6fDoklzJvUU/hqdefault.jpg"
+  },
   {
    "id": "s75lbUJXOhs",
    "title": "Michi White maybe the best guard in 2028… 😮‍💨",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/nlzRxwE2En4?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/nlzRxwE2En4/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/nlzRxwE2En4/hqdefault.jpg"
-  },
-  {
-   "id": "m-q3rJRoRBU",
-   "title": "Miles Simpson Is Not Your Average Hooper",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T19:30:16Z",
-   "duration_seconds": 68,
-   "url": "https://www.youtube.com/shorts/m-q3rJRoRBU",
-   "embed_url": "https://www.youtube.com/embed/m-q3rJRoRBU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/m-q3rJRoRBU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/m-q3rJRoRBU/hqdefault.jpg"
-  },
-  {
-   "id": "t8lnkYKe0BQ",
-   "title": "CJ Rosser Jr. is READY for College Basketball!!🚨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T19:15:13Z",
-   "duration_seconds": 57,
-   "url": "https://www.youtube.com/shorts/t8lnkYKe0BQ",
-   "embed_url": "https://www.youtube.com/embed/t8lnkYKe0BQ?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/t8lnkYKe0BQ/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/t8lnkYKe0BQ/hqdefault.jpg"
   }
  ]
 }
