@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T20:27:34+00:00",
- "generated_at_et": "Dec 25, 2026 3:27 PM ET",
+ "generated_at_utc": "2026-12-25T21:03:54+00:00",
+ "generated_at_et": "Dec 25, 2026 4:03 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "RMO-fQBfugc",
+   "title": "This PG Lead his Team to Peach Jam👀: Eddie Braswell III",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T21:00:32Z",
+   "duration_seconds": 52,
+   "url": "https://www.youtube.com/shorts/RMO-fQBfugc",
+   "embed_url": "https://www.youtube.com/embed/RMO-fQBfugc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/RMO-fQBfugc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/RMO-fQBfugc/hqdefault.jpg"
+  },
+  {
+   "id": "fbqBrddcp5c",
+   "title": "His dad went to Michigan State😳: Austin Ockerman is NEXT UP!",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T20:45:36Z",
+   "duration_seconds": 50,
+   "url": "https://www.youtube.com/shorts/fbqBrddcp5c",
+   "embed_url": "https://www.youtube.com/embed/fbqBrddcp5c?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/fbqBrddcp5c/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/fbqBrddcp5c/hqdefault.jpg"
+  },
   {
    "id": "wxKDvi4aElM",
    "title": "Zander Pughsley is TOO MUCH for kids his age.🚨",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/KbjE_bHd0Bg?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/KbjE_bHd0Bg/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/KbjE_bHd0Bg/hqdefault.jpg"
-  },
-  {
-   "id": "9OMGAFHbLDQ",
-   "title": "This Kid Is Different… Austin Goosby in High School was amazing to watch‼️",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T22:15:22Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/9OMGAFHbLDQ",
-   "embed_url": "https://www.youtube.com/embed/9OMGAFHbLDQ?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/9OMGAFHbLDQ/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9OMGAFHbLDQ/hqdefault.jpg"
-  },
-  {
-   "id": "kRbZx-CKDkQ",
-   "title": "Don't Blink When JQ Blackwell Has the Ball 👀",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T21:45:29Z",
-   "duration_seconds": 59,
-   "url": "https://www.youtube.com/shorts/kRbZx-CKDkQ",
-   "embed_url": "https://www.youtube.com/embed/kRbZx-CKDkQ?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/kRbZx-CKDkQ/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/kRbZx-CKDkQ/hqdefault.jpg"
   }
  ]
 }
