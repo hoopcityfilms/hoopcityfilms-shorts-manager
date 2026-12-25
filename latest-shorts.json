@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T21:03:54+00:00",
- "generated_at_et": "Dec 25, 2026 4:03 PM ET",
+ "generated_at_utc": "2026-12-25T21:58:32+00:00",
+ "generated_at_et": "Dec 25, 2026 4:58 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "N1nke1f7b8Q",
+   "title": "BUY STOCK NOW!! CJ Rosser is PRO‼️💯",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T21:45:36Z",
+   "duration_seconds": 54,
+   "url": "https://www.youtube.com/shorts/N1nke1f7b8Q",
+   "embed_url": "https://www.youtube.com/embed/N1nke1f7b8Q?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/N1nke1f7b8Q/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/N1nke1f7b8Q/hqdefault.jpg"
+  },
+  {
+   "id": "BspESl6FDx0",
+   "title": "Preston Samuels Brought the Show❗️",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T21:30:03Z",
+   "duration_seconds": 53,
+   "url": "https://www.youtube.com/shorts/BspESl6FDx0",
+   "embed_url": "https://www.youtube.com/embed/BspESl6FDx0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/BspESl6FDx0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/BspESl6FDx0/hqdefault.jpg"
+  },
   {
    "id": "RMO-fQBfugc",
    "title": "This PG Lead his Team to Peach Jam👀: Eddie Braswell III",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/uiODhCNw3KE?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/uiODhCNw3KE/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/uiODhCNw3KE/hqdefault.jpg"
-  },
-  {
-   "id": "xQWlGjRZF9U",
-   "title": "Remember When Darrius Hawkins Was Doing This?",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T23:00:20Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/xQWlGjRZF9U",
-   "embed_url": "https://www.youtube.com/embed/xQWlGjRZF9U?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/xQWlGjRZF9U/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/xQWlGjRZF9U/hqdefault.jpg"
-  },
-  {
-   "id": "KbjE_bHd0Bg",
-   "title": "Chase Davis Is Quietly Putting On a Show",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T22:30:19Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/KbjE_bHd0Bg",
-   "embed_url": "https://www.youtube.com/embed/KbjE_bHd0Bg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/KbjE_bHd0Bg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KbjE_bHd0Bg/hqdefault.jpg"
   }
  ]
 }
