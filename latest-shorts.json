@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T18:36:42+00:00",
- "generated_at_et": "Dec 25, 2026 1:36 PM ET",
+ "generated_at_utc": "2026-12-25T19:35:21+00:00",
+ "generated_at_et": "Dec 25, 2026 2:35 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,46 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 31,
-  "second": 29
+  "main": 30,
+  "second": 30
  },
  "shorts": [
+  {
+   "id": "ktCqFpqJYO8",
+   "title": "Dues Paid, Game Recognized — Cash Boykin",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T19:30:28Z",
+   "duration_seconds": 45,
+   "url": "https://www.youtube.com/shorts/ktCqFpqJYO8",
+   "embed_url": "https://www.youtube.com/embed/ktCqFpqJYO8?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ktCqFpqJYO8/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ktCqFpqJYO8/hqdefault.jpg"
+  },
+  {
+   "id": "XKc165OWshg",
+   "title": "Carter Abrahams CRASH OUT was Valid! 💯",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T19:15:00Z",
+   "duration_seconds": 56,
+   "url": "https://www.youtube.com/shorts/XKc165OWshg",
+   "embed_url": "https://www.youtube.com/embed/XKc165OWshg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/XKc165OWshg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/XKc165OWshg/hqdefault.jpg"
+  },
+  {
+   "id": "Dvt_tY-eUog",
+   "title": "Enzo Lee Had Something to Prove!💯",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T18:45:29Z",
+   "duration_seconds": 41,
+   "url": "https://www.youtube.com/shorts/Dvt_tY-eUog",
+   "embed_url": "https://www.youtube.com/embed/Dvt_tY-eUog?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Dvt_tY-eUog/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Dvt_tY-eUog/hqdefault.jpg"
+  },
   {
    "id": "NGcwVlYXqQ0",
    "title": "Omari Smith is Memphis Finest Star 🤩",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/yOR11q19mcA?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/yOR11q19mcA/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/yOR11q19mcA/hqdefault.jpg"
-  },
-  {
-   "id": "YS_Zm5ZMt3o",
-   "title": "2027 Lottery pick? 👀 Marcus Spears Jr. has been killing at Texas,",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T20:45:06Z",
-   "duration_seconds": 38,
-   "url": "https://www.youtube.com/shorts/YS_Zm5ZMt3o",
-   "embed_url": "https://www.youtube.com/embed/YS_Zm5ZMt3o?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/YS_Zm5ZMt3o/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/YS_Zm5ZMt3o/hqdefault.jpg"
-  },
-  {
-   "id": "1oV-aKpMX0Q",
-   "title": "We've Been Watching Deloni Pughsley for a Minute!",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T20:15:35Z",
-   "duration_seconds": 54,
-   "url": "https://www.youtube.com/shorts/1oV-aKpMX0Q",
-   "embed_url": "https://www.youtube.com/embed/1oV-aKpMX0Q?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/1oV-aKpMX0Q/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/1oV-aKpMX0Q/hqdefault.jpg"
-  },
-  {
-   "id": "nlzRxwE2En4",
-   "title": "May you NEVER Forget his Name: Cayden Daughtry, 50 Points vs RWE.😳",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T20:00:25Z",
-   "duration_seconds": 64,
-   "url": "https://www.youtube.com/shorts/nlzRxwE2En4",
-   "embed_url": "https://www.youtube.com/embed/nlzRxwE2En4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/nlzRxwE2En4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/nlzRxwE2En4/hqdefault.jpg"
   }
  ]
 }
