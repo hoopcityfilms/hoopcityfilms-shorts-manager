@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T00:39:28+00:00",
- "generated_at_et": "Dec 24, 2026 7:39 PM ET",
+ "generated_at_utc": "2026-12-25T01:51:10+00:00",
+ "generated_at_et": "Dec 24, 2026 8:51 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,70 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "pTGh8foe4v4",
+   "title": "His IQ & Bag is HEAVY: Levi Moore 👀",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T01:50:38Z",
+   "duration_seconds": 55,
+   "url": "https://www.youtube.com/shorts/pTGh8foe4v4",
+   "embed_url": "https://www.youtube.com/embed/pTGh8foe4v4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/pTGh8foe4v4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/pTGh8foe4v4/hqdefault.jpg"
+  },
+  {
+   "id": "8TiPcmWRy8Q",
+   "title": "Take a Minute and Watch Trey Edwards Work",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T01:20:09Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/8TiPcmWRy8Q",
+   "embed_url": "https://www.youtube.com/embed/8TiPcmWRy8Q?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/8TiPcmWRy8Q/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/8TiPcmWRy8Q/hqdefault.jpg"
+  },
+  {
+   "id": "wjFjxIhirEQ",
+   "title": "2028 KJ Goodwin put in work at EYBL",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T01:15:31Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/wjFjxIhirEQ",
+   "embed_url": "https://www.youtube.com/embed/wjFjxIhirEQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/wjFjxIhirEQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/wjFjxIhirEQ/hqdefault.jpg"
+  },
+  {
+   "id": "bOThplshhqQ",
+   "title": "Deuce Hunt Is Developing Nicely",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T00:50:35Z",
+   "duration_seconds": 50,
+   "url": "https://www.youtube.com/shorts/bOThplshhqQ",
+   "embed_url": "https://www.youtube.com/embed/bOThplshhqQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/bOThplshhqQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/bOThplshhqQ/hqdefault.jpg"
+  },
+  {
+   "id": "vInDTxI0BVU",
+   "title": "Pierce Paul Keeps Revealing More Layers CERTIFIED SNIPER 🔥",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T00:45:32Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/vInDTxI0BVU",
+   "embed_url": "https://www.youtube.com/embed/vInDTxI0BVU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/vInDTxI0BVU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/vInDTxI0BVU/hqdefault.jpg"
+  },
   {
    "id": "iSvTrY8kHag",
    "title": "6’6” DJ Parker Represents the Next Generation 👀",
@@ -683,66 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/JzGNLa0Vb1w?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/JzGNLa0Vb1w/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/JzGNLa0Vb1w/hqdefault.jpg"
-  },
-  {
-   "id": "8N425qwrWwg",
-   "title": "Blocked by Cooper Flagg 🚫🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T14:27:26Z",
-   "duration_seconds": 8,
-   "url": "https://www.youtube.com/shorts/8N425qwrWwg",
-   "embed_url": "https://www.youtube.com/embed/8N425qwrWwg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/8N425qwrWwg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/8N425qwrWwg/hqdefault.jpg"
-  },
-  {
-   "id": "ndzwyKEub8o",
-   "title": "JJ Smith Dunk | JR EYBL 2026",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T02:45:05Z",
-   "duration_seconds": 13,
-   "url": "https://www.youtube.com/shorts/ndzwyKEub8o",
-   "embed_url": "https://www.youtube.com/embed/ndzwyKEub8o?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ndzwyKEub8o/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ndzwyKEub8o/hqdefault.jpg"
-  },
-  {
-   "id": "JNdomIZ1VtA",
-   "title": "5’1” Trey Horton was getting it done!😳  | All Ohio highlights",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T02:20:36Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/JNdomIZ1VtA",
-   "embed_url": "https://www.youtube.com/embed/JNdomIZ1VtA?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/JNdomIZ1VtA/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/JNdomIZ1VtA/hqdefault.jpg"
-  },
-  {
-   "id": "KKBoJYHnjHI",
-   "title": "Aman Pickens Highlights | Balliswife Camp 2024",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T02:00:00Z",
-   "duration_seconds": 15,
-   "url": "https://www.youtube.com/shorts/KKBoJYHnjHI",
-   "embed_url": "https://www.youtube.com/embed/KKBoJYHnjHI?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/KKBoJYHnjHI/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KKBoJYHnjHI/hqdefault.jpg"
-  },
-  {
-   "id": "pEKJ7QaYHIo",
-   "title": "Tanner Morgan is NICE 🤩 | Georgia Stars EYBL Archive",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T01:50:27Z",
-   "duration_seconds": 13,
-   "url": "https://www.youtube.com/shorts/pEKJ7QaYHIo",
-   "embed_url": "https://www.youtube.com/embed/pEKJ7QaYHIo?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/pEKJ7QaYHIo/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/pEKJ7QaYHIo/hqdefault.jpg"
   }
  ]
 }
