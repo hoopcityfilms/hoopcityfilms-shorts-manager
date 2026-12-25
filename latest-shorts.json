@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T17:04:51+00:00",
- "generated_at_et": "Dec 25, 2026 12:04 PM ET",
+ "generated_at_utc": "2026-12-25T17:57:49+00:00",
+ "generated_at_et": "Dec 25, 2026 12:57 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "s75lbUJXOhs",
+   "title": "Michi White maybe the best guard in 2028… 😮‍💨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T17:45:03Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/s75lbUJXOhs",
+   "embed_url": "https://www.youtube.com/embed/s75lbUJXOhs?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/s75lbUJXOhs/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/s75lbUJXOhs/hqdefault.jpg"
+  },
+  {
+   "id": "gibow9XibD0",
+   "title": "King Harris Pulled up to Memphis on a mission. 😤",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T17:15:23Z",
+   "duration_seconds": 50,
+   "url": "https://www.youtube.com/shorts/gibow9XibD0",
+   "embed_url": "https://www.youtube.com/embed/gibow9XibD0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/gibow9XibD0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/gibow9XibD0/hqdefault.jpg"
+  },
   {
    "id": "dmn8yUT-EeU",
    "title": "Messiah Lancaster at NGS Camp, Pro tools.",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/t8lnkYKe0BQ?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/t8lnkYKe0BQ/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/t8lnkYKe0BQ/hqdefault.jpg"
-  },
-  {
-   "id": "zgDbTXLsJRQ",
-   "title": "This Is What Real Potential Looks Like — Davion Thompson",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T18:45:10Z",
-   "duration_seconds": 41,
-   "url": "https://www.youtube.com/shorts/zgDbTXLsJRQ",
-   "embed_url": "https://www.youtube.com/embed/zgDbTXLsJRQ?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/zgDbTXLsJRQ/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/zgDbTXLsJRQ/hqdefault.jpg"
-  },
-  {
-   "id": "R4xVbq7GGqA",
-   "title": "Taylen Kinney had Serious Game before Kansas. #67",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T18:30:19Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/R4xVbq7GGqA",
-   "embed_url": "https://www.youtube.com/embed/R4xVbq7GGqA?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/R4xVbq7GGqA/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/R4xVbq7GGqA/hqdefault.jpg"
   }
  ]
 }
