@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T03:44:03+00:00",
- "generated_at_et": "Dec 24, 2026 10:44 PM ET",
+ "generated_at_utc": "2026-12-25T17:04:51+00:00",
+ "generated_at_et": "Dec 25, 2026 12:04 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 31,
+  "second": 29
  },
  "shorts": [
+  {
+   "id": "dmn8yUT-EeU",
+   "title": "Messiah Lancaster at NGS Camp, Pro tools.",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T17:00:14Z",
+   "duration_seconds": 41,
+   "url": "https://www.youtube.com/shorts/dmn8yUT-EeU",
+   "embed_url": "https://www.youtube.com/embed/dmn8yUT-EeU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/dmn8yUT-EeU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dmn8yUT-EeU/hqdefault.jpg"
+  },
   {
    "id": "eMDRDHltYIY",
    "title": "Mo Williams son Mason Williams Made Every Possession Count vs Prolific.",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/R4xVbq7GGqA?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/R4xVbq7GGqA/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/R4xVbq7GGqA/hqdefault.jpg"
-  },
-  {
-   "id": "pbARg-3wM0w",
-   "title": "A Look Back at Will Conroy Jr.",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T18:00:33Z",
-   "duration_seconds": 46,
-   "url": "https://www.youtube.com/shorts/pbARg-3wM0w",
-   "embed_url": "https://www.youtube.com/embed/pbARg-3wM0w?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/pbARg-3wM0w/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/pbARg-3wM0w/hqdefault.jpg"
   }
  ]
 }
