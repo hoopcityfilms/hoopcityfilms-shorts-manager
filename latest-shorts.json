@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T19:35:21+00:00",
- "generated_at_et": "Dec 25, 2026 2:35 PM ET",
+ "generated_at_utc": "2026-12-25T20:27:34+00:00",
+ "generated_at_et": "Dec 25, 2026 3:27 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "wxKDvi4aElM",
+   "title": "Zander Pughsley is TOO MUCH for kids his age.🚨",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T20:15:01Z",
+   "duration_seconds": 49,
+   "url": "https://www.youtube.com/shorts/wxKDvi4aElM",
+   "embed_url": "https://www.youtube.com/embed/wxKDvi4aElM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/wxKDvi4aElM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/wxKDvi4aElM/hqdefault.jpg"
+  },
+  {
+   "id": "BrZRGuzf6n4",
+   "title": "He asked up to film so we did… Nate Rodriguez Delivered!",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T20:00:02Z",
+   "duration_seconds": 62,
+   "url": "https://www.youtube.com/shorts/BrZRGuzf6n4",
+   "embed_url": "https://www.youtube.com/embed/BrZRGuzf6n4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/BrZRGuzf6n4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/BrZRGuzf6n4/hqdefault.jpg"
+  },
   {
    "id": "ktCqFpqJYO8",
    "title": "Dues Paid, Game Recognized — Cash Boykin",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/kRbZx-CKDkQ?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/kRbZx-CKDkQ/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/kRbZx-CKDkQ/hqdefault.jpg"
-  },
-  {
-   "id": "fSnbB21CUU0",
-   "title": "Reese Alston Makes It Look Easy!",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T21:30:15Z",
-   "duration_seconds": 70,
-   "url": "https://www.youtube.com/shorts/fSnbB21CUU0",
-   "embed_url": "https://www.youtube.com/embed/fSnbB21CUU0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/fSnbB21CUU0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/fSnbB21CUU0/hqdefault.jpg"
-  },
-  {
-   "id": "yOR11q19mcA",
-   "title": "The Gym Got Loud When Zaire Colbert Got Going",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T21:00:14Z",
-   "duration_seconds": 58,
-   "url": "https://www.youtube.com/shorts/yOR11q19mcA",
-   "embed_url": "https://www.youtube.com/embed/yOR11q19mcA?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/yOR11q19mcA/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/yOR11q19mcA/hqdefault.jpg"
   }
  ]
 }
