@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-24T23:57:14+00:00",
- "generated_at_et": "Dec 24, 2026 6:57 PM ET",
+ "generated_at_utc": "2026-12-25T00:39:28+00:00",
+ "generated_at_et": "Dec 24, 2026 7:39 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "iSvTrY8kHag",
+   "title": "6’6” DJ Parker Represents the Next Generation 👀",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T00:20:03Z",
+   "duration_seconds": 52,
+   "url": "https://www.youtube.com/shorts/iSvTrY8kHag",
+   "embed_url": "https://www.youtube.com/embed/iSvTrY8kHag?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/iSvTrY8kHag/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/iSvTrY8kHag/hqdefault.jpg"
+  },
+  {
+   "id": "l_Gp2hBy-Ow",
+   "title": "Is Wayne Scott Jr. Leading the Next Wave?",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T00:15:11Z",
+   "duration_seconds": 52,
+   "url": "https://www.youtube.com/shorts/l_Gp2hBy-Ow",
+   "embed_url": "https://www.youtube.com/embed/l_Gp2hBy-Ow?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/l_Gp2hBy-Ow/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/l_Gp2hBy-Ow/hqdefault.jpg"
+  },
   {
    "id": "K2jhhgRRoDc",
    "title": "What Do the Comments Think About JJ Carrier?",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/pEKJ7QaYHIo?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/pEKJ7QaYHIo/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/pEKJ7QaYHIo/hqdefault.jpg"
-  },
-  {
-   "id": "EDGqlkwjqbE",
-   "title": "Josh Lindsay  | Uncle Drew 2026",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T01:20:39Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/EDGqlkwjqbE",
-   "embed_url": "https://www.youtube.com/embed/EDGqlkwjqbE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/EDGqlkwjqbE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/EDGqlkwjqbE/hqdefault.jpg"
-  },
-  {
-   "id": "Lc4EfvU6D6M",
-   "title": "Tyson Darko was Hooping! | Uncle Drew 2026",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T01:15:37Z",
-   "duration_seconds": 14,
-   "url": "https://www.youtube.com/shorts/Lc4EfvU6D6M",
-   "embed_url": "https://www.youtube.com/embed/Lc4EfvU6D6M?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Lc4EfvU6D6M/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Lc4EfvU6D6M/hqdefault.jpg"
   }
  ]
 }
