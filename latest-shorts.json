@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T22:33:57+00:00",
- "generated_at_et": "Dec 25, 2026 5:33 PM ET",
+ "generated_at_utc": "2026-12-25T23:24:33+00:00",
+ "generated_at_et": "Dec 25, 2026 6:24 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "Wccutz9URF4",
+   "title": "Who's Guarding Kyle Amadi?",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T23:15:33Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/Wccutz9URF4",
+   "embed_url": "https://www.youtube.com/embed/Wccutz9URF4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Wccutz9URF4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Wccutz9URF4/hqdefault.jpg"
+  },
+  {
+   "id": "beYBNHHhJaY",
+   "title": "Aydin Garth is MSHTV Shifty. FOR REAL‼️😳 @MSHTVOfficial",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T23:00:11Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/beYBNHHhJaY",
+   "embed_url": "https://www.youtube.com/embed/beYBNHHhJaY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/beYBNHHhJaY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/beYBNHHhJaY/hqdefault.jpg"
+  },
   {
    "id": "SR2GFxmAxqw",
    "title": "Mic'd Up ENERGY at Nike Top 100 Camp!!",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/5O350f4vrcw?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/5O350f4vrcw/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/5O350f4vrcw/hqdefault.jpg"
-  },
-  {
-   "id": "G5Ct76uZGF8",
-   "title": "A Young Kam Potts Was Already Hooping 👀",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T00:15:11Z",
-   "duration_seconds": 66,
-   "url": "https://www.youtube.com/shorts/G5Ct76uZGF8",
-   "embed_url": "https://www.youtube.com/embed/G5Ct76uZGF8?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/G5Ct76uZGF8/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/G5Ct76uZGF8/hqdefault.jpg"
-  },
-  {
-   "id": "QTkyFv0yVRY",
-   "title": "Sebastian Moreno is ONLY a freshman 😯",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T23:50:19Z",
-   "duration_seconds": 62,
-   "url": "https://www.youtube.com/shorts/QTkyFv0yVRY",
-   "embed_url": "https://www.youtube.com/embed/QTkyFv0yVRY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/QTkyFv0yVRY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/QTkyFv0yVRY/hqdefault.jpg"
   }
  ]
 }
