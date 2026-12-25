@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T21:58:32+00:00",
- "generated_at_et": "Dec 25, 2026 4:58 PM ET",
+ "generated_at_utc": "2026-12-25T22:33:57+00:00",
+ "generated_at_et": "Dec 25, 2026 5:33 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "SR2GFxmAxqw",
+   "title": "Mic'd Up ENERGY at Nike Top 100 Camp!!",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-25T22:30:32Z",
+   "duration_seconds": 58,
+   "url": "https://www.youtube.com/shorts/SR2GFxmAxqw",
+   "embed_url": "https://www.youtube.com/embed/SR2GFxmAxqw?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/SR2GFxmAxqw/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/SR2GFxmAxqw/hqdefault.jpg"
+  },
+  {
+   "id": "WAGDwuCgSok",
+   "title": "Sam Israel Toying w/ Defenders.",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T22:15:10Z",
+   "duration_seconds": 58,
+   "url": "https://www.youtube.com/shorts/WAGDwuCgSok",
+   "embed_url": "https://www.youtube.com/embed/WAGDwuCgSok?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/WAGDwuCgSok/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WAGDwuCgSok/hqdefault.jpg"
+  },
   {
    "id": "N1nke1f7b8Q",
    "title": "BUY STOCK NOW!! CJ Rosser is PRO‼️💯",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/QTkyFv0yVRY?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/QTkyFv0yVRY/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/QTkyFv0yVRY/hqdefault.jpg"
-  },
-  {
-   "id": "COwIWSn45G8",
-   "title": "Just like pops. 🔥 Thad Young Jr. At CP3 Camp",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T23:45:25Z",
-   "duration_seconds": 15,
-   "url": "https://www.youtube.com/shorts/COwIWSn45G8",
-   "embed_url": "https://www.youtube.com/embed/COwIWSn45G8?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/COwIWSn45G8/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/COwIWSn45G8/hqdefault.jpg"
-  },
-  {
-   "id": "uiODhCNw3KE",
-   "title": "How Good Can Jayden Jeudy Become?",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-23T23:15:20Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/uiODhCNw3KE",
-   "embed_url": "https://www.youtube.com/embed/uiODhCNw3KE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/uiODhCNw3KE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/uiODhCNw3KE/hqdefault.jpg"
   }
  ]
 }
