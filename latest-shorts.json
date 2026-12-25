@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T02:39:47+00:00",
- "generated_at_et": "Dec 24, 2026 9:39 PM ET",
+ "generated_at_utc": "2026-12-25T03:44:03+00:00",
+ "generated_at_et": "Dec 24, 2026 10:44 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "eMDRDHltYIY",
+   "title": "Mo Williams son Mason Williams Made Every Possession Count vs Prolific.",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-25T02:45:01Z",
+   "duration_seconds": 46,
+   "url": "https://www.youtube.com/shorts/eMDRDHltYIY",
+   "embed_url": "https://www.youtube.com/embed/eMDRDHltYIY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/eMDRDHltYIY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/eMDRDHltYIY/hqdefault.jpg"
+  },
   {
    "id": "sx9mjpbBmlA",
    "title": "Press Play and Thank Us Later — Koi Wilkins Served at Jr. EYBL",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/pbARg-3wM0w?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/pbARg-3wM0w/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/pbARg-3wM0w/hqdefault.jpg"
-  },
-  {
-   "id": "Vb5Al7JZ8LM",
-   "title": "6’8” Point Guard 😳 Dalano Banton was efficient.",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-23T17:45:06Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/Vb5Al7JZ8LM",
-   "embed_url": "https://www.youtube.com/embed/Vb5Al7JZ8LM?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Vb5Al7JZ8LM/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Vb5Al7JZ8LM/hqdefault.jpg"
   }
  ]
 }
