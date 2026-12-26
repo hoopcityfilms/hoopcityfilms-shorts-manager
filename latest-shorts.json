@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T19:12:16+00:00",
- "generated_at_et": "Dec 26, 2026 2:12 PM ET",
+ "generated_at_utc": "2026-12-26T19:56:08+00:00",
+ "generated_at_et": "Dec 26, 2026 2:56 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "WsciMJiKrDQ",
+   "title": "Amon Pickens GOES at Christian Bell 😳 @MSHTVOfficial",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T19:30:31Z",
+   "duration_seconds": 45,
+   "url": "https://www.youtube.com/shorts/WsciMJiKrDQ",
+   "embed_url": "https://www.youtube.com/embed/WsciMJiKrDQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/WsciMJiKrDQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WsciMJiKrDQ/hqdefault.jpg"
+  },
+  {
+   "id": "9CDcHRf2NXY",
+   "title": "The Heritage of Hoops Lives in Journey Paige",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T19:15:19Z",
+   "duration_seconds": 44,
+   "url": "https://www.youtube.com/shorts/9CDcHRf2NXY",
+   "embed_url": "https://www.youtube.com/embed/9CDcHRf2NXY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/9CDcHRf2NXY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9CDcHRf2NXY/hqdefault.jpg"
+  },
   {
    "id": "iUEdai5zUKQ",
    "title": "Pierre Rondo Jr. is the GOODS… 🔥",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/RxPm3J1gR2A?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/RxPm3J1gR2A/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/RxPm3J1gR2A/hqdefault.jpg"
-  },
-  {
-   "id": "4K9dGqZXBQM",
-   "title": "Baby Rob Dillingham?! 👀😬",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T20:15:20Z",
-   "duration_seconds": 46,
-   "url": "https://www.youtube.com/shorts/4K9dGqZXBQM",
-   "embed_url": "https://www.youtube.com/embed/4K9dGqZXBQM?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/4K9dGqZXBQM/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/4K9dGqZXBQM/hqdefault.jpg"
-  },
-  {
-   "id": "ev6HfqDIqic",
-   "title": "Loud and Clear From King Gibson",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T20:00:16Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/ev6HfqDIqic",
-   "embed_url": "https://www.youtube.com/embed/ev6HfqDIqic?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ev6HfqDIqic/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ev6HfqDIqic/hqdefault.jpg"
   }
  ]
 }
