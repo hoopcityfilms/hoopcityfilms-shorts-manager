@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T21:26:11+00:00",
- "generated_at_et": "Dec 26, 2026 4:26 PM ET",
+ "generated_at_utc": "2026-12-26T21:58:11+00:00",
+ "generated_at_et": "Dec 26, 2026 4:58 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,46 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "ML7lf1COxxg",
+   "title": "Archive Gold: Tanner",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T21:45:33Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/ML7lf1COxxg",
+   "embed_url": "https://www.youtube.com/embed/ML7lf1COxxg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ML7lf1COxxg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ML7lf1COxxg/hqdefault.jpg"
+  },
+  {
+   "id": "sw4BEJNPejg",
+   "title": "Tanner is MOTION x @MSHTVOfficial",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T21:45:01Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/sw4BEJNPejg",
+   "embed_url": "https://www.youtube.com/embed/sw4BEJNPejg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/sw4BEJNPejg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/sw4BEJNPejg/hqdefault.jpg"
+  },
+  {
+   "id": "WOFiIrB3PIA",
+   "title": "Josh Clark - Crossover is AI. 😬",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T21:30:22Z",
+   "duration_seconds": 54,
+   "url": "https://www.youtube.com/shorts/WOFiIrB3PIA",
+   "embed_url": "https://www.youtube.com/embed/WOFiIrB3PIA?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/WOFiIrB3PIA/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WOFiIrB3PIA/hqdefault.jpg"
+  },
   {
    "id": "uQKmjBtK_og",
    "title": "Zac Randolph CALLED Game! 😳🔥",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/cZdxm7Nrkk0?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/cZdxm7Nrkk0/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/cZdxm7Nrkk0/hqdefault.jpg"
-  },
-  {
-   "id": "KU2MLkFXaJg",
-   "title": "Working His Way Up the Ranks: Jeremy Duncan ✨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T23:00:05Z",
-   "duration_seconds": 57,
-   "url": "https://www.youtube.com/shorts/KU2MLkFXaJg",
-   "embed_url": "https://www.youtube.com/embed/KU2MLkFXaJg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/KU2MLkFXaJg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KU2MLkFXaJg/hqdefault.jpg"
-  },
-  {
-   "id": "hG49Cu5AC6U",
-   "title": "Jordan Hopkins wind Tournament MVP! 🔥",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T22:30:24Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/hG49Cu5AC6U",
-   "embed_url": "https://www.youtube.com/embed/hG49Cu5AC6U?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/hG49Cu5AC6U/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/hG49Cu5AC6U/hqdefault.jpg"
-  },
-  {
-   "id": "tgtplhp1hcU",
-   "title": "Tyson Bucher Was a Hidden Gem",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T22:15:32Z",
-   "duration_seconds": 54,
-   "url": "https://www.youtube.com/shorts/tgtplhp1hcU",
-   "embed_url": "https://www.youtube.com/embed/tgtplhp1hcU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/tgtplhp1hcU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/tgtplhp1hcU/hqdefault.jpg"
   }
  ]
 }
