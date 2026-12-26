@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T19:56:08+00:00",
- "generated_at_et": "Dec 26, 2026 2:56 PM ET",
+ "generated_at_utc": "2026-12-26T20:22:50+00:00",
+ "generated_at_et": "Dec 26, 2026 3:22 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "lQ1G77GCYtc",
+   "title": "Kayden Williams is a SHOW Everytime 🎬🤩",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T20:15:17Z",
+   "duration_seconds": 49,
+   "url": "https://www.youtube.com/shorts/lQ1G77GCYtc",
+   "embed_url": "https://www.youtube.com/embed/lQ1G77GCYtc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/lQ1G77GCYtc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/lQ1G77GCYtc/hqdefault.jpg"
+  },
+  {
+   "id": "1IpFiSHuJMg",
+   "title": "Owen Mickschi Is Calm about His Business",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T20:00:14Z",
+   "duration_seconds": 47,
+   "url": "https://www.youtube.com/shorts/1IpFiSHuJMg",
+   "embed_url": "https://www.youtube.com/embed/1IpFiSHuJMg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/1IpFiSHuJMg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/1IpFiSHuJMg/hqdefault.jpg"
+  },
   {
    "id": "WsciMJiKrDQ",
    "title": "Amon Pickens GOES at Christian Bell 😳 @MSHTVOfficial",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/MXKWI5jLkfE?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/MXKWI5jLkfE/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/MXKWI5jLkfE/hqdefault.jpg"
-  },
-  {
-   "id": "ay-_jjZX1J4",
-   "title": "Max Damas Introduces Himself",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T21:00:28Z",
-   "duration_seconds": 44,
-   "url": "https://www.youtube.com/shorts/ay-_jjZX1J4",
-   "embed_url": "https://www.youtube.com/embed/ay-_jjZX1J4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ay-_jjZX1J4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ay-_jjZX1J4/hqdefault.jpg"
-  },
-  {
-   "id": "RxPm3J1gR2A",
-   "title": "The Full Picture of Jaxon Davis 🎬",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T20:45:12Z",
-   "duration_seconds": 52,
-   "url": "https://www.youtube.com/shorts/RxPm3J1gR2A",
-   "embed_url": "https://www.youtube.com/embed/RxPm3J1gR2A?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/RxPm3J1gR2A/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/RxPm3J1gR2A/hqdefault.jpg"
   }
  ]
 }
