@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T00:35:57+00:00",
- "generated_at_et": "Dec 25, 2026 7:35 PM ET",
+ "generated_at_utc": "2026-12-26T01:46:52+00:00",
+ "generated_at_et": "Dec 25, 2026 8:46 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,54 @@
   "second": 28
  },
  "shorts": [
+  {
+   "id": "J1Cz0a-xyqg",
+   "title": "Kobe Morgan Wouldn't Let His Team Lose",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T01:20:08Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/J1Cz0a-xyqg",
+   "embed_url": "https://www.youtube.com/embed/J1Cz0a-xyqg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/J1Cz0a-xyqg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/J1Cz0a-xyqg/hqdefault.jpg"
+  },
+  {
+   "id": "WKaYdFjfAso",
+   "title": "The Big stage brought the best out of Isaiah, 24 Points 🔥",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T01:15:04Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/WKaYdFjfAso",
+   "embed_url": "https://www.youtube.com/embed/WKaYdFjfAso?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/WKaYdFjfAso/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WKaYdFjfAso/hqdefault.jpg"
+  },
+  {
+   "id": "CeUR5flZ_zk",
+   "title": "How Would You Guard King Harris & Darius Hawkins @MSHTVOfficial",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T00:50:34Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/CeUR5flZ_zk",
+   "embed_url": "https://www.youtube.com/embed/CeUR5flZ_zk?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/CeUR5flZ_zk/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/CeUR5flZ_zk/hqdefault.jpg"
+  },
+  {
+   "id": "mN8vLLDDd9g",
+   "title": "Sam Israel vs Josiah King 🔥",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T00:45:25Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/mN8vLLDDd9g",
+   "embed_url": "https://www.youtube.com/embed/mN8vLLDDd9g?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/mN8vLLDDd9g/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/mN8vLLDDd9g/hqdefault.jpg"
+  },
   {
    "id": "Qm6drLmKBgg",
    "title": "Praise & Christian Continue to Grow in the Backcourt together.",
@@ -695,54 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/_GFff0i4vkY?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/_GFff0i4vkY/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/_GFff0i4vkY/hqdefault.jpg"
-  },
-  {
-   "id": "-20qyKAF0m4",
-   "title": "Deloni Pughsley first game back, He’s READY to GO!",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T06:21:51Z",
-   "duration_seconds": 37,
-   "url": "https://www.youtube.com/shorts/-20qyKAF0m4",
-   "embed_url": "https://www.youtube.com/embed/-20qyKAF0m4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/-20qyKAF0m4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/-20qyKAF0m4/hqdefault.jpg"
-  },
-  {
-   "id": "qaZsyQyVK6A",
-   "title": "Did Heir Jackson Just Do That?! 😮",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T02:45:32Z",
-   "duration_seconds": 37,
-   "url": "https://www.youtube.com/shorts/qaZsyQyVK6A",
-   "embed_url": "https://www.youtube.com/embed/qaZsyQyVK6A?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/qaZsyQyVK6A/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/qaZsyQyVK6A/hqdefault.jpg"
-  },
-  {
-   "id": "xCkYjzatuWk",
-   "title": "Corrigan Ajunwa Is Letting His Game Do the Talking",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T02:20:18Z",
-   "duration_seconds": 58,
-   "url": "https://www.youtube.com/shorts/xCkYjzatuWk",
-   "embed_url": "https://www.youtube.com/embed/xCkYjzatuWk?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/xCkYjzatuWk/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/xCkYjzatuWk/hqdefault.jpg"
-  },
-  {
-   "id": "O3_4FaspEp4",
-   "title": "He’s a Player. Donell Stephenson at NEO Camp. 🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T02:00:00Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/O3_4FaspEp4",
-   "embed_url": "https://www.youtube.com/embed/O3_4FaspEp4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/O3_4FaspEp4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/O3_4FaspEp4/hqdefault.jpg"
   }
  ]
 }
