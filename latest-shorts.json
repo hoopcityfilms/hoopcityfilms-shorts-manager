@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T21:58:11+00:00",
- "generated_at_et": "Dec 26, 2026 4:58 PM ET",
+ "generated_at_utc": "2026-12-26T22:26:13+00:00",
+ "generated_at_et": "Dec 26, 2026 5:26 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,21 +20,21 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 29,
-  "second": 31
+  "main": 30,
+  "second": 30
  },
  "shorts": [
   {
-   "id": "ML7lf1COxxg",
-   "title": "Archive Gold: Tanner",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T21:45:33Z",
-   "duration_seconds": 57,
-   "url": "https://www.youtube.com/shorts/ML7lf1COxxg",
-   "embed_url": "https://www.youtube.com/embed/ML7lf1COxxg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ML7lf1COxxg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ML7lf1COxxg/hqdefault.jpg"
+   "id": "1QTA5Y7Ijr0",
+   "title": "Sam Israel is too quick for himself. 🥴",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T22:15:22Z",
+   "duration_seconds": 47,
+   "url": "https://www.youtube.com/shorts/1QTA5Y7Ijr0",
+   "embed_url": "https://www.youtube.com/embed/1QTA5Y7Ijr0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/1QTA5Y7Ijr0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/1QTA5Y7Ijr0/hqdefault.jpg"
   },
   {
    "id": "sw4BEJNPejg",
