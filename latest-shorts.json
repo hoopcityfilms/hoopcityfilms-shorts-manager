@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T17:54:33+00:00",
- "generated_at_et": "Dec 26, 2026 12:54 PM ET",
+ "generated_at_utc": "2026-12-26T18:24:57+00:00",
+ "generated_at_et": "Dec 26, 2026 1:24 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "LmENLuO7sbI",
+   "title": "HAVE YOU EVER SEEN A 7TH GRADER MOVE LIKE THIS?!😳",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T18:00:09Z",
+   "duration_seconds": 32,
+   "url": "https://www.youtube.com/shorts/LmENLuO7sbI",
+   "embed_url": "https://www.youtube.com/embed/LmENLuO7sbI?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/LmENLuO7sbI/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/LmENLuO7sbI/hqdefault.jpg"
+  },
   {
    "id": "eQ9XgaBtTU8",
    "title": "Terrh Holt Jr Made Defenders Look Lost",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/ZBZVzR-n65k?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/ZBZVzR-n65k/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/ZBZVzR-n65k/hqdefault.jpg"
-  },
-  {
-   "id": "JYjQo8VHQNs",
-   "title": "Brayden Adams was showing off at NEO Camp. 🤩",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T18:45:20Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/JYjQo8VHQNs",
-   "embed_url": "https://www.youtube.com/embed/JYjQo8VHQNs?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/JYjQo8VHQNs/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/JYjQo8VHQNs/hqdefault.jpg"
   }
  ]
 }
