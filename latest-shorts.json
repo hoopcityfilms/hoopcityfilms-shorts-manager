@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T08:14:42+00:00",
- "generated_at_et": "Dec 26, 2026 3:14 AM ET",
+ "generated_at_utc": "2026-12-26T17:54:33+00:00",
+ "generated_at_et": "Dec 26, 2026 12:54 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -18,12 +18,48 @@
    "subscribe_url": "https://www.youtube.com/@hoopcityfilms2.0?sub_confirmation=1"
   }
  },
- "count": 59,
+ "count": 60,
  "counts_by_channel": {
-  "main": 29,
+  "main": 30,
   "second": 30
  },
  "shorts": [
+  {
+   "id": "eQ9XgaBtTU8",
+   "title": "Terrh Holt Jr Made Defenders Look Lost",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T17:45:02Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/eQ9XgaBtTU8",
+   "embed_url": "https://www.youtube.com/embed/eQ9XgaBtTU8?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/eQ9XgaBtTU8/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/eQ9XgaBtTU8/hqdefault.jpg"
+  },
+  {
+   "id": "5l4YDgZG330",
+   "title": "Martray Bagley Jumper is good everytime. 🤑",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T17:15:08Z",
+   "duration_seconds": 51,
+   "url": "https://www.youtube.com/shorts/5l4YDgZG330",
+   "embed_url": "https://www.youtube.com/embed/5l4YDgZG330?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/5l4YDgZG330/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/5l4YDgZG330/hqdefault.jpg"
+  },
+  {
+   "id": "CnN5ivWCRrY",
+   "title": "Braelon Before the Spotlight 👀",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T17:00:39Z",
+   "duration_seconds": 32,
+   "url": "https://www.youtube.com/shorts/CnN5ivWCRrY",
+   "embed_url": "https://www.youtube.com/embed/CnN5ivWCRrY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/CnN5ivWCRrY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/CnN5ivWCRrY/hqdefault.jpg"
+  },
   {
    "id": "2AMYU_dRads",
    "title": "What Happened to Emoni Bates? His High School Highlights Were Insane!",
@@ -707,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/JYjQo8VHQNs?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/JYjQo8VHQNs/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/JYjQo8VHQNs/hqdefault.jpg"
-  },
-  {
-   "id": "3j0-mVW4UyY",
-   "title": "Old Footage, Same Ikena Alozie Energy",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T18:30:12Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/3j0-mVW4UyY",
-   "embed_url": "https://www.youtube.com/embed/3j0-mVW4UyY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/3j0-mVW4UyY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/3j0-mVW4UyY/hqdefault.jpg"
-  },
-  {
-   "id": "dcprUS-iyLc",
-   "title": "Tristian Former Is MIXTAPE Ready",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T18:00:23Z",
-   "duration_seconds": 50,
-   "url": "https://www.youtube.com/shorts/dcprUS-iyLc",
-   "embed_url": "https://www.youtube.com/embed/dcprUS-iyLc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/dcprUS-iyLc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dcprUS-iyLc/hqdefault.jpg"
   }
  ]
 }
