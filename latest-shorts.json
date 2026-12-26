@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T22:26:13+00:00",
- "generated_at_et": "Dec 26, 2026 5:26 PM ET",
+ "generated_at_utc": "2026-12-26T22:56:55+00:00",
+ "generated_at_et": "Dec 26, 2026 5:56 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "SodltKMNO94",
+   "title": "Josh Moore Green's Journey Is Just Beginning 📈",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T22:30:32Z",
+   "duration_seconds": 58,
+   "url": "https://www.youtube.com/shorts/SodltKMNO94",
+   "embed_url": "https://www.youtube.com/embed/SodltKMNO94?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/SodltKMNO94/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/SodltKMNO94/hqdefault.jpg"
+  },
   {
    "id": "1QTA5Y7Ijr0",
    "title": "Sam Israel is too quick for himself. 🥴",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/UodlPXGyq1Q?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/UodlPXGyq1Q/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/UodlPXGyq1Q/hqdefault.jpg"
-  },
-  {
-   "id": "cZdxm7Nrkk0",
-   "title": "Is Braylon Williams Next in Line Amongst Point Guards?",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T23:15:35Z",
-   "duration_seconds": 56,
-   "url": "https://www.youtube.com/shorts/cZdxm7Nrkk0",
-   "embed_url": "https://www.youtube.com/embed/cZdxm7Nrkk0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/cZdxm7Nrkk0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/cZdxm7Nrkk0/hqdefault.jpg"
   }
  ]
 }
