@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-25T23:56:18+00:00",
- "generated_at_et": "Dec 25, 2026 6:56 PM ET",
+ "generated_at_utc": "2026-12-26T00:35:57+00:00",
+ "generated_at_et": "Dec 25, 2026 7:35 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,46 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 31,
-  "second": 29
+  "main": 32,
+  "second": 28
  },
  "shorts": [
+  {
+   "id": "Qm6drLmKBgg",
+   "title": "Praise & Christian Continue to Grow in the Backcourt together.",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T00:20:14Z",
+   "duration_seconds": 51,
+   "url": "https://www.youtube.com/shorts/Qm6drLmKBgg",
+   "embed_url": "https://www.youtube.com/embed/Qm6drLmKBgg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Qm6drLmKBgg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Qm6drLmKBgg/hqdefault.jpg"
+  },
+  {
+   "id": "oS5Yz3_YzqA",
+   "title": "Mixtape Throwback: The Art of EJ Blount",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T00:15:04Z",
+   "duration_seconds": 63,
+   "url": "https://www.youtube.com/shorts/oS5Yz3_YzqA",
+   "embed_url": "https://www.youtube.com/embed/oS5Yz3_YzqA?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/oS5Yz3_YzqA/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/oS5Yz3_YzqA/hqdefault.jpg"
+  },
+  {
+   "id": "S2TolAUCD-c",
+   "title": "The game Jacob Lainer was Underestimated.😳",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T00:15:03Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/S2TolAUCD-c",
+   "embed_url": "https://www.youtube.com/embed/S2TolAUCD-c?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/S2TolAUCD-c/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/S2TolAUCD-c/hqdefault.jpg"
+  },
   {
    "id": "MQx0NkDb-5g",
    "title": "Don’t Sleep on RJ Ried, CP3 Camp Highlights… 😮‍💨🔥",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/O3_4FaspEp4?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/O3_4FaspEp4/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/O3_4FaspEp4/hqdefault.jpg"
-  },
-  {
-   "id": "0eFa732zfPY",
-   "title": "Eddie Rios is UNDERRATED | Jr. EYBL Highlights",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T01:50:14Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/0eFa732zfPY",
-   "embed_url": "https://www.youtube.com/embed/0eFa732zfPY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/0eFa732zfPY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/0eFa732zfPY/hqdefault.jpg"
-  },
-  {
-   "id": "WGh2uvWyJ48",
-   "title": "Dylan Jones TAKES on Hoopfest‼️",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T01:20:08Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/WGh2uvWyJ48",
-   "embed_url": "https://www.youtube.com/embed/WGh2uvWyJ48?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/WGh2uvWyJ48/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WGh2uvWyJ48/hqdefault.jpg"
-  },
-  {
-   "id": "7T7zP2G5QVw",
-   "title": "Qayden Samuels Before Alabama. 🤩🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T01:15:18Z",
-   "duration_seconds": 62,
-   "url": "https://www.youtube.com/shorts/7T7zP2G5QVw",
-   "embed_url": "https://www.youtube.com/embed/7T7zP2G5QVw?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/7T7zP2G5QVw/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/7T7zP2G5QVw/hqdefault.jpg"
   }
  ]
 }
