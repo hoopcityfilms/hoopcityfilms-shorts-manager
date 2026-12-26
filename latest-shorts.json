@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T23:23:10+00:00",
- "generated_at_et": "Dec 26, 2026 6:23 PM ET",
+ "generated_at_utc": "2026-12-26T23:54:22+00:00",
+ "generated_at_et": "Dec 26, 2026 6:54 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "xp1xSa0ZnJQ",
+   "title": "How Did Chris Martinez Jr Make That Look So Easy?",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T23:50:10Z",
+   "duration_seconds": 66,
+   "url": "https://www.youtube.com/shorts/xp1xSa0ZnJQ",
+   "embed_url": "https://www.youtube.com/embed/xp1xSa0ZnJQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/xp1xSa0ZnJQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/xp1xSa0ZnJQ/hqdefault.jpg"
+  },
+  {
+   "id": "1RbSDJDg1K4",
+   "title": "Chris Martinez Is a Standout in His Class",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T23:45:39Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/1RbSDJDg1K4",
+   "embed_url": "https://www.youtube.com/embed/1RbSDJDg1K4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/1RbSDJDg1K4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/1RbSDJDg1K4/hqdefault.jpg"
+  },
   {
    "id": "ibzTICmvmts",
    "title": "Jonathan Sanders almost Caught a BODY‼️😳",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/vInDTxI0BVU?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/vInDTxI0BVU/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/vInDTxI0BVU/hqdefault.jpg"
-  },
-  {
-   "id": "iSvTrY8kHag",
-   "title": "6’6” DJ Parker Represents the Next Generation 👀",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T00:20:03Z",
-   "duration_seconds": 52,
-   "url": "https://www.youtube.com/shorts/iSvTrY8kHag",
-   "embed_url": "https://www.youtube.com/embed/iSvTrY8kHag?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/iSvTrY8kHag/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/iSvTrY8kHag/hqdefault.jpg"
-  },
-  {
-   "id": "l_Gp2hBy-Ow",
-   "title": "Is Wayne Scott Jr. Leading the Next Wave?",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T00:15:11Z",
-   "duration_seconds": 52,
-   "url": "https://www.youtube.com/shorts/l_Gp2hBy-Ow",
-   "embed_url": "https://www.youtube.com/embed/l_Gp2hBy-Ow?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/l_Gp2hBy-Ow/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/l_Gp2hBy-Ow/hqdefault.jpg"
   }
  ]
 }
