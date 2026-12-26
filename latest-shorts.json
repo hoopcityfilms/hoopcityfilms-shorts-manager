@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T20:58:07+00:00",
- "generated_at_et": "Dec 26, 2026 3:58 PM ET",
+ "generated_at_utc": "2026-12-26T21:26:11+00:00",
+ "generated_at_et": "Dec 26, 2026 4:26 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "uQKmjBtK_og",
+   "title": "Zac Randolph CALLED Game! 😳🔥",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T21:00:15Z",
+   "duration_seconds": 52,
+   "url": "https://www.youtube.com/shorts/uQKmjBtK_og",
+   "embed_url": "https://www.youtube.com/embed/uQKmjBtK_og?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/uQKmjBtK_og/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/uQKmjBtK_og/hqdefault.jpg"
+  },
   {
    "id": "XlabGjnfbdA",
    "title": "First look at Braylin Calhoun at CP3 Camp",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/tgtplhp1hcU?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/tgtplhp1hcU/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/tgtplhp1hcU/hqdefault.jpg"
-  },
-  {
-   "id": "ILQL3E6oBsI",
-   "title": "Aiden Groce is a WALKING BUCKET.",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T21:45:10Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/ILQL3E6oBsI",
-   "embed_url": "https://www.youtube.com/embed/ILQL3E6oBsI?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ILQL3E6oBsI/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ILQL3E6oBsI/hqdefault.jpg"
   }
  ]
 }
