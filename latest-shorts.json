@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T02:35:05+00:00",
- "generated_at_et": "Dec 25, 2026 9:35 PM ET",
+ "generated_at_utc": "2026-12-26T03:34:00+00:00",
+ "generated_at_et": "Dec 25, 2026 10:34 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "2AMYU_dRads",
+   "title": "What Happened to Emoni Bates? His High School Highlights Were Insane!",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T03:05:00Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/2AMYU_dRads",
+   "embed_url": "https://www.youtube.com/embed/2AMYU_dRads?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/2AMYU_dRads/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/2AMYU_dRads/hqdefault.jpg"
+  },
+  {
+   "id": "Rq29EbKL6YY",
+   "title": "Eddie Rios Is Setting Himself Apart ✨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T02:45:18Z",
+   "duration_seconds": 42,
+   "url": "https://www.youtube.com/shorts/Rq29EbKL6YY",
+   "embed_url": "https://www.youtube.com/embed/Rq29EbKL6YY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Rq29EbKL6YY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Rq29EbKL6YY/hqdefault.jpg"
+  },
   {
    "id": "e2Bd6QLTZcE",
    "title": "UNSTOPPABLE 8th Grader David Moudouyi 😳",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/KnYHQyyXz2Y?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/KnYHQyyXz2Y/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/KnYHQyyXz2Y/hqdefault.jpg"
-  },
-  {
-   "id": "XqDIUc0y5P0",
-   "title": "Elijah Ross Brings Something Different to the Floor",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T17:15:24Z",
-   "duration_seconds": 46,
-   "url": "https://www.youtube.com/shorts/XqDIUc0y5P0",
-   "embed_url": "https://www.youtube.com/embed/XqDIUc0y5P0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/XqDIUc0y5P0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/XqDIUc0y5P0/hqdefault.jpg"
-  },
-  {
-   "id": "SfXcg-ykWrw",
-   "title": "Beckham Black's Journey Is Worth Following 🎬",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T17:00:37Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/SfXcg-ykWrw",
-   "embed_url": "https://www.youtube.com/embed/SfXcg-ykWrw?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/SfXcg-ykWrw/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/SfXcg-ykWrw/hqdefault.jpg"
   }
  ]
 }
