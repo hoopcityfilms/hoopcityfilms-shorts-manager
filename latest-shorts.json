@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T18:24:57+00:00",
- "generated_at_et": "Dec 26, 2026 1:24 PM ET",
+ "generated_at_utc": "2026-12-26T19:12:16+00:00",
+ "generated_at_et": "Dec 26, 2026 2:12 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "iUEdai5zUKQ",
+   "title": "Pierre Rondo Jr. is the GOODS… 🔥",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T18:45:11Z",
+   "duration_seconds": 50,
+   "url": "https://www.youtube.com/shorts/iUEdai5zUKQ",
+   "embed_url": "https://www.youtube.com/embed/iUEdai5zUKQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/iUEdai5zUKQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/iUEdai5zUKQ/hqdefault.jpg"
+  },
+  {
+   "id": "rl4VE6kSoQU",
+   "title": "JJ Moore made NEO Camp look easy. 😮‍💨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T18:30:32Z",
+   "duration_seconds": 34,
+   "url": "https://www.youtube.com/shorts/rl4VE6kSoQU",
+   "embed_url": "https://www.youtube.com/embed/rl4VE6kSoQU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/rl4VE6kSoQU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/rl4VE6kSoQU/hqdefault.jpg"
+  },
   {
    "id": "LmENLuO7sbI",
    "title": "HAVE YOU EVER SEEN A 7TH GRADER MOVE LIKE THIS?!😳",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/ev6HfqDIqic?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/ev6HfqDIqic/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/ev6HfqDIqic/hqdefault.jpg"
-  },
-  {
-   "id": "bY9GOJRAOuk",
-   "title": "AJ Burns highlights at NEO Camp one year ago. 🤑",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T19:30:19Z",
-   "duration_seconds": 42,
-   "url": "https://www.youtube.com/shorts/bY9GOJRAOuk",
-   "embed_url": "https://www.youtube.com/embed/bY9GOJRAOuk?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/bY9GOJRAOuk/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/bY9GOJRAOuk/hqdefault.jpg"
-  },
-  {
-   "id": "ZBZVzR-n65k",
-   "title": "Mixtape Material From Anthony Felesi",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T19:15:03Z",
-   "duration_seconds": 36,
-   "url": "https://www.youtube.com/shorts/ZBZVzR-n65k",
-   "embed_url": "https://www.youtube.com/embed/ZBZVzR-n65k?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ZBZVzR-n65k/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ZBZVzR-n65k/hqdefault.jpg"
   }
  ]
 }
