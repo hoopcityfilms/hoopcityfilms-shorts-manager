@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T22:56:55+00:00",
- "generated_at_et": "Dec 26, 2026 5:56 PM ET",
+ "generated_at_utc": "2026-12-26T23:23:10+00:00",
+ "generated_at_et": "Dec 26, 2026 6:23 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "ibzTICmvmts",
+   "title": "Jonathan Sanders almost Caught a BODY‼️😳",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T23:15:24Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/ibzTICmvmts",
+   "embed_url": "https://www.youtube.com/embed/ibzTICmvmts?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ibzTICmvmts/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ibzTICmvmts/hqdefault.jpg"
+  },
+  {
+   "id": "Hb67Bu9vyrI",
+   "title": "Elliot Moskowitz Is MUST SEE TV!📺 🤩",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-26T23:00:13Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/Hb67Bu9vyrI",
+   "embed_url": "https://www.youtube.com/embed/Hb67Bu9vyrI?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Hb67Bu9vyrI/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Hb67Bu9vyrI/hqdefault.jpg"
+  },
   {
    "id": "SodltKMNO94",
    "title": "Josh Moore Green's Journey Is Just Beginning 📈",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/l_Gp2hBy-Ow?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/l_Gp2hBy-Ow/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/l_Gp2hBy-Ow/hqdefault.jpg"
-  },
-  {
-   "id": "K2jhhgRRoDc",
-   "title": "What Do the Comments Think About JJ Carrier?",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-24T23:50:37Z",
-   "duration_seconds": 50,
-   "url": "https://www.youtube.com/shorts/K2jhhgRRoDc",
-   "embed_url": "https://www.youtube.com/embed/K2jhhgRRoDc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/K2jhhgRRoDc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/K2jhhgRRoDc/hqdefault.jpg"
-  },
-  {
-   "id": "UodlPXGyq1Q",
-   "title": "Isaiah Mason was on one at NEO Camp. 😮‍💨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T23:45:21Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/UodlPXGyq1Q",
-   "embed_url": "https://www.youtube.com/embed/UodlPXGyq1Q?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/UodlPXGyq1Q/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/UodlPXGyq1Q/hqdefault.jpg"
   }
  ]
 }
