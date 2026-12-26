@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T03:34:00+00:00",
- "generated_at_et": "Dec 25, 2026 10:34 PM ET",
+ "generated_at_utc": "2026-12-26T04:38:35+00:00",
+ "generated_at_et": "Dec 25, 2026 11:38 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "nPppIzutqME",
+   "title": "Emoni Bates Was a SHOWSTOPPER in High School!",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-26T03:50:28Z",
+   "duration_seconds": 58,
+   "url": "https://www.youtube.com/shorts/nPppIzutqME",
+   "embed_url": "https://www.youtube.com/embed/nPppIzutqME?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/nPppIzutqME/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/nPppIzutqME/hqdefault.jpg"
+  },
   {
    "id": "2AMYU_dRads",
    "title": "What Happened to Emoni Bates? His High School Highlights Were Insane!",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/dcprUS-iyLc?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/dcprUS-iyLc/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/dcprUS-iyLc/hqdefault.jpg"
-  },
-  {
-   "id": "KnYHQyyXz2Y",
-   "title": "Junior County was Ready for College school in High School…",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-24T17:45:21Z",
-   "duration_seconds": 59,
-   "url": "https://www.youtube.com/shorts/KnYHQyyXz2Y",
-   "embed_url": "https://www.youtube.com/embed/KnYHQyyXz2Y?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/KnYHQyyXz2Y/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KnYHQyyXz2Y/hqdefault.jpg"
   }
  ]
 }
