@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T02:36:41+00:00",
- "generated_at_et": "Dec 26, 2026 9:36 PM ET",
+ "generated_at_utc": "2026-12-27T03:40:00+00:00",
+ "generated_at_et": "Dec 26, 2026 10:40 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 29,
-  "second": 31
+  "main": 30,
+  "second": 30
  },
  "shorts": [
+  {
+   "id": "0ZBfd7DHILw",
+   "title": "Elijah Ross STEALS Sharife Cooper Sauce. 😅",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T02:45:34Z",
+   "duration_seconds": 44,
+   "url": "https://www.youtube.com/shorts/0ZBfd7DHILw",
+   "embed_url": "https://www.youtube.com/embed/0ZBfd7DHILw?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/0ZBfd7DHILw/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/0ZBfd7DHILw/hqdefault.jpg"
+  },
   {
    "id": "X9DEQR91eZ0",
    "title": "Josh Lindsay is a Human Joystick 🕹️",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/s75lbUJXOhs?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/s75lbUJXOhs/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/s75lbUJXOhs/hqdefault.jpg"
-  },
-  {
-   "id": "gibow9XibD0",
-   "title": "King Harris Pulled up to Memphis on a mission. 😤",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T17:15:23Z",
-   "duration_seconds": 50,
-   "url": "https://www.youtube.com/shorts/gibow9XibD0",
-   "embed_url": "https://www.youtube.com/embed/gibow9XibD0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/gibow9XibD0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/gibow9XibD0/hqdefault.jpg"
   }
  ]
 }
