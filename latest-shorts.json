@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T03:40:00+00:00",
- "generated_at_et": "Dec 26, 2026 10:40 PM ET",
+ "generated_at_utc": "2026-12-27T17:03:31+00:00",
+ "generated_at_et": "Dec 27, 2026 12:03 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "Wmlua-E0nUM",
+   "title": "5’5” MJ Boyd Jr. EYBL Highlights",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T17:00:26Z",
+   "duration_seconds": 48,
+   "url": "https://www.youtube.com/shorts/Wmlua-E0nUM",
+   "embed_url": "https://www.youtube.com/embed/Wmlua-E0nUM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Wmlua-E0nUM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Wmlua-E0nUM/hqdefault.jpg"
+  },
   {
    "id": "0ZBfd7DHILw",
    "title": "Elijah Ross STEALS Sharife Cooper Sauce. 😅",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/6fDoklzJvUU?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/6fDoklzJvUU/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/6fDoklzJvUU/hqdefault.jpg"
-  },
-  {
-   "id": "s75lbUJXOhs",
-   "title": "Michi White maybe the best guard in 2028… 😮‍💨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T17:45:03Z",
-   "duration_seconds": 57,
-   "url": "https://www.youtube.com/shorts/s75lbUJXOhs",
-   "embed_url": "https://www.youtube.com/embed/s75lbUJXOhs?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/s75lbUJXOhs/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/s75lbUJXOhs/hqdefault.jpg"
   }
  ]
 }
