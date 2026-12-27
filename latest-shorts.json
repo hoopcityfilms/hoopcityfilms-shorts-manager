@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T19:12:50+00:00",
- "generated_at_et": "Dec 27, 2026 2:12 PM ET",
+ "generated_at_utc": "2026-12-27T19:57:30+00:00",
+ "generated_at_et": "Dec 27, 2026 2:57 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "dp7vgNL8H-U",
+   "title": "Zayden Panell is a BIG Guard | Jr. EYBL Highlights",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T19:30:17Z",
+   "duration_seconds": 46,
+   "url": "https://www.youtube.com/shorts/dp7vgNL8H-U",
+   "embed_url": "https://www.youtube.com/embed/dp7vgNL8H-U?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/dp7vgNL8H-U/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dp7vgNL8H-U/hqdefault.jpg"
+  },
+  {
+   "id": "PkM_D_xq0_Q",
+   "title": "The Energy of Youth Basketball: Anhelo Merte",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T19:15:06Z",
+   "duration_seconds": 44,
+   "url": "https://www.youtube.com/shorts/PkM_D_xq0_Q",
+   "embed_url": "https://www.youtube.com/embed/PkM_D_xq0_Q?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/PkM_D_xq0_Q/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/PkM_D_xq0_Q/hqdefault.jpg"
+  },
   {
    "id": "9kuNW7QD0r4",
    "title": "Kaeden Jones Doesn't Force Highlights, They Just Happen",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/fbqBrddcp5c?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/fbqBrddcp5c/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/fbqBrddcp5c/hqdefault.jpg"
-  },
-  {
-   "id": "wxKDvi4aElM",
-   "title": "Zander Pughsley is TOO MUCH for kids his age.🚨",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T20:15:01Z",
-   "duration_seconds": 49,
-   "url": "https://www.youtube.com/shorts/wxKDvi4aElM",
-   "embed_url": "https://www.youtube.com/embed/wxKDvi4aElM?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/wxKDvi4aElM/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/wxKDvi4aElM/hqdefault.jpg"
-  },
-  {
-   "id": "BrZRGuzf6n4",
-   "title": "He asked up to film so we did… Nate Rodriguez Delivered!",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T20:00:02Z",
-   "duration_seconds": 62,
-   "url": "https://www.youtube.com/shorts/BrZRGuzf6n4",
-   "embed_url": "https://www.youtube.com/embed/BrZRGuzf6n4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/BrZRGuzf6n4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/BrZRGuzf6n4/hqdefault.jpg"
   }
  ]
 }
