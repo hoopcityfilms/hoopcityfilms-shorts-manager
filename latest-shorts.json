@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T21:27:51+00:00",
- "generated_at_et": "Dec 27, 2026 4:27 PM ET",
+ "generated_at_utc": "2026-12-27T21:59:26+00:00",
+ "generated_at_et": "Dec 27, 2026 4:59 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -25,16 +25,40 @@
  },
  "shorts": [
   {
-   "id": "r8wh2McVBPQ",
-   "title": "He got all the way to the rim and made it count",
+   "id": "f4cYIKQthg8",
+   "title": "All bro could do was laugh. 😂",
    "channel": "second",
    "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T21:15:12Z",
-   "duration_seconds": 3,
-   "url": "https://www.youtube.com/shorts/r8wh2McVBPQ",
-   "embed_url": "https://www.youtube.com/embed/r8wh2McVBPQ?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/r8wh2McVBPQ/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/r8wh2McVBPQ/hqdefault.jpg"
+   "published_at": "2026-12-27T21:53:42Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/f4cYIKQthg8",
+   "embed_url": "https://www.youtube.com/embed/f4cYIKQthg8?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/f4cYIKQthg8/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/f4cYIKQthg8/hqdefault.jpg"
+  },
+  {
+   "id": "G1iR223-F0A",
+   "title": "Early On, You Could Tell With TJ Johnson ⏪",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T21:45:06Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/G1iR223-F0A",
+   "embed_url": "https://www.youtube.com/embed/G1iR223-F0A?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/G1iR223-F0A/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/G1iR223-F0A/hqdefault.jpg"
+  },
+  {
+   "id": "UQ6bmeqY-O0",
+   "title": "Kayo Griffin was too quick for his defenders. 😬",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T21:30:37Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/UQ6bmeqY-O0",
+   "embed_url": "https://www.youtube.com/embed/UQ6bmeqY-O0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/UQ6bmeqY-O0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/UQ6bmeqY-O0/hqdefault.jpg"
   },
   {
    "id": "oShKI5d42z4",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/Wccutz9URF4?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/Wccutz9URF4/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/Wccutz9URF4/hqdefault.jpg"
-  },
-  {
-   "id": "beYBNHHhJaY",
-   "title": "Aydin Garth is MSHTV Shifty. FOR REAL‼️😳 @MSHTVOfficial",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T23:00:11Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/beYBNHHhJaY",
-   "embed_url": "https://www.youtube.com/embed/beYBNHHhJaY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/beYBNHHhJaY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/beYBNHHhJaY/hqdefault.jpg"
-  },
-  {
-   "id": "SR2GFxmAxqw",
-   "title": "Mic'd Up ENERGY at Nike Top 100 Camp!!",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T22:30:32Z",
-   "duration_seconds": 58,
-   "url": "https://www.youtube.com/shorts/SR2GFxmAxqw",
-   "embed_url": "https://www.youtube.com/embed/SR2GFxmAxqw?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/SR2GFxmAxqw/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/SR2GFxmAxqw/hqdefault.jpg"
   }
  ]
 }
