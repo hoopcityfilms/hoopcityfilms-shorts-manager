@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T17:55:11+00:00",
- "generated_at_et": "Dec 27, 2026 12:55 PM ET",
+ "generated_at_utc": "2026-12-27T18:25:55+00:00",
+ "generated_at_et": "Dec 27, 2026 1:25 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "bY-jJNSisvY",
+   "title": "Ayden Davila Picks the defense apart.",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T18:00:26Z",
+   "duration_seconds": 32,
+   "url": "https://www.youtube.com/shorts/bY-jJNSisvY",
+   "embed_url": "https://www.youtube.com/embed/bY-jJNSisvY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/bY-jJNSisvY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/bY-jJNSisvY/hqdefault.jpg"
+  },
   {
    "id": "KsAxpfmn1pE",
    "title": "Cannon Washington Performed at NGS Elite 60 Camp!!",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/XKc165OWshg?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/XKc165OWshg/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/XKc165OWshg/hqdefault.jpg"
-  },
-  {
-   "id": "Dvt_tY-eUog",
-   "title": "Enzo Lee Had Something to Prove!💯",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T18:45:29Z",
-   "duration_seconds": 41,
-   "url": "https://www.youtube.com/shorts/Dvt_tY-eUog",
-   "embed_url": "https://www.youtube.com/embed/Dvt_tY-eUog?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Dvt_tY-eUog/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Dvt_tY-eUog/hqdefault.jpg"
   }
  ]
 }
