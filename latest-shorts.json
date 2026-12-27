@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T18:25:55+00:00",
- "generated_at_et": "Dec 27, 2026 1:25 PM ET",
+ "generated_at_utc": "2026-12-27T19:12:50+00:00",
+ "generated_at_et": "Dec 27, 2026 2:12 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "9kuNW7QD0r4",
+   "title": "Kaeden Jones Doesn't Force Highlights, They Just Happen",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T18:45:16Z",
+   "duration_seconds": 43,
+   "url": "https://www.youtube.com/shorts/9kuNW7QD0r4",
+   "embed_url": "https://www.youtube.com/embed/9kuNW7QD0r4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/9kuNW7QD0r4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9kuNW7QD0r4/hqdefault.jpg"
+  },
+  {
+   "id": "Y9UIBrE2HSc",
+   "title": "Pierre Rondo Jr. BEEN LIKE THAT! 💯",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T18:30:27Z",
+   "duration_seconds": 40,
+   "url": "https://www.youtube.com/shorts/Y9UIBrE2HSc",
+   "embed_url": "https://www.youtube.com/embed/Y9UIBrE2HSc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Y9UIBrE2HSc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Y9UIBrE2HSc/hqdefault.jpg"
+  },
   {
    "id": "bY-jJNSisvY",
    "title": "Ayden Davila Picks the defense apart.",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/BrZRGuzf6n4?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/BrZRGuzf6n4/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/BrZRGuzf6n4/hqdefault.jpg"
-  },
-  {
-   "id": "ktCqFpqJYO8",
-   "title": "Dues Paid, Game Recognized — Cash Boykin",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T19:30:28Z",
-   "duration_seconds": 45,
-   "url": "https://www.youtube.com/shorts/ktCqFpqJYO8",
-   "embed_url": "https://www.youtube.com/embed/ktCqFpqJYO8?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ktCqFpqJYO8/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ktCqFpqJYO8/hqdefault.jpg"
-  },
-  {
-   "id": "XKc165OWshg",
-   "title": "Carter Abrahams CRASH OUT was Valid! 💯",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T19:15:00Z",
-   "duration_seconds": 56,
-   "url": "https://www.youtube.com/shorts/XKc165OWshg",
-   "embed_url": "https://www.youtube.com/embed/XKc165OWshg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/XKc165OWshg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/XKc165OWshg/hqdefault.jpg"
   }
  ]
 }
