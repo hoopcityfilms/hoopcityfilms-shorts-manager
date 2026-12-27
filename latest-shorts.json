@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-26T23:54:22+00:00",
- "generated_at_et": "Dec 26, 2026 6:54 PM ET",
+ "generated_at_utc": "2026-12-27T00:30:02+00:00",
+ "generated_at_et": "Dec 26, 2026 7:30 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "vc1hA2aDKI0",
+   "title": "Tyson & Trent are SPLASH BROS",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T00:20:17Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/vc1hA2aDKI0",
+   "embed_url": "https://www.youtube.com/embed/vc1hA2aDKI0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/vc1hA2aDKI0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/vc1hA2aDKI0/hqdefault.jpg"
+  },
+  {
+   "id": "LS8na-5NW98",
+   "title": "Tyrell Tyson & Tommari Patterson Highlights at MSHTV!",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T00:15:27Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/LS8na-5NW98",
+   "embed_url": "https://www.youtube.com/embed/LS8na-5NW98?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/LS8na-5NW98/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/LS8na-5NW98/hqdefault.jpg"
+  },
   {
    "id": "xp1xSa0ZnJQ",
    "title": "How Did Chris Martinez Jr Make That Look So Easy?",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/wjFjxIhirEQ?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/wjFjxIhirEQ/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/wjFjxIhirEQ/hqdefault.jpg"
-  },
-  {
-   "id": "bOThplshhqQ",
-   "title": "Deuce Hunt Is Developing Nicely",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T00:50:35Z",
-   "duration_seconds": 50,
-   "url": "https://www.youtube.com/shorts/bOThplshhqQ",
-   "embed_url": "https://www.youtube.com/embed/bOThplshhqQ?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/bOThplshhqQ/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/bOThplshhqQ/hqdefault.jpg"
-  },
-  {
-   "id": "vInDTxI0BVU",
-   "title": "Pierce Paul Keeps Revealing More Layers CERTIFIED SNIPER 🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T00:45:32Z",
-   "duration_seconds": 57,
-   "url": "https://www.youtube.com/shorts/vInDTxI0BVU",
-   "embed_url": "https://www.youtube.com/embed/vInDTxI0BVU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/vInDTxI0BVU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/vInDTxI0BVU/hqdefault.jpg"
   }
  ]
 }
