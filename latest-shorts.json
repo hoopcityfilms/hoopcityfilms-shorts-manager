@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T20:25:02+00:00",
- "generated_at_et": "Dec 27, 2026 3:25 PM ET",
+ "generated_at_utc": "2026-12-27T20:58:49+00:00",
+ "generated_at_et": "Dec 27, 2026 3:58 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "PgiyeW5bmJU",
+   "title": "Austin Sears BAG aint Light‼️😮‍💨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T20:45:29Z",
+   "duration_seconds": 50,
+   "url": "https://www.youtube.com/shorts/PgiyeW5bmJU",
+   "embed_url": "https://www.youtube.com/embed/PgiyeW5bmJU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/PgiyeW5bmJU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/PgiyeW5bmJU/hqdefault.jpg"
+  },
+  {
+   "id": "wfhix8y0KuE",
+   "title": "Josiah King Took his pants off. 😳",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T20:15:27Z",
+   "duration_seconds": 49,
+   "url": "https://www.youtube.com/shorts/wfhix8y0KuE",
+   "embed_url": "https://www.youtube.com/embed/wfhix8y0KuE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/wfhix8y0KuE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/wfhix8y0KuE/hqdefault.jpg"
+  },
   {
    "id": "t123Syucm0o",
    "title": "Braylan Davis game is seriously PRO. 💯",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/N1nke1f7b8Q?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/N1nke1f7b8Q/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/N1nke1f7b8Q/hqdefault.jpg"
-  },
-  {
-   "id": "BspESl6FDx0",
-   "title": "Preston Samuels Brought the Show❗️",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T21:30:03Z",
-   "duration_seconds": 53,
-   "url": "https://www.youtube.com/shorts/BspESl6FDx0",
-   "embed_url": "https://www.youtube.com/embed/BspESl6FDx0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/BspESl6FDx0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/BspESl6FDx0/hqdefault.jpg"
-  },
-  {
-   "id": "RMO-fQBfugc",
-   "title": "This PG Lead his Team to Peach Jam👀: Eddie Braswell III",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T21:00:32Z",
-   "duration_seconds": 52,
-   "url": "https://www.youtube.com/shorts/RMO-fQBfugc",
-   "embed_url": "https://www.youtube.com/embed/RMO-fQBfugc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/RMO-fQBfugc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/RMO-fQBfugc/hqdefault.jpg"
   }
  ]
 }
