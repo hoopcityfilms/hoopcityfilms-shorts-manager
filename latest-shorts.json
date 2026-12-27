@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T20:58:49+00:00",
- "generated_at_et": "Dec 27, 2026 3:58 PM ET",
+ "generated_at_utc": "2026-12-27T21:27:51+00:00",
+ "generated_at_et": "Dec 27, 2026 4:27 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,34 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "r8wh2McVBPQ",
+   "title": "He got all the way to the rim and made it count",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T21:15:12Z",
+   "duration_seconds": 3,
+   "url": "https://www.youtube.com/shorts/r8wh2McVBPQ",
+   "embed_url": "https://www.youtube.com/embed/r8wh2McVBPQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/r8wh2McVBPQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/r8wh2McVBPQ/hqdefault.jpg"
+  },
+  {
+   "id": "oShKI5d42z4",
+   "title": "A Throwback for the Josiah Rose Faithful",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T21:00:19Z",
+   "duration_seconds": 52,
+   "url": "https://www.youtube.com/shorts/oShKI5d42z4",
+   "embed_url": "https://www.youtube.com/embed/oShKI5d42z4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/oShKI5d42z4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/oShKI5d42z4/hqdefault.jpg"
+  },
   {
    "id": "PgiyeW5bmJU",
    "title": "Austin Sears BAG aint Light‼️😮‍💨",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/SR2GFxmAxqw?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/SR2GFxmAxqw/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/SR2GFxmAxqw/hqdefault.jpg"
-  },
-  {
-   "id": "WAGDwuCgSok",
-   "title": "Sam Israel Toying w/ Defenders.",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T22:15:10Z",
-   "duration_seconds": 58,
-   "url": "https://www.youtube.com/shorts/WAGDwuCgSok",
-   "embed_url": "https://www.youtube.com/embed/WAGDwuCgSok?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/WAGDwuCgSok/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WAGDwuCgSok/hqdefault.jpg"
-  },
-  {
-   "id": "N1nke1f7b8Q",
-   "title": "BUY STOCK NOW!! CJ Rosser is PRO‼️💯",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T21:45:36Z",
-   "duration_seconds": 54,
-   "url": "https://www.youtube.com/shorts/N1nke1f7b8Q",
-   "embed_url": "https://www.youtube.com/embed/N1nke1f7b8Q?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/N1nke1f7b8Q/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/N1nke1f7b8Q/hqdefault.jpg"
   }
  ]
 }
