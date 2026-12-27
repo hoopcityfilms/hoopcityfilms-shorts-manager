@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T21:59:26+00:00",
- "generated_at_et": "Dec 27, 2026 4:59 PM ET",
+ "generated_at_utc": "2026-12-27T22:31:09+00:00",
+ "generated_at_et": "Dec 27, 2026 5:31 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "XUOdvbtjn9k",
+   "title": "Steph Curry is his favorite player: Cameron Raunch at NEO Camp!",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T22:30:00Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/XUOdvbtjn9k",
+   "embed_url": "https://www.youtube.com/embed/XUOdvbtjn9k?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/XUOdvbtjn9k/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/XUOdvbtjn9k/hqdefault.jpg"
+  },
+  {
+   "id": "ylikhnPScyQ",
+   "title": "Kyre Jae Made the Most of His Opportunity",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T22:15:04Z",
+   "duration_seconds": 58,
+   "url": "https://www.youtube.com/shorts/ylikhnPScyQ",
+   "embed_url": "https://www.youtube.com/embed/ylikhnPScyQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ylikhnPScyQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ylikhnPScyQ/hqdefault.jpg"
+  },
   {
    "id": "f4cYIKQthg8",
    "title": "All bro could do was laugh. 😂",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/MQx0NkDb-5g?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/MQx0NkDb-5g/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/MQx0NkDb-5g/hqdefault.jpg"
-  },
-  {
-   "id": "d2nzt5qFjNI",
-   "title": "Ryker Bugler Gives You Plenty to Dream On",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T23:45:00Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/d2nzt5qFjNI",
-   "embed_url": "https://www.youtube.com/embed/d2nzt5qFjNI?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/d2nzt5qFjNI/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/d2nzt5qFjNI/hqdefault.jpg"
-  },
-  {
-   "id": "Wccutz9URF4",
-   "title": "Who's Guarding Kyle Amadi?",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T23:15:33Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/Wccutz9URF4",
-   "embed_url": "https://www.youtube.com/embed/Wccutz9URF4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Wccutz9URF4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Wccutz9URF4/hqdefault.jpg"
   }
  ]
 }
