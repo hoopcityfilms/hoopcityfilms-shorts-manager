@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T23:21:51+00:00",
- "generated_at_et": "Dec 27, 2026 6:21 PM ET",
+ "generated_at_utc": "2026-12-27T23:56:14+00:00",
+ "generated_at_et": "Dec 27, 2026 6:56 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 32
  },
  "shorts": [
+  {
+   "id": "HU1LduJGmO0",
+   "title": "When the Cameras Weren't Following Him Yet — Rob Hendrith",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T23:50:13Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/HU1LduJGmO0",
+   "embed_url": "https://www.youtube.com/embed/HU1LduJGmO0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/HU1LduJGmO0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/HU1LduJGmO0/hqdefault.jpg"
+  },
+  {
+   "id": "lU6HVkY7Lms",
+   "title": "Chris Bell is NOT somebody you want to play with. 😮‍💨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T23:45:19Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/lU6HVkY7Lms",
+   "embed_url": "https://www.youtube.com/embed/lU6HVkY7Lms?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/lU6HVkY7Lms/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/lU6HVkY7Lms/hqdefault.jpg"
+  },
   {
    "id": "vIL4Y_d1wqc",
    "title": "Who's Been Following Dyson Boykin?",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/CeUR5flZ_zk?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/CeUR5flZ_zk/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/CeUR5flZ_zk/hqdefault.jpg"
-  },
-  {
-   "id": "mN8vLLDDd9g",
-   "title": "Sam Israel vs Josiah King 🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T00:45:25Z",
-   "duration_seconds": 57,
-   "url": "https://www.youtube.com/shorts/mN8vLLDDd9g",
-   "embed_url": "https://www.youtube.com/embed/mN8vLLDDd9g?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/mN8vLLDDd9g/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/mN8vLLDDd9g/hqdefault.jpg"
-  },
-  {
-   "id": "Qm6drLmKBgg",
-   "title": "Praise & Christian Continue to Grow in the Backcourt together.",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T00:20:14Z",
-   "duration_seconds": 51,
-   "url": "https://www.youtube.com/shorts/Qm6drLmKBgg",
-   "embed_url": "https://www.youtube.com/embed/Qm6drLmKBgg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Qm6drLmKBgg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Qm6drLmKBgg/hqdefault.jpg"
   }
  ]
 }
