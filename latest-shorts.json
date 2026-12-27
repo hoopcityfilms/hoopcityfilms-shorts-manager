@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T17:03:31+00:00",
- "generated_at_et": "Dec 27, 2026 12:03 PM ET",
+ "generated_at_utc": "2026-12-27T17:55:11+00:00",
+ "generated_at_et": "Dec 27, 2026 12:55 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "KsAxpfmn1pE",
+   "title": "Cannon Washington Performed at NGS Elite 60 Camp!!",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T17:45:23Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/KsAxpfmn1pE",
+   "embed_url": "https://www.youtube.com/embed/KsAxpfmn1pE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/KsAxpfmn1pE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KsAxpfmn1pE/hqdefault.jpg"
+  },
+  {
+   "id": "QTTzXiFIkbg",
+   "title": "This Is Pure Basketball, Courtesy of Falco Prophet",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T17:15:26Z",
+   "duration_seconds": 64,
+   "url": "https://www.youtube.com/shorts/QTTzXiFIkbg",
+   "embed_url": "https://www.youtube.com/embed/QTTzXiFIkbg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/QTTzXiFIkbg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/QTTzXiFIkbg/hqdefault.jpg"
+  },
   {
    "id": "Wmlua-E0nUM",
    "title": "5’5” MJ Boyd Jr. EYBL Highlights",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/Dvt_tY-eUog?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/Dvt_tY-eUog/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/Dvt_tY-eUog/hqdefault.jpg"
-  },
-  {
-   "id": "NGcwVlYXqQ0",
-   "title": "Omari Smith is Memphis Finest Star 🤩",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T18:30:08Z",
-   "duration_seconds": 30,
-   "url": "https://www.youtube.com/shorts/NGcwVlYXqQ0",
-   "embed_url": "https://www.youtube.com/embed/NGcwVlYXqQ0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/NGcwVlYXqQ0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/NGcwVlYXqQ0/hqdefault.jpg"
-  },
-  {
-   "id": "6fDoklzJvUU",
-   "title": "Khyri Tomlinson is NEXT UP from the DMV🚨",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T18:00:26Z",
-   "duration_seconds": 32,
-   "url": "https://www.youtube.com/shorts/6fDoklzJvUU",
-   "embed_url": "https://www.youtube.com/embed/6fDoklzJvUU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/6fDoklzJvUU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/6fDoklzJvUU/hqdefault.jpg"
   }
  ]
 }
