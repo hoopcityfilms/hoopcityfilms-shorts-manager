@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T22:31:09+00:00",
- "generated_at_et": "Dec 27, 2026 5:31 PM ET",
+ "generated_at_utc": "2026-12-27T23:21:51+00:00",
+ "generated_at_et": "Dec 27, 2026 6:21 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,46 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 29,
-  "second": 31
+  "main": 28,
+  "second": 32
  },
  "shorts": [
+  {
+   "id": "vIL4Y_d1wqc",
+   "title": "Who's Been Following Dyson Boykin?",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T23:15:33Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/vIL4Y_d1wqc",
+   "embed_url": "https://www.youtube.com/embed/vIL4Y_d1wqc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/vIL4Y_d1wqc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/vIL4Y_d1wqc/hqdefault.jpg"
+  },
+  {
+   "id": "9M3tLNDgxjM",
+   "title": "The dunk landed and nobody on the sideline stayed quiet",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T23:15:32Z",
+   "duration_seconds": 6,
+   "url": "https://www.youtube.com/shorts/9M3tLNDgxjM",
+   "embed_url": "https://www.youtube.com/embed/9M3tLNDgxjM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/9M3tLNDgxjM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9M3tLNDgxjM/hqdefault.jpg"
+  },
+  {
+   "id": "CyXkY7jktOg",
+   "title": "Keisean Roberts is too shifty. 😮‍💨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T23:00:37Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/CyXkY7jktOg",
+   "embed_url": "https://www.youtube.com/embed/CyXkY7jktOg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/CyXkY7jktOg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/CyXkY7jktOg/hqdefault.jpg"
+  },
   {
    "id": "XUOdvbtjn9k",
    "title": "Steph Curry is his favorite player: Cameron Raunch at NEO Camp!",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/Qm6drLmKBgg?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/Qm6drLmKBgg/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/Qm6drLmKBgg/hqdefault.jpg"
-  },
-  {
-   "id": "oS5Yz3_YzqA",
-   "title": "Mixtape Throwback: The Art of EJ Blount",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T00:15:04Z",
-   "duration_seconds": 63,
-   "url": "https://www.youtube.com/shorts/oS5Yz3_YzqA",
-   "embed_url": "https://www.youtube.com/embed/oS5Yz3_YzqA?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/oS5Yz3_YzqA/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/oS5Yz3_YzqA/hqdefault.jpg"
-  },
-  {
-   "id": "S2TolAUCD-c",
-   "title": "The game Jacob Lainer was Underestimated.😳",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T00:15:03Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/S2TolAUCD-c",
-   "embed_url": "https://www.youtube.com/embed/S2TolAUCD-c?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/S2TolAUCD-c/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/S2TolAUCD-c/hqdefault.jpg"
-  },
-  {
-   "id": "MQx0NkDb-5g",
-   "title": "Don’t Sleep on RJ Ried, CP3 Camp Highlights… 😮‍💨🔥",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T23:50:17Z",
-   "duration_seconds": 66,
-   "url": "https://www.youtube.com/shorts/MQx0NkDb-5g",
-   "embed_url": "https://www.youtube.com/embed/MQx0NkDb-5g?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/MQx0NkDb-5g/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/MQx0NkDb-5g/hqdefault.jpg"
   }
  ]
 }
