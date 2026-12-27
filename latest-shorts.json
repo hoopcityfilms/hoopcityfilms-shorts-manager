@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T01:35:17+00:00",
- "generated_at_et": "Dec 26, 2026 8:35 PM ET",
+ "generated_at_utc": "2026-12-27T02:36:41+00:00",
+ "generated_at_et": "Dec 26, 2026 9:36 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,46 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "X9DEQR91eZ0",
+   "title": "Josh Lindsay is a Human Joystick 🕹️",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T02:20:02Z",
+   "duration_seconds": 48,
+   "url": "https://www.youtube.com/shorts/X9DEQR91eZ0",
+   "embed_url": "https://www.youtube.com/embed/X9DEQR91eZ0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/X9DEQR91eZ0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/X9DEQR91eZ0/hqdefault.jpg"
+  },
+  {
+   "id": "0nhRFPt6r60",
+   "title": "Heir Jackson is UNREAL 👀",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T02:00:17Z",
+   "duration_seconds": 34,
+   "url": "https://www.youtube.com/shorts/0nhRFPt6r60",
+   "embed_url": "https://www.youtube.com/embed/0nhRFPt6r60?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/0nhRFPt6r60/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/0nhRFPt6r60/hqdefault.jpg"
+  },
+  {
+   "id": "51J9iX8LaOE",
+   "title": "Marcus Spears Jr BEFORE Texas!🔥",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-27T01:50:08Z",
+   "duration_seconds": 41,
+   "url": "https://www.youtube.com/shorts/51J9iX8LaOE",
+   "embed_url": "https://www.youtube.com/embed/51J9iX8LaOE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/51J9iX8LaOE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/51J9iX8LaOE/hqdefault.jpg"
+  },
   {
    "id": "z09lavcsEIs",
    "title": "Chase Davis Always Finds a Way",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/gibow9XibD0?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/gibow9XibD0/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/gibow9XibD0/hqdefault.jpg"
-  },
-  {
-   "id": "dmn8yUT-EeU",
-   "title": "Messiah Lancaster at NGS Camp, Pro tools.",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T17:00:14Z",
-   "duration_seconds": 41,
-   "url": "https://www.youtube.com/shorts/dmn8yUT-EeU",
-   "embed_url": "https://www.youtube.com/embed/dmn8yUT-EeU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/dmn8yUT-EeU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dmn8yUT-EeU/hqdefault.jpg"
-  },
-  {
-   "id": "eMDRDHltYIY",
-   "title": "Mo Williams son Mason Williams Made Every Possession Count vs Prolific.",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T02:45:01Z",
-   "duration_seconds": 46,
-   "url": "https://www.youtube.com/shorts/eMDRDHltYIY",
-   "embed_url": "https://www.youtube.com/embed/eMDRDHltYIY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/eMDRDHltYIY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/eMDRDHltYIY/hqdefault.jpg"
-  },
-  {
-   "id": "sx9mjpbBmlA",
-   "title": "Press Play and Thank Us Later — Koi Wilkins Served at Jr. EYBL",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-25T02:20:32Z",
-   "duration_seconds": 59,
-   "url": "https://www.youtube.com/shorts/sx9mjpbBmlA",
-   "embed_url": "https://www.youtube.com/embed/sx9mjpbBmlA?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/sx9mjpbBmlA/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/sx9mjpbBmlA/hqdefault.jpg"
   }
  ]
 }
