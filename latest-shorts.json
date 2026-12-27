@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T19:57:30+00:00",
- "generated_at_et": "Dec 27, 2026 2:57 PM ET",
+ "generated_at_utc": "2026-12-27T20:25:02+00:00",
+ "generated_at_et": "Dec 27, 2026 3:25 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "t123Syucm0o",
+   "title": "Braylan Davis game is seriously PRO. 💯",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-27T20:00:26Z",
+   "duration_seconds": 47,
+   "url": "https://www.youtube.com/shorts/t123Syucm0o",
+   "embed_url": "https://www.youtube.com/embed/t123Syucm0o?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/t123Syucm0o/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/t123Syucm0o/hqdefault.jpg"
+  },
   {
    "id": "dp7vgNL8H-U",
    "title": "Zayden Panell is a BIG Guard | Jr. EYBL Highlights",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/RMO-fQBfugc?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/RMO-fQBfugc/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/RMO-fQBfugc/hqdefault.jpg"
-  },
-  {
-   "id": "fbqBrddcp5c",
-   "title": "His dad went to Michigan State😳: Austin Ockerman is NEXT UP!",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-25T20:45:36Z",
-   "duration_seconds": 50,
-   "url": "https://www.youtube.com/shorts/fbqBrddcp5c",
-   "embed_url": "https://www.youtube.com/embed/fbqBrddcp5c?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/fbqBrddcp5c/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/fbqBrddcp5c/hqdefault.jpg"
   }
  ]
 }
