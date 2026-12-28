@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T21:08:07+00:00",
- "generated_at_et": "Dec 28, 2026 4:08 PM ET",
+ "generated_at_utc": "2026-12-28T22:01:56+00:00",
+ "generated_at_et": "Dec 28, 2026 5:01 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "TObn3dCWd8Q",
+   "title": "Caught on Camera Early: Tyson Bucher",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T21:45:04Z",
+   "duration_seconds": 54,
+   "url": "https://www.youtube.com/shorts/TObn3dCWd8Q",
+   "embed_url": "https://www.youtube.com/embed/TObn3dCWd8Q?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/TObn3dCWd8Q/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/TObn3dCWd8Q/hqdefault.jpg"
+  },
+  {
+   "id": "IoAjfVaHTbk",
+   "title": "JJ Smith is the SHOW!!",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T21:30:05Z",
+   "duration_seconds": 56,
+   "url": "https://www.youtube.com/shorts/IoAjfVaHTbk",
+   "embed_url": "https://www.youtube.com/embed/IoAjfVaHTbk?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/IoAjfVaHTbk/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/IoAjfVaHTbk/hqdefault.jpg"
+  },
   {
    "id": "l8YL1iij0GI",
    "title": "How Does Tanner Morgan Keep Getting Better?",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/1RbSDJDg1K4?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/1RbSDJDg1K4/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/1RbSDJDg1K4/hqdefault.jpg"
-  },
-  {
-   "id": "ibzTICmvmts",
-   "title": "Jonathan Sanders almost Caught a BODY‼️😳",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T23:15:24Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/ibzTICmvmts",
-   "embed_url": "https://www.youtube.com/embed/ibzTICmvmts?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ibzTICmvmts/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ibzTICmvmts/hqdefault.jpg"
-  },
-  {
-   "id": "Hb67Bu9vyrI",
-   "title": "Elliot Moskowitz Is MUST SEE TV!📺 🤩",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T23:00:13Z",
-   "duration_seconds": 59,
-   "url": "https://www.youtube.com/shorts/Hb67Bu9vyrI",
-   "embed_url": "https://www.youtube.com/embed/Hb67Bu9vyrI?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Hb67Bu9vyrI/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Hb67Bu9vyrI/hqdefault.jpg"
   }
  ]
 }
