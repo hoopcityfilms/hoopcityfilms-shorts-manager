@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-27T23:56:14+00:00",
- "generated_at_et": "Dec 27, 2026 6:56 PM ET",
+ "generated_at_utc": "2026-12-28T00:36:20+00:00",
+ "generated_at_et": "Dec 27, 2026 7:36 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 32
  },
  "shorts": [
+  {
+   "id": "bdRL4wfLfTU",
+   "title": "Miles & Luka Are Defining Their Game ✨",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T00:20:35Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/bdRL4wfLfTU",
+   "embed_url": "https://www.youtube.com/embed/bdRL4wfLfTU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/bdRL4wfLfTU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/bdRL4wfLfTU/hqdefault.jpg"
+  },
+  {
+   "id": "toPFnvRJLvA",
+   "title": "Rim Rocking: Bryson Jones",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T00:15:21Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/toPFnvRJLvA",
+   "embed_url": "https://www.youtube.com/embed/toPFnvRJLvA?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/toPFnvRJLvA/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/toPFnvRJLvA/hqdefault.jpg"
+  },
   {
    "id": "HU1LduJGmO0",
    "title": "When the Cameras Weren't Following Him Yet — Rob Hendrith",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/J1Cz0a-xyqg?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/J1Cz0a-xyqg/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/J1Cz0a-xyqg/hqdefault.jpg"
-  },
-  {
-   "id": "WKaYdFjfAso",
-   "title": "The Big stage brought the best out of Isaiah, 24 Points 🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T01:15:04Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/WKaYdFjfAso",
-   "embed_url": "https://www.youtube.com/embed/WKaYdFjfAso?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/WKaYdFjfAso/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WKaYdFjfAso/hqdefault.jpg"
-  },
-  {
-   "id": "CeUR5flZ_zk",
-   "title": "How Would You Guard King Harris & Darius Hawkins @MSHTVOfficial",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T00:50:34Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/CeUR5flZ_zk",
-   "embed_url": "https://www.youtube.com/embed/CeUR5flZ_zk?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/CeUR5flZ_zk/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/CeUR5flZ_zk/hqdefault.jpg"
   }
  ]
 }
