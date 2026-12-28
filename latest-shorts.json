@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T23:04:42+00:00",
- "generated_at_et": "Dec 28, 2026 6:04 PM ET",
+ "generated_at_utc": "2026-12-28T23:59:33+00:00",
+ "generated_at_et": "Dec 28, 2026 6:59 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "C64oEWGITSE",
+   "title": "Tyson Darko's Motor Never Stops",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T23:50:18Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/C64oEWGITSE",
+   "embed_url": "https://www.youtube.com/embed/C64oEWGITSE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/C64oEWGITSE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/C64oEWGITSE/hqdefault.jpg"
+  },
+  {
+   "id": "Z33tvA5vwQE",
+   "title": "Before the Bandwagon, There Was Decari Palmer",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T23:45:38Z",
+   "duration_seconds": 66,
+   "url": "https://www.youtube.com/shorts/Z33tvA5vwQE",
+   "embed_url": "https://www.youtube.com/embed/Z33tvA5vwQE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Z33tvA5vwQE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Z33tvA5vwQE/hqdefault.jpg"
+  },
   {
    "id": "GmW2rSTl1TU",
    "title": "How Has Tanner Morgan Stayed Under the Radar? 👀",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/yVViJJvekys?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/yVViJJvekys/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/yVViJJvekys/hqdefault.jpg"
-  },
-  {
-   "id": "WNs20FNBJUs",
-   "title": "Deuce Grayson and Tory Walker was acting up at Jr. EYBL 😬",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T00:45:20Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/WNs20FNBJUs",
-   "embed_url": "https://www.youtube.com/embed/WNs20FNBJUs?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/WNs20FNBJUs/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WNs20FNBJUs/hqdefault.jpg"
-  },
-  {
-   "id": "vc1hA2aDKI0",
-   "title": "Tyson & Trent are SPLASH BROS",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T00:20:17Z",
-   "duration_seconds": 57,
-   "url": "https://www.youtube.com/shorts/vc1hA2aDKI0",
-   "embed_url": "https://www.youtube.com/embed/vc1hA2aDKI0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/vc1hA2aDKI0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/vc1hA2aDKI0/hqdefault.jpg"
   }
  ]
 }
