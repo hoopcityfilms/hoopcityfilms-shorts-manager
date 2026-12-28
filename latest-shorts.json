@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T04:57:30+00:00",
- "generated_at_et": "Dec 27, 2026 11:57 PM ET",
+ "generated_at_utc": "2026-12-28T16:39:32+00:00",
+ "generated_at_et": "Dec 28, 2026 11:39 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "v-OqbxGkPrM",
+   "title": "AB Elite found a way through the traffic 🏀",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T16:15:11Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/v-OqbxGkPrM",
+   "embed_url": "https://www.youtube.com/embed/v-OqbxGkPrM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/v-OqbxGkPrM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/v-OqbxGkPrM/hqdefault.jpg"
+  },
   {
    "id": "fS5nEI-Xn2M",
    "title": "Taking Over the Stage: Zaire Colbert 🎤",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/rl4VE6kSoQU?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/rl4VE6kSoQU/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/rl4VE6kSoQU/hqdefault.jpg"
-  },
-  {
-   "id": "LmENLuO7sbI",
-   "title": "HAVE YOU EVER SEEN A 7TH GRADER MOVE LIKE THIS?!😳",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T18:00:09Z",
-   "duration_seconds": 32,
-   "url": "https://www.youtube.com/shorts/LmENLuO7sbI",
-   "embed_url": "https://www.youtube.com/embed/LmENLuO7sbI?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/LmENLuO7sbI/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/LmENLuO7sbI/hqdefault.jpg"
   }
  ]
 }
