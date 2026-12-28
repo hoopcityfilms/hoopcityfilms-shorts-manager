@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T16:39:32+00:00",
- "generated_at_et": "Dec 28, 2026 11:39 AM ET",
+ "generated_at_utc": "2026-12-28T17:36:17+00:00",
+ "generated_at_et": "Dec 28, 2026 12:36 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "cckcoFVQrmc",
+   "title": "Contested Shot, No Problem for Danye Upchurch",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T17:15:10Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/cckcoFVQrmc",
+   "embed_url": "https://www.youtube.com/embed/cckcoFVQrmc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/cckcoFVQrmc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/cckcoFVQrmc/hqdefault.jpg"
+  },
+  {
+   "id": "IWFAfXDw4Rg",
+   "title": "Beckham Black Came Out Firing 👀",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T17:00:11Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/IWFAfXDw4Rg",
+   "embed_url": "https://www.youtube.com/embed/IWFAfXDw4Rg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/IWFAfXDw4Rg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/IWFAfXDw4Rg/hqdefault.jpg"
+  },
   {
    "id": "v-OqbxGkPrM",
    "title": "AB Elite found a way through the traffic 🏀",
@@ -98,7 +122,7 @@
   },
   {
    "id": "hKkh2Nah3Wo",
-   "title": "Sideline View of AJ Burns",
+   "title": "BASELINE VIEWS of AJ Burns 😳",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-28T01:15:18Z",
@@ -122,7 +146,7 @@
   },
   {
    "id": "69E8s41NVvc",
-   "title": "Could Tanner Morgan & Pierre Rondo Jr. faces off at Jr. EYBL",
+   "title": "Tanner Morgan & Pierre Rondo Jr. faces off at Jr. EYBL",
    "channel": "second",
    "channel_label": "HoopCityFilms 2.0",
    "published_at": "2026-12-28T00:50:15Z",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/9CDcHRf2NXY?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/9CDcHRf2NXY/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/9CDcHRf2NXY/hqdefault.jpg"
-  },
-  {
-   "id": "iUEdai5zUKQ",
-   "title": "Pierre Rondo Jr. is the GOODS… 🔥",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T18:45:11Z",
-   "duration_seconds": 50,
-   "url": "https://www.youtube.com/shorts/iUEdai5zUKQ",
-   "embed_url": "https://www.youtube.com/embed/iUEdai5zUKQ?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/iUEdai5zUKQ/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/iUEdai5zUKQ/hqdefault.jpg"
-  },
-  {
-   "id": "rl4VE6kSoQU",
-   "title": "JJ Moore made NEO Camp look easy. 😮‍💨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T18:30:32Z",
-   "duration_seconds": 34,
-   "url": "https://www.youtube.com/shorts/rl4VE6kSoQU",
-   "embed_url": "https://www.youtube.com/embed/rl4VE6kSoQU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/rl4VE6kSoQU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/rl4VE6kSoQU/hqdefault.jpg"
   }
  ]
 }
