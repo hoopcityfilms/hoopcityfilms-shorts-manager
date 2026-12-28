@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T20:27:50+00:00",
- "generated_at_et": "Dec 28, 2026 3:27 PM ET",
+ "generated_at_utc": "2026-12-28T21:08:07+00:00",
+ "generated_at_et": "Dec 28, 2026 4:08 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "l8YL1iij0GI",
+   "title": "How Does Tanner Morgan Keep Getting Better?",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T21:00:37Z",
+   "duration_seconds": 56,
+   "url": "https://www.youtube.com/shorts/l8YL1iij0GI",
+   "embed_url": "https://www.youtube.com/embed/l8YL1iij0GI?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/l8YL1iij0GI/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/l8YL1iij0GI/hqdefault.jpg"
+  },
+  {
+   "id": "2nS8pOqC3_c",
+   "title": "Amir Richardson Sets the Bar High 📈",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T20:45:33Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/2nS8pOqC3_c",
+   "embed_url": "https://www.youtube.com/embed/2nS8pOqC3_c?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/2nS8pOqC3_c/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/2nS8pOqC3_c/hqdefault.jpg"
+  },
   {
    "id": "ArHCzN8Z7lw",
    "title": "Visible Progress From Isaiah Ortiz 📈",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/Hb67Bu9vyrI?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/Hb67Bu9vyrI/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/Hb67Bu9vyrI/hqdefault.jpg"
-  },
-  {
-   "id": "SodltKMNO94",
-   "title": "Josh Moore Green's Journey Is Just Beginning 📈",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T22:30:32Z",
-   "duration_seconds": 58,
-   "url": "https://www.youtube.com/shorts/SodltKMNO94",
-   "embed_url": "https://www.youtube.com/embed/SodltKMNO94?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/SodltKMNO94/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/SodltKMNO94/hqdefault.jpg"
-  },
-  {
-   "id": "1QTA5Y7Ijr0",
-   "title": "Sam Israel is too quick for himself. 🥴",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T22:15:22Z",
-   "duration_seconds": 47,
-   "url": "https://www.youtube.com/shorts/1QTA5Y7Ijr0",
-   "embed_url": "https://www.youtube.com/embed/1QTA5Y7Ijr0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/1QTA5Y7Ijr0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/1QTA5Y7Ijr0/hqdefault.jpg"
   }
  ]
 }
