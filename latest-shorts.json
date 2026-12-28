@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T17:36:17+00:00",
- "generated_at_et": "Dec 28, 2026 12:36 PM ET",
+ "generated_at_utc": "2026-12-28T18:34:19+00:00",
+ "generated_at_et": "Dec 28, 2026 1:34 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,42 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "hCvRhF6SK40",
+   "title": "Meet the Next Generation: Carter Abrahams",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T18:30:01Z",
+   "duration_seconds": 47,
+   "url": "https://www.youtube.com/shorts/hCvRhF6SK40",
+   "embed_url": "https://www.youtube.com/embed/hCvRhF6SK40?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/hCvRhF6SK40/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/hCvRhF6SK40/hqdefault.jpg"
+  },
+  {
+   "id": "razfUrRb6tY",
+   "title": "DJ Coleman Brings It on Both Ends of the Floor",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T18:00:32Z",
+   "duration_seconds": 52,
+   "url": "https://www.youtube.com/shorts/razfUrRb6tY",
+   "embed_url": "https://www.youtube.com/embed/razfUrRb6tY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/razfUrRb6tY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/razfUrRb6tY/hqdefault.jpg"
+  },
+  {
+   "id": "Sl1_zm0-5LY",
+   "title": "Amon Pickens Competes on Every Possession",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T17:45:29Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/Sl1_zm0-5LY",
+   "embed_url": "https://www.youtube.com/embed/Sl1_zm0-5LY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Sl1_zm0-5LY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Sl1_zm0-5LY/hqdefault.jpg"
+  },
   {
    "id": "cckcoFVQrmc",
    "title": "Contested Shot, No Problem for Danye Upchurch",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/lQ1G77GCYtc?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/lQ1G77GCYtc/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/lQ1G77GCYtc/hqdefault.jpg"
-  },
-  {
-   "id": "1IpFiSHuJMg",
-   "title": "Owen Mickschi Is Calm about His Business",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T20:00:14Z",
-   "duration_seconds": 47,
-   "url": "https://www.youtube.com/shorts/1IpFiSHuJMg",
-   "embed_url": "https://www.youtube.com/embed/1IpFiSHuJMg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/1IpFiSHuJMg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/1IpFiSHuJMg/hqdefault.jpg"
-  },
-  {
-   "id": "WsciMJiKrDQ",
-   "title": "Amon Pickens GOES at Christian Bell 😳 @MSHTVOfficial",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T19:30:31Z",
-   "duration_seconds": 45,
-   "url": "https://www.youtube.com/shorts/WsciMJiKrDQ",
-   "embed_url": "https://www.youtube.com/embed/WsciMJiKrDQ?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/WsciMJiKrDQ/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WsciMJiKrDQ/hqdefault.jpg"
-  },
-  {
-   "id": "9CDcHRf2NXY",
-   "title": "The Heritage of Hoops Lives in Journey Paige",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T19:15:19Z",
-   "duration_seconds": 44,
-   "url": "https://www.youtube.com/shorts/9CDcHRf2NXY",
-   "embed_url": "https://www.youtube.com/embed/9CDcHRf2NXY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/9CDcHRf2NXY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9CDcHRf2NXY/hqdefault.jpg"
   }
  ]
 }
