@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T01:56:20+00:00",
- "generated_at_et": "Dec 27, 2026 8:56 PM ET",
+ "generated_at_utc": "2026-12-28T02:43:17+00:00",
+ "generated_at_et": "Dec 27, 2026 9:43 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "exaTQX1uTw0",
+   "title": "Add Trey Edwards to Your Watch List",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T02:20:37Z",
+   "duration_seconds": 51,
+   "url": "https://www.youtube.com/shorts/exaTQX1uTw0",
+   "embed_url": "https://www.youtube.com/embed/exaTQX1uTw0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/exaTQX1uTw0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/exaTQX1uTw0/hqdefault.jpg"
+  },
+  {
+   "id": "KBXn48e1KSU",
+   "title": "One Highlight After Another: Christian Bell 🔥",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T02:00:05Z",
+   "duration_seconds": 38,
+   "url": "https://www.youtube.com/shorts/KBXn48e1KSU",
+   "embed_url": "https://www.youtube.com/embed/KBXn48e1KSU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/KBXn48e1KSU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KBXn48e1KSU/hqdefault.jpg"
+  },
   {
    "id": "NV_Bt9VFP-g",
    "title": "Giving Hugs before 6’7” DJ Parker Destroys Defenders. ❤️‍🔥",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/eQ9XgaBtTU8?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/eQ9XgaBtTU8/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/eQ9XgaBtTU8/hqdefault.jpg"
-  },
-  {
-   "id": "5l4YDgZG330",
-   "title": "Martray Bagley Jumper is good everytime. 🤑",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T17:15:08Z",
-   "duration_seconds": 51,
-   "url": "https://www.youtube.com/shorts/5l4YDgZG330",
-   "embed_url": "https://www.youtube.com/embed/5l4YDgZG330?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/5l4YDgZG330/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/5l4YDgZG330/hqdefault.jpg"
-  },
-  {
-   "id": "CnN5ivWCRrY",
-   "title": "Braelon Before the Spotlight 👀",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T17:00:39Z",
-   "duration_seconds": 32,
-   "url": "https://www.youtube.com/shorts/CnN5ivWCRrY",
-   "embed_url": "https://www.youtube.com/embed/CnN5ivWCRrY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/CnN5ivWCRrY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/CnN5ivWCRrY/hqdefault.jpg"
   }
  ]
 }
