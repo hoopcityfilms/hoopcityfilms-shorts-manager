@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T19:38:23+00:00",
- "generated_at_et": "Dec 28, 2026 2:38 PM ET",
+ "generated_at_utc": "2026-12-28T20:27:50+00:00",
+ "generated_at_et": "Dec 28, 2026 3:27 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "ArHCzN8Z7lw",
+   "title": "Visible Progress From Isaiah Ortiz 📈",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T20:15:18Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/ArHCzN8Z7lw",
+   "embed_url": "https://www.youtube.com/embed/ArHCzN8Z7lw?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ArHCzN8Z7lw/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ArHCzN8Z7lw/hqdefault.jpg"
+  },
+  {
+   "id": "YjKQbwfnAnU",
+   "title": "Stopping the Show: Pierre Rondo Jr.",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T20:00:32Z",
+   "duration_seconds": 66,
+   "url": "https://www.youtube.com/shorts/YjKQbwfnAnU",
+   "embed_url": "https://www.youtube.com/embed/YjKQbwfnAnU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/YjKQbwfnAnU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/YjKQbwfnAnU/hqdefault.jpg"
+  },
   {
    "id": "bp9aocoJvoU",
    "title": "One Game at a Time, DJ Hunter Keeps Growing",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/1QTA5Y7Ijr0?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/1QTA5Y7Ijr0/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/1QTA5Y7Ijr0/hqdefault.jpg"
-  },
-  {
-   "id": "sw4BEJNPejg",
-   "title": "Tanner is MOTION x @MSHTVOfficial",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T21:45:01Z",
-   "duration_seconds": 57,
-   "url": "https://www.youtube.com/shorts/sw4BEJNPejg",
-   "embed_url": "https://www.youtube.com/embed/sw4BEJNPejg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/sw4BEJNPejg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/sw4BEJNPejg/hqdefault.jpg"
-  },
-  {
-   "id": "WOFiIrB3PIA",
-   "title": "Josh Clark - Crossover is AI. 😬",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T21:30:22Z",
-   "duration_seconds": 54,
-   "url": "https://www.youtube.com/shorts/WOFiIrB3PIA",
-   "embed_url": "https://www.youtube.com/embed/WOFiIrB3PIA?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/WOFiIrB3PIA/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WOFiIrB3PIA/hqdefault.jpg"
   }
  ]
 }
