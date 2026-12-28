@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T00:36:20+00:00",
- "generated_at_et": "Dec 27, 2026 7:36 PM ET",
+ "generated_at_utc": "2026-12-28T01:56:20+00:00",
+ "generated_at_et": "Dec 27, 2026 8:56 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,82 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 28,
-  "second": 32
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "NV_Bt9VFP-g",
+   "title": "Giving Hugs before 6’7” DJ Parker Destroys Defenders. ❤️‍🔥",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T01:50:36Z",
+   "duration_seconds": 42,
+   "url": "https://www.youtube.com/shorts/NV_Bt9VFP-g",
+   "embed_url": "https://www.youtube.com/embed/NV_Bt9VFP-g?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/NV_Bt9VFP-g/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/NV_Bt9VFP-g/hqdefault.jpg"
+  },
+  {
+   "id": "DaIfOnDuB6c",
+   "title": "Amir Richardson Is Making a Case for Himself",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T01:20:32Z",
+   "duration_seconds": 29,
+   "url": "https://www.youtube.com/shorts/DaIfOnDuB6c",
+   "embed_url": "https://www.youtube.com/embed/DaIfOnDuB6c?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/DaIfOnDuB6c/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/DaIfOnDuB6c/hqdefault.jpg"
+  },
+  {
+   "id": "hKkh2Nah3Wo",
+   "title": "Sideline View of AJ Burns",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T01:15:18Z",
+   "duration_seconds": 52,
+   "url": "https://www.youtube.com/shorts/hKkh2Nah3Wo",
+   "embed_url": "https://www.youtube.com/embed/hKkh2Nah3Wo?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/hKkh2Nah3Wo/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/hKkh2Nah3Wo/hqdefault.jpg"
+  },
+  {
+   "id": "WH8X7y7UO78",
+   "title": "One bounce, one finish, and the bench lost it",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T01:00:30Z",
+   "duration_seconds": 8,
+   "url": "https://www.youtube.com/shorts/WH8X7y7UO78",
+   "embed_url": "https://www.youtube.com/embed/WH8X7y7UO78?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/WH8X7y7UO78/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WH8X7y7UO78/hqdefault.jpg"
+  },
+  {
+   "id": "69E8s41NVvc",
+   "title": "Could Tanner Morgan & Pierre Rondo Jr Be the Breakout Name?",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T00:50:15Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/69E8s41NVvc",
+   "embed_url": "https://www.youtube.com/embed/69E8s41NVvc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/69E8s41NVvc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/69E8s41NVvc/hqdefault.jpg"
+  },
+  {
+   "id": "pTyAuiv1ZzE",
+   "title": "Juels Rios Handles are RUTHLESS 😳",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T00:45:39Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/pTyAuiv1ZzE",
+   "embed_url": "https://www.youtube.com/embed/pTyAuiv1ZzE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/pTyAuiv1ZzE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/pTyAuiv1ZzE/hqdefault.jpg"
+  },
   {
    "id": "bdRL4wfLfTU",
    "title": "Miles & Luka Are Defining Their Game ✨",
@@ -671,78 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/CnN5ivWCRrY?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/CnN5ivWCRrY/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/CnN5ivWCRrY/hqdefault.jpg"
-  },
-  {
-   "id": "2AMYU_dRads",
-   "title": "What Happened to Emoni Bates? His High School Highlights Were Insane!",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T03:05:00Z",
-   "duration_seconds": 59,
-   "url": "https://www.youtube.com/shorts/2AMYU_dRads",
-   "embed_url": "https://www.youtube.com/embed/2AMYU_dRads?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/2AMYU_dRads/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/2AMYU_dRads/hqdefault.jpg"
-  },
-  {
-   "id": "Rq29EbKL6YY",
-   "title": "Eddie Rios Is Setting Himself Apart ✨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T02:45:18Z",
-   "duration_seconds": 42,
-   "url": "https://www.youtube.com/shorts/Rq29EbKL6YY",
-   "embed_url": "https://www.youtube.com/embed/Rq29EbKL6YY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Rq29EbKL6YY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Rq29EbKL6YY/hqdefault.jpg"
-  },
-  {
-   "id": "e2Bd6QLTZcE",
-   "title": "UNSTOPPABLE 8th Grader David Moudouyi 😳",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T02:20:31Z",
-   "duration_seconds": 47,
-   "url": "https://www.youtube.com/shorts/e2Bd6QLTZcE",
-   "embed_url": "https://www.youtube.com/embed/e2Bd6QLTZcE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/e2Bd6QLTZcE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/e2Bd6QLTZcE/hqdefault.jpg"
-  },
-  {
-   "id": "RiHwH6QnRjY",
-   "title": "Monty Green Takes on Expressions at Jr. EYBL! He can Hoop too…",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T02:00:25Z",
-   "duration_seconds": 34,
-   "url": "https://www.youtube.com/shorts/RiHwH6QnRjY",
-   "embed_url": "https://www.youtube.com/embed/RiHwH6QnRjY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/RiHwH6QnRjY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/RiHwH6QnRjY/hqdefault.jpg"
-  },
-  {
-   "id": "XAWxlogfxmw",
-   "title": "JJ Smith STANDS ON BUSINESS EVERYTIME😤",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T01:50:36Z",
-   "duration_seconds": 38,
-   "url": "https://www.youtube.com/shorts/XAWxlogfxmw",
-   "embed_url": "https://www.youtube.com/embed/XAWxlogfxmw?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/XAWxlogfxmw/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/XAWxlogfxmw/hqdefault.jpg"
-  },
-  {
-   "id": "J1Cz0a-xyqg",
-   "title": "Kobe Morgan Wouldn't Let His Team Lose",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T01:20:08Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/J1Cz0a-xyqg",
-   "embed_url": "https://www.youtube.com/embed/J1Cz0a-xyqg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/J1Cz0a-xyqg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/J1Cz0a-xyqg/hqdefault.jpg"
   }
  ]
 }
