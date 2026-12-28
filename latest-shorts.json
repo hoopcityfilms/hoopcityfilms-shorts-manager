@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T02:43:17+00:00",
- "generated_at_et": "Dec 27, 2026 9:43 PM ET",
+ "generated_at_utc": "2026-12-28T03:46:30+00:00",
+ "generated_at_et": "Dec 27, 2026 10:46 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "fS5nEI-Xn2M",
+   "title": "Taking Over the Stage: Zaire Colbert 🎤",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T02:45:19Z",
+   "duration_seconds": 45,
+   "url": "https://www.youtube.com/shorts/fS5nEI-Xn2M",
+   "embed_url": "https://www.youtube.com/embed/fS5nEI-Xn2M?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/fS5nEI-Xn2M/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/fS5nEI-Xn2M/hqdefault.jpg"
+  },
   {
    "id": "exaTQX1uTw0",
    "title": "Add Trey Edwards to Your Watch List",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/LmENLuO7sbI?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/LmENLuO7sbI/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/LmENLuO7sbI/hqdefault.jpg"
-  },
-  {
-   "id": "eQ9XgaBtTU8",
-   "title": "Terrh Holt Jr Made Defenders Look Lost",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T17:45:02Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/eQ9XgaBtTU8",
-   "embed_url": "https://www.youtube.com/embed/eQ9XgaBtTU8?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/eQ9XgaBtTU8/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/eQ9XgaBtTU8/hqdefault.jpg"
   }
  ]
 }
