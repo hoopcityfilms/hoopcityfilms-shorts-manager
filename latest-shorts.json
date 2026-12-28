@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-28T22:01:56+00:00",
- "generated_at_et": "Dec 28, 2026 5:01 PM ET",
+ "generated_at_utc": "2026-12-28T23:04:42+00:00",
+ "generated_at_et": "Dec 28, 2026 6:04 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,42 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "GmW2rSTl1TU",
+   "title": "How Has Tanner Morgan Stayed Under the Radar? 👀",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T23:00:39Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/GmW2rSTl1TU",
+   "embed_url": "https://www.youtube.com/embed/GmW2rSTl1TU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/GmW2rSTl1TU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/GmW2rSTl1TU/hqdefault.jpg"
+  },
+  {
+   "id": "ynbPW7Gfh5o",
+   "title": "Shot Creator — Heir Jackson 👀",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-28T22:30:39Z",
+   "duration_seconds": 60,
+   "url": "https://www.youtube.com/shorts/ynbPW7Gfh5o",
+   "embed_url": "https://www.youtube.com/embed/ynbPW7Gfh5o?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ynbPW7Gfh5o/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ynbPW7Gfh5o/hqdefault.jpg"
+  },
+  {
+   "id": "dtnENmiBbLc",
+   "title": "Is Eli Ross Unstoppable When He's Rolling?",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-28T22:15:14Z",
+   "duration_seconds": 65,
+   "url": "https://www.youtube.com/shorts/dtnENmiBbLc",
+   "embed_url": "https://www.youtube.com/embed/dtnENmiBbLc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/dtnENmiBbLc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dtnENmiBbLc/hqdefault.jpg"
+  },
   {
    "id": "TObn3dCWd8Q",
    "title": "Caught on Camera Early: Tyson Bucher",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/vc1hA2aDKI0?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/vc1hA2aDKI0/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/vc1hA2aDKI0/hqdefault.jpg"
-  },
-  {
-   "id": "LS8na-5NW98",
-   "title": "Tyrell Tyson & Tommari Patterson Highlights at MSHTV!",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T00:15:27Z",
-   "duration_seconds": 59,
-   "url": "https://www.youtube.com/shorts/LS8na-5NW98",
-   "embed_url": "https://www.youtube.com/embed/LS8na-5NW98?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/LS8na-5NW98/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/LS8na-5NW98/hqdefault.jpg"
-  },
-  {
-   "id": "xp1xSa0ZnJQ",
-   "title": "How Did Chris Martinez Jr Make That Look So Easy?",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-26T23:50:10Z",
-   "duration_seconds": 66,
-   "url": "https://www.youtube.com/shorts/xp1xSa0ZnJQ",
-   "embed_url": "https://www.youtube.com/embed/xp1xSa0ZnJQ?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/xp1xSa0ZnJQ/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/xp1xSa0ZnJQ/hqdefault.jpg"
-  },
-  {
-   "id": "1RbSDJDg1K4",
-   "title": "Chris Martinez Is a Standout in His Class",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-26T23:45:39Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/1RbSDJDg1K4",
-   "embed_url": "https://www.youtube.com/embed/1RbSDJDg1K4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/1RbSDJDg1K4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/1RbSDJDg1K4/hqdefault.jpg"
   }
  ]
 }
