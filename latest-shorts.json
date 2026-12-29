@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T01:18:15+00:00",
- "generated_at_et": "Dec 28, 2026 8:18 PM ET",
+ "generated_at_utc": "2026-12-29T03:17:00+00:00",
+ "generated_at_et": "Dec 28, 2026 10:17 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,70 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "zk5pEEHPRRA",
+   "title": "Kobe Morgan is the BEST Player in 2035! 😮‍💨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T02:45:34Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/zk5pEEHPRRA",
+   "embed_url": "https://www.youtube.com/embed/zk5pEEHPRRA?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/zk5pEEHPRRA/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/zk5pEEHPRRA/hqdefault.jpg"
+  },
+  {
+   "id": "A-ZbxgPOebs",
+   "title": "Enzo Plays With a Different Kind of Confidence",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T02:20:32Z",
+   "duration_seconds": 64,
+   "url": "https://www.youtube.com/shorts/A-ZbxgPOebs",
+   "embed_url": "https://www.youtube.com/embed/A-ZbxgPOebs?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/A-ZbxgPOebs/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/A-ZbxgPOebs/hqdefault.jpg"
+  },
+  {
+   "id": "w3EUVyejXjo",
+   "title": "Jordan McDaniel is a PROBLEM. 💯",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T02:00:30Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/w3EUVyejXjo",
+   "embed_url": "https://www.youtube.com/embed/w3EUVyejXjo?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/w3EUVyejXjo/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/w3EUVyejXjo/hqdefault.jpg"
+  },
+  {
+   "id": "5KWVri6M6RM",
+   "title": "DJ Parker Paints on the Court 🏀",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T01:50:22Z",
+   "duration_seconds": 49,
+   "url": "https://www.youtube.com/shorts/5KWVri6M6RM",
+   "embed_url": "https://www.youtube.com/embed/5KWVri6M6RM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/5KWVri6M6RM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/5KWVri6M6RM/hqdefault.jpg"
+  },
+  {
+   "id": "GZzthNqGEq8",
+   "title": "Terry Holt Jr. Is a Product of Countless Gym Hours",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T01:20:27Z",
+   "duration_seconds": 61,
+   "url": "https://www.youtube.com/shorts/GZzthNqGEq8",
+   "embed_url": "https://www.youtube.com/embed/GZzthNqGEq8?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/GZzthNqGEq8/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/GZzthNqGEq8/hqdefault.jpg"
+  },
   {
    "id": "FFUa-s2uTPk",
    "title": "Reactions Say It All: Josh Moore Green",
@@ -683,66 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/bY-jJNSisvY?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/bY-jJNSisvY/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/bY-jJNSisvY/hqdefault.jpg"
-  },
-  {
-   "id": "KsAxpfmn1pE",
-   "title": "Cannon Washington Performed at NGS Elite 60 Camp!!",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T17:45:23Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/KsAxpfmn1pE",
-   "embed_url": "https://www.youtube.com/embed/KsAxpfmn1pE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/KsAxpfmn1pE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KsAxpfmn1pE/hqdefault.jpg"
-  },
-  {
-   "id": "QTTzXiFIkbg",
-   "title": "This Is Pure Basketball, Courtesy of Falco Prophet",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T17:15:26Z",
-   "duration_seconds": 64,
-   "url": "https://www.youtube.com/shorts/QTTzXiFIkbg",
-   "embed_url": "https://www.youtube.com/embed/QTTzXiFIkbg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/QTTzXiFIkbg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/QTTzXiFIkbg/hqdefault.jpg"
-  },
-  {
-   "id": "Wmlua-E0nUM",
-   "title": "5’5” MJ Boyd Jr. EYBL Highlights",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T17:00:26Z",
-   "duration_seconds": 48,
-   "url": "https://www.youtube.com/shorts/Wmlua-E0nUM",
-   "embed_url": "https://www.youtube.com/embed/Wmlua-E0nUM?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Wmlua-E0nUM/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Wmlua-E0nUM/hqdefault.jpg"
-  },
-  {
-   "id": "0ZBfd7DHILw",
-   "title": "Elijah Ross STEALS Sharife Cooper Sauce. 😅",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T02:45:34Z",
-   "duration_seconds": 44,
-   "url": "https://www.youtube.com/shorts/0ZBfd7DHILw",
-   "embed_url": "https://www.youtube.com/embed/0ZBfd7DHILw?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/0ZBfd7DHILw/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/0ZBfd7DHILw/hqdefault.jpg"
-  },
-  {
-   "id": "X9DEQR91eZ0",
-   "title": "Josh Lindsay is a Human Joystick 🕹️",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T02:20:02Z",
-   "duration_seconds": 48,
-   "url": "https://www.youtube.com/shorts/X9DEQR91eZ0",
-   "embed_url": "https://www.youtube.com/embed/X9DEQR91eZ0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/X9DEQR91eZ0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/X9DEQR91eZ0/hqdefault.jpg"
   }
  ]
 }
