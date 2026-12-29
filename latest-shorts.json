@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T03:17:00+00:00",
- "generated_at_et": "Dec 28, 2026 10:17 PM ET",
+ "generated_at_utc": "2026-12-29T11:14:39+00:00",
+ "generated_at_et": "Dec 29, 2026 6:14 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -326,7 +326,7 @@
   },
   {
    "id": "razfUrRb6tY",
-   "title": "DJ Coleman Brings It on Both Ends of the Floor",
+   "title": "DJ Coleman is SHIFTY 😬",
    "channel": "second",
    "channel_label": "HoopCityFilms 2.0",
    "published_at": "2026-12-28T18:00:32Z",
