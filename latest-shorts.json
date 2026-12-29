@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T17:14:24+00:00",
- "generated_at_et": "Dec 29, 2026 12:14 PM ET",
+ "generated_at_utc": "2026-12-29T18:04:35+00:00",
+ "generated_at_et": "Dec 29, 2026 1:04 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "cW3INGubg6w",
+   "title": "Bro said I’ll take it from here. 😅",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T18:00:34Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/cW3INGubg6w",
+   "embed_url": "https://www.youtube.com/embed/cW3INGubg6w?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/cW3INGubg6w/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/cW3INGubg6w/hqdefault.jpg"
+  },
   {
    "id": "3vIDfMm443M",
    "title": "Damani let that one fly and never doubted it 🎯",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/G1iR223-F0A?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/G1iR223-F0A/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/G1iR223-F0A/hqdefault.jpg"
-  },
-  {
-   "id": "UQ6bmeqY-O0",
-   "title": "Kayo Griffin was too quick for his defenders. 😬",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T21:30:37Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/UQ6bmeqY-O0",
-   "embed_url": "https://www.youtube.com/embed/UQ6bmeqY-O0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/UQ6bmeqY-O0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/UQ6bmeqY-O0/hqdefault.jpg"
   }
  ]
 }
