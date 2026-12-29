@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T20:12:15+00:00",
- "generated_at_et": "Dec 29, 2026 3:12 PM ET",
+ "generated_at_utc": "2026-12-29T21:09:14+00:00",
+ "generated_at_et": "Dec 29, 2026 4:09 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "R4joq_HQlmE",
+   "title": "Noah Neumann Made This Look Effortless",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T21:00:07Z",
+   "duration_seconds": 10,
+   "url": "https://www.youtube.com/shorts/R4joq_HQlmE",
+   "embed_url": "https://www.youtube.com/embed/R4joq_HQlmE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/R4joq_HQlmE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/R4joq_HQlmE/hqdefault.jpg"
+  },
+  {
+   "id": "hF5VntJGM7M",
+   "title": "One move and Damani was already at the cup 💨",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T20:15:05Z",
+   "duration_seconds": 13,
+   "url": "https://www.youtube.com/shorts/hF5VntJGM7M",
+   "embed_url": "https://www.youtube.com/embed/hF5VntJGM7M?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/hF5VntJGM7M/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/hF5VntJGM7M/hqdefault.jpg"
+  },
   {
    "id": "Qh81uUzpLbA",
    "title": "Masked Cooper Flagg Swings On The Rim After Monster Dunk!! 🤯🔥 #shorts",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/vIL4Y_d1wqc?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/vIL4Y_d1wqc/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/vIL4Y_d1wqc/hqdefault.jpg"
-  },
-  {
-   "id": "9M3tLNDgxjM",
-   "title": "The dunk landed and nobody on the sideline stayed quiet",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T23:15:32Z",
-   "duration_seconds": 6,
-   "url": "https://www.youtube.com/shorts/9M3tLNDgxjM",
-   "embed_url": "https://www.youtube.com/embed/9M3tLNDgxjM?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/9M3tLNDgxjM/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9M3tLNDgxjM/hqdefault.jpg"
-  },
-  {
-   "id": "CyXkY7jktOg",
-   "title": "Keisean Roberts is too shifty. 😮‍💨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T23:00:37Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/CyXkY7jktOg",
-   "embed_url": "https://www.youtube.com/embed/CyXkY7jktOg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/CyXkY7jktOg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/CyXkY7jktOg/hqdefault.jpg"
   }
  ]
 }
