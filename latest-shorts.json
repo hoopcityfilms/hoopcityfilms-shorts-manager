@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T12:06:30+00:00",
- "generated_at_et": "Dec 29, 2026 7:06 AM ET",
+ "generated_at_utc": "2026-12-29T13:30:32+00:00",
+ "generated_at_et": "Dec 29, 2026 8:30 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,46 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "06flbFflwio",
+   "title": "Crossed him out the frame 😳",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T13:15:25Z",
+   "duration_seconds": null,
+   "url": "https://www.youtube.com/shorts/06flbFflwio",
+   "embed_url": "https://www.youtube.com/embed/06flbFflwio?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/06flbFflwio/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/06flbFflwio/hqdefault.jpg"
+  },
+  {
+   "id": "jbbCoOVtxAg",
+   "title": "Kept working the possession till the shot finally opened up 🏀",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T12:30:29Z",
+   "duration_seconds": null,
+   "url": "https://www.youtube.com/shorts/jbbCoOVtxAg",
+   "embed_url": "https://www.youtube.com/embed/jbbCoOVtxAg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/jbbCoOVtxAg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/jbbCoOVtxAg/hqdefault.jpg"
+  },
+  {
+   "id": "7_bQiic__Ts",
+   "title": "TEAMWORK 🔥",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T12:15:31Z",
+   "duration_seconds": null,
+   "url": "https://www.youtube.com/shorts/7_bQiic__Ts",
+   "embed_url": "https://www.youtube.com/embed/7_bQiic__Ts?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/7_bQiic__Ts/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/7_bQiic__Ts/hqdefault.jpg"
+  },
   {
    "id": "d_HLoylxAao",
    "title": "That contest didn't bother Drive Nation one bit 😮‍💨",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/dp7vgNL8H-U?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/dp7vgNL8H-U/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/dp7vgNL8H-U/hqdefault.jpg"
-  },
-  {
-   "id": "PkM_D_xq0_Q",
-   "title": "The Energy of Youth Basketball: Anhelo Merte",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T19:15:06Z",
-   "duration_seconds": 44,
-   "url": "https://www.youtube.com/shorts/PkM_D_xq0_Q",
-   "embed_url": "https://www.youtube.com/embed/PkM_D_xq0_Q?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/PkM_D_xq0_Q/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/PkM_D_xq0_Q/hqdefault.jpg"
-  },
-  {
-   "id": "9kuNW7QD0r4",
-   "title": "Kaeden Jones Doesn't Force Highlights, They Just Happen",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T18:45:16Z",
-   "duration_seconds": 43,
-   "url": "https://www.youtube.com/shorts/9kuNW7QD0r4",
-   "embed_url": "https://www.youtube.com/embed/9kuNW7QD0r4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/9kuNW7QD0r4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9kuNW7QD0r4/hqdefault.jpg"
-  },
-  {
-   "id": "Y9UIBrE2HSc",
-   "title": "Pierre Rondo Jr. BEEN LIKE THAT! 💯",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T18:30:27Z",
-   "duration_seconds": 40,
-   "url": "https://www.youtube.com/shorts/Y9UIBrE2HSc",
-   "embed_url": "https://www.youtube.com/embed/Y9UIBrE2HSc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Y9UIBrE2HSc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Y9UIBrE2HSc/hqdefault.jpg"
   }
  ]
 }
