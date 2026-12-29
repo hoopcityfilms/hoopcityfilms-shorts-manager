@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T15:14:22+00:00",
- "generated_at_et": "Dec 29, 2026 10:14 AM ET",
+ "generated_at_utc": "2026-12-29T16:13:49+00:00",
+ "generated_at_et": "Dec 29, 2026 11:13 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "x7K7iyqNKY4",
+   "title": "Damani Oliver CALLED Game!🚨",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T15:15:36Z",
+   "duration_seconds": 15,
+   "url": "https://www.youtube.com/shorts/x7K7iyqNKY4",
+   "embed_url": "https://www.youtube.com/embed/x7K7iyqNKY4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/x7K7iyqNKY4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/x7K7iyqNKY4/hqdefault.jpg"
+  },
   {
    "id": "9vTfbNJygGk",
    "title": "Timmy Thomas HIGH SCHOOL Game Highlights",
@@ -62,7 +74,7 @@
   },
   {
    "id": "jbbCoOVtxAg",
-   "title": "Kept working the possession till the shot finally opened up 🏀",
+   "title": "6th Graders RAN a Offense like pros! 😳",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-29T12:30:29Z",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/PgiyeW5bmJU?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/PgiyeW5bmJU/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/PgiyeW5bmJU/hqdefault.jpg"
-  },
-  {
-   "id": "wfhix8y0KuE",
-   "title": "Josiah King Took his pants off. 😳",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T20:15:27Z",
-   "duration_seconds": 49,
-   "url": "https://www.youtube.com/shorts/wfhix8y0KuE",
-   "embed_url": "https://www.youtube.com/embed/wfhix8y0KuE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/wfhix8y0KuE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/wfhix8y0KuE/hqdefault.jpg"
   }
  ]
 }
