@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T22:58:19+00:00",
- "generated_at_et": "Dec 29, 2026 5:58 PM ET",
+ "generated_at_utc": "2026-12-29T23:28:18+00:00",
+ "generated_at_et": "Dec 29, 2026 6:28 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "Af5i_3pPBjM",
+   "title": "Cooper Flagg Blows Past The Defense For A Rim Rocker Slam!! 🔥💥 #shorts",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T23:00:26Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/Af5i_3pPBjM",
+   "embed_url": "https://www.youtube.com/embed/Af5i_3pPBjM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Af5i_3pPBjM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Af5i_3pPBjM/hqdefault.jpg"
+  },
   {
    "id": "BPEk8VEvEUE",
    "title": "Cooper Flagg Catches A Fast Break Slam Over The Defender!! 😱🏀 #shorts",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/bdRL4wfLfTU?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/bdRL4wfLfTU/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/bdRL4wfLfTU/hqdefault.jpg"
-  },
-  {
-   "id": "toPFnvRJLvA",
-   "title": "Rim Rocking: Bryson Jones",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T00:15:21Z",
-   "duration_seconds": 59,
-   "url": "https://www.youtube.com/shorts/toPFnvRJLvA",
-   "embed_url": "https://www.youtube.com/embed/toPFnvRJLvA?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/toPFnvRJLvA/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/toPFnvRJLvA/hqdefault.jpg"
   }
  ]
 }
