@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T19:25:36+00:00",
- "generated_at_et": "Dec 29, 2026 2:25 PM ET",
+ "generated_at_utc": "2026-12-29T20:12:15+00:00",
+ "generated_at_et": "Dec 29, 2026 3:12 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,34 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 31,
+  "second": 29
  },
  "shorts": [
+  {
+   "id": "Qh81uUzpLbA",
+   "title": "Masked Cooper Flagg Swings On The Rim After Monster Dunk!! 🤯🔥 #shorts",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T20:00:30Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/Qh81uUzpLbA",
+   "embed_url": "https://www.youtube.com/embed/Qh81uUzpLbA?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Qh81uUzpLbA/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Qh81uUzpLbA/hqdefault.jpg"
+  },
+  {
+   "id": "nFohrl7m8JI",
+   "title": "King Bacot sends a message ✉️",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T19:30:04Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/nFohrl7m8JI",
+   "embed_url": "https://www.youtube.com/embed/nFohrl7m8JI?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/nFohrl7m8JI/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/nFohrl7m8JI/hqdefault.jpg"
+  },
   {
    "id": "1P8taoyKsUM",
    "title": "Catch, rise, splash. Damani was feeling it 💦",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/CyXkY7jktOg?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/CyXkY7jktOg/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/CyXkY7jktOg/hqdefault.jpg"
-  },
-  {
-   "id": "XUOdvbtjn9k",
-   "title": "Steph Curry is his favorite player: Cameron Raunch at NEO Camp!",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T22:30:00Z",
-   "duration_seconds": 59,
-   "url": "https://www.youtube.com/shorts/XUOdvbtjn9k",
-   "embed_url": "https://www.youtube.com/embed/XUOdvbtjn9k?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/XUOdvbtjn9k/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/XUOdvbtjn9k/hqdefault.jpg"
-  },
-  {
-   "id": "ylikhnPScyQ",
-   "title": "Kyre Jae Made the Most of His Opportunity",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T22:15:04Z",
-   "duration_seconds": 58,
-   "url": "https://www.youtube.com/shorts/ylikhnPScyQ",
-   "embed_url": "https://www.youtube.com/embed/ylikhnPScyQ?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ylikhnPScyQ/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ylikhnPScyQ/hqdefault.jpg"
   }
  ]
 }
