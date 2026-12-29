@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T18:04:35+00:00",
- "generated_at_et": "Dec 29, 2026 1:04 PM ET",
+ "generated_at_utc": "2026-12-29T19:25:36+00:00",
+ "generated_at_et": "Dec 29, 2026 2:25 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 29,
-  "second": 31
+  "main": 30,
+  "second": 30
  },
  "shorts": [
+  {
+   "id": "1P8taoyKsUM",
+   "title": "Catch, rise, splash. Damani was feeling it 💦",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T18:45:06Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/1P8taoyKsUM",
+   "embed_url": "https://www.youtube.com/embed/1P8taoyKsUM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/1P8taoyKsUM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/1P8taoyKsUM/hqdefault.jpg"
+  },
   {
    "id": "cW3INGubg6w",
    "title": "Bro said I’ll take it from here. 😅",
@@ -35,6 +47,18 @@
    "embed_url": "https://www.youtube.com/embed/cW3INGubg6w?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/cW3INGubg6w/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/cW3INGubg6w/hqdefault.jpg"
+  },
+  {
+   "id": "X_NgM_hKizQ",
+   "title": "Christian Bell Attacks The Rim",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T18:00:18Z",
+   "duration_seconds": 14,
+   "url": "https://www.youtube.com/shorts/X_NgM_hKizQ",
+   "embed_url": "https://www.youtube.com/embed/X_NgM_hKizQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/X_NgM_hKizQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/X_NgM_hKizQ/hqdefault.jpg"
   },
   {
    "id": "3vIDfMm443M",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/ylikhnPScyQ?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/ylikhnPScyQ/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/ylikhnPScyQ/hqdefault.jpg"
-  },
-  {
-   "id": "f4cYIKQthg8",
-   "title": "All bro could do was laugh. 😂",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T21:53:42Z",
-   "duration_seconds": 12,
-   "url": "https://www.youtube.com/shorts/f4cYIKQthg8",
-   "embed_url": "https://www.youtube.com/embed/f4cYIKQthg8?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/f4cYIKQthg8/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/f4cYIKQthg8/hqdefault.jpg"
-  },
-  {
-   "id": "G1iR223-F0A",
-   "title": "Early On, You Could Tell With TJ Johnson ⏪",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T21:45:06Z",
-   "duration_seconds": 57,
-   "url": "https://www.youtube.com/shorts/G1iR223-F0A",
-   "embed_url": "https://www.youtube.com/embed/G1iR223-F0A?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/G1iR223-F0A/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/G1iR223-F0A/hqdefault.jpg"
   }
  ]
 }
