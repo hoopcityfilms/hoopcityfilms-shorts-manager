@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T13:30:32+00:00",
- "generated_at_et": "Dec 29, 2026 8:30 AM ET",
+ "generated_at_utc": "2026-12-29T14:19:57+00:00",
+ "generated_at_et": "Dec 29, 2026 9:19 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 29,
-  "second": 31
+  "main": 30,
+  "second": 30
  },
  "shorts": [
+  {
+   "id": "kH9JFGXs5t8",
+   "title": "He Really Dropped His Defender at MSHTV Camp! 😱",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T13:30:17Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/kH9JFGXs5t8",
+   "embed_url": "https://www.youtube.com/embed/kH9JFGXs5t8?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/kH9JFGXs5t8/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/kH9JFGXs5t8/hqdefault.jpg"
+  },
   {
    "id": "06flbFflwio",
    "title": "Crossed him out the frame 😳",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/t123Syucm0o?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/t123Syucm0o/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/t123Syucm0o/hqdefault.jpg"
-  },
-  {
-   "id": "dp7vgNL8H-U",
-   "title": "Zayden Panell is a BIG Guard | Jr. EYBL Highlights",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T19:30:17Z",
-   "duration_seconds": 46,
-   "url": "https://www.youtube.com/shorts/dp7vgNL8H-U",
-   "embed_url": "https://www.youtube.com/embed/dp7vgNL8H-U?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/dp7vgNL8H-U/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dp7vgNL8H-U/hqdefault.jpg"
   }
  ]
 }
