@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T16:13:49+00:00",
- "generated_at_et": "Dec 29, 2026 11:13 AM ET",
+ "generated_at_utc": "2026-12-29T17:14:24+00:00",
+ "generated_at_et": "Dec 29, 2026 12:14 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "3vIDfMm443M",
+   "title": "Damani let that one fly and never doubted it 🎯",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T16:45:39Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/3vIDfMm443M",
+   "embed_url": "https://www.youtube.com/embed/3vIDfMm443M?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/3vIDfMm443M/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/3vIDfMm443M/hqdefault.jpg"
+  },
+  {
+   "id": "oMZqGMHFa_k",
+   "title": "What did the ref call?",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T16:30:00Z",
+   "duration_seconds": 10,
+   "url": "https://www.youtube.com/shorts/oMZqGMHFa_k",
+   "embed_url": "https://www.youtube.com/embed/oMZqGMHFa_k?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/oMZqGMHFa_k/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/oMZqGMHFa_k/hqdefault.jpg"
+  },
   {
    "id": "x7K7iyqNKY4",
    "title": "Damani Oliver CALLED Game!🚨",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/UQ6bmeqY-O0?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/UQ6bmeqY-O0/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/UQ6bmeqY-O0/hqdefault.jpg"
-  },
-  {
-   "id": "oShKI5d42z4",
-   "title": "A Throwback for the Josiah Rose Faithful",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T21:00:19Z",
-   "duration_seconds": 52,
-   "url": "https://www.youtube.com/shorts/oShKI5d42z4",
-   "embed_url": "https://www.youtube.com/embed/oShKI5d42z4?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/oShKI5d42z4/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/oShKI5d42z4/hqdefault.jpg"
-  },
-  {
-   "id": "PgiyeW5bmJU",
-   "title": "Austin Sears BAG aint Light‼️😮‍💨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T20:45:29Z",
-   "duration_seconds": 50,
-   "url": "https://www.youtube.com/shorts/PgiyeW5bmJU",
-   "embed_url": "https://www.youtube.com/embed/PgiyeW5bmJU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/PgiyeW5bmJU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/PgiyeW5bmJU/hqdefault.jpg"
   }
  ]
 }
