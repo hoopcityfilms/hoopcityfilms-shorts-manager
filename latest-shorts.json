@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T14:19:57+00:00",
- "generated_at_et": "Dec 29, 2026 9:19 AM ET",
+ "generated_at_utc": "2026-12-29T15:14:22+00:00",
+ "generated_at_et": "Dec 29, 2026 10:14 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "9vTfbNJygGk",
+   "title": "Timmy Thomas HIGH SCHOOL Game Highlights",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T15:00:03Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/9vTfbNJygGk",
+   "embed_url": "https://www.youtube.com/embed/9vTfbNJygGk?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/9vTfbNJygGk/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9vTfbNJygGk/hqdefault.jpg"
+  },
   {
    "id": "kH9JFGXs5t8",
    "title": "He Really Dropped His Defender at MSHTV Camp! 😱",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/wfhix8y0KuE?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/wfhix8y0KuE/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/wfhix8y0KuE/hqdefault.jpg"
-  },
-  {
-   "id": "t123Syucm0o",
-   "title": "Braylan Davis game is seriously PRO. 💯",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T20:00:26Z",
-   "duration_seconds": 47,
-   "url": "https://www.youtube.com/shorts/t123Syucm0o",
-   "embed_url": "https://www.youtube.com/embed/t123Syucm0o?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/t123Syucm0o/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/t123Syucm0o/hqdefault.jpg"
   }
  ]
 }
