@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T22:02:11+00:00",
- "generated_at_et": "Dec 29, 2026 5:02 PM ET",
+ "generated_at_utc": "2026-12-29T22:58:19+00:00",
+ "generated_at_et": "Dec 29, 2026 5:58 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "BPEk8VEvEUE",
+   "title": "Cooper Flagg Catches A Fast Break Slam Over The Defender!! 😱🏀 #shorts",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T22:30:29Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/BPEk8VEvEUE",
+   "embed_url": "https://www.youtube.com/embed/BPEk8VEvEUE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/BPEk8VEvEUE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/BPEk8VEvEUE/hqdefault.jpg"
+  },
   {
    "id": "nQdRI0i5YRs",
    "title": "Deloni Pughsley (#4) Step-Back Three & Ice-Cold Walkback for Young Pro Global! 🥶🔥 #shorts",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/toPFnvRJLvA?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/toPFnvRJLvA/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/toPFnvRJLvA/hqdefault.jpg"
-  },
-  {
-   "id": "HU1LduJGmO0",
-   "title": "When the Cameras Weren't Following Him Yet — Rob Hendrith",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T23:50:13Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/HU1LduJGmO0",
-   "embed_url": "https://www.youtube.com/embed/HU1LduJGmO0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/HU1LduJGmO0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/HU1LduJGmO0/hqdefault.jpg"
   }
  ]
 }
