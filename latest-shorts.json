@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T21:09:14+00:00",
- "generated_at_et": "Dec 29, 2026 4:09 PM ET",
+ "generated_at_utc": "2026-12-29T22:02:11+00:00",
+ "generated_at_et": "Dec 29, 2026 5:02 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "nQdRI0i5YRs",
+   "title": "Deloni Pughsley (#4) Step-Back Three & Ice-Cold Walkback for Young Pro Global! 🥶🔥 #shorts",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-29T21:30:28Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/nQdRI0i5YRs",
+   "embed_url": "https://www.youtube.com/embed/nQdRI0i5YRs?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/nQdRI0i5YRs/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/nQdRI0i5YRs/hqdefault.jpg"
+  },
+  {
+   "id": "6SxEo20KfvY",
+   "title": "Brady Pettigrew Dropped 60 at MSHTV Camp",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-29T21:30:12Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/6SxEo20KfvY",
+   "embed_url": "https://www.youtube.com/embed/6SxEo20KfvY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/6SxEo20KfvY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/6SxEo20KfvY/hqdefault.jpg"
+  },
   {
    "id": "R4joq_HQlmE",
    "title": "Noah Neumann Made This Look Effortless",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/HU1LduJGmO0?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/HU1LduJGmO0/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/HU1LduJGmO0/hqdefault.jpg"
-  },
-  {
-   "id": "lU6HVkY7Lms",
-   "title": "Chris Bell is NOT somebody you want to play with. 😮‍💨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-27T23:45:19Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/lU6HVkY7Lms",
-   "embed_url": "https://www.youtube.com/embed/lU6HVkY7Lms?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/lU6HVkY7Lms/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/lU6HVkY7Lms/hqdefault.jpg"
-  },
-  {
-   "id": "vIL4Y_d1wqc",
-   "title": "Who's Been Following Dyson Boykin?",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-27T23:15:33Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/vIL4Y_d1wqc",
-   "embed_url": "https://www.youtube.com/embed/vIL4Y_d1wqc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/vIL4Y_d1wqc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/vIL4Y_d1wqc/hqdefault.jpg"
   }
  ]
 }
