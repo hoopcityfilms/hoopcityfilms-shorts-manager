@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T13:48:38+00:00",
- "generated_at_et": "Dec 30, 2026 8:48 AM ET",
+ "generated_at_utc": "2026-12-30T14:41:18+00:00",
+ "generated_at_et": "Dec 30, 2026 9:41 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "vCjvh-5MozI",
+   "title": "Cooked him and got the and one. 😤",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T14:30:16Z",
+   "duration_seconds": 13,
+   "url": "https://www.youtube.com/shorts/vCjvh-5MozI",
+   "embed_url": "https://www.youtube.com/embed/vCjvh-5MozI?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/vCjvh-5MozI/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/vCjvh-5MozI/hqdefault.jpg"
+  },
+  {
+   "id": "O6AaMOM1bDw",
+   "title": "Zaire Colbert Went Off for 36 Points 🔥",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T14:00:13Z",
+   "duration_seconds": 70,
+   "url": "https://www.youtube.com/shorts/O6AaMOM1bDw",
+   "embed_url": "https://www.youtube.com/embed/O6AaMOM1bDw?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/O6AaMOM1bDw/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/O6AaMOM1bDw/hqdefault.jpg"
+  },
   {
    "id": "5sh5bkJEWDU",
    "title": "YPG No. 13 scooped it up and made the scramble count 🙌",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/bndBl4Ggql0?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/bndBl4Ggql0/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/bndBl4Ggql0/hqdefault.jpg"
-  },
-  {
-   "id": "hCvRhF6SK40",
-   "title": "Meet the Next Generation: Carter Abrahams",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T18:30:01Z",
-   "duration_seconds": 47,
-   "url": "https://www.youtube.com/shorts/hCvRhF6SK40",
-   "embed_url": "https://www.youtube.com/embed/hCvRhF6SK40?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/hCvRhF6SK40/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/hCvRhF6SK40/hqdefault.jpg"
-  },
-  {
-   "id": "razfUrRb6tY",
-   "title": "DJ Coleman is SHIFTY 😬",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T18:00:32Z",
-   "duration_seconds": 52,
-   "url": "https://www.youtube.com/shorts/razfUrRb6tY",
-   "embed_url": "https://www.youtube.com/embed/razfUrRb6tY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/razfUrRb6tY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/razfUrRb6tY/hqdefault.jpg"
   }
  ]
 }
