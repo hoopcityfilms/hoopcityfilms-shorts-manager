@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T21:29:02+00:00",
- "generated_at_et": "Dec 30, 2026 4:29 PM ET",
+ "generated_at_utc": "2026-12-30T22:10:41+00:00",
+ "generated_at_et": "Dec 30, 2026 5:10 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,13 +20,25 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 31,
-  "second": 29
+  "main": 30,
+  "second": 30
  },
  "shorts": [
   {
+   "id": "dOHqXzTt_l0",
+   "title": "He took it Coast to coast at MSHTV Camp",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T21:30:21Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/dOHqXzTt_l0",
+   "embed_url": "https://www.youtube.com/embed/dOHqXzTt_l0?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/dOHqXzTt_l0/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dOHqXzTt_l0/hqdefault.jpg"
+  },
+  {
    "id": "vnqT_BWvIiE",
-   "title": "Decatur No. 4 pushed the pace and finished the break 🏃‍♂️",
+   "title": "Throwback: BJ Lafell in 6th grade 🔥",
    "channel": "second",
    "channel_label": "HoopCityFilms 2.0",
    "published_at": "2026-12-30T20:45:22Z",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/Z33tvA5vwQE?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/Z33tvA5vwQE/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/Z33tvA5vwQE/hqdefault.jpg"
-  },
-  {
-   "id": "GmW2rSTl1TU",
-   "title": "How Has Tanner Morgan Stayed Under the Radar? 👀",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T23:00:39Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/GmW2rSTl1TU",
-   "embed_url": "https://www.youtube.com/embed/GmW2rSTl1TU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/GmW2rSTl1TU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/GmW2rSTl1TU/hqdefault.jpg"
   }
  ]
 }
