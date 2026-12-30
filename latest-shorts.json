@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T15:38:14+00:00",
- "generated_at_et": "Dec 30, 2026 10:38 AM ET",
+ "generated_at_utc": "2026-12-30T16:34:43+00:00",
+ "generated_at_et": "Dec 30, 2026 11:34 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,42 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "HT6eHugq2KU",
+   "title": "How do you stop this? 😳",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T16:30:16Z",
+   "duration_seconds": 13,
+   "url": "https://www.youtube.com/shorts/HT6eHugq2KU",
+   "embed_url": "https://www.youtube.com/embed/HT6eHugq2KU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/HT6eHugq2KU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/HT6eHugq2KU/hqdefault.jpg"
+  },
+  {
+   "id": "pssFfgRjlG8",
+   "title": "Red No. 2 saw the lane open and took full advantage 🏃‍♂️",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T16:15:13Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/pssFfgRjlG8",
+   "embed_url": "https://www.youtube.com/embed/pssFfgRjlG8?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/pssFfgRjlG8/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/pssFfgRjlG8/hqdefault.jpg"
+  },
+  {
+   "id": "wuqvxFAEAyI",
+   "title": "Tre Keith Dropped 31 Points 🔥",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T16:00:30Z",
+   "duration_seconds": 67,
+   "url": "https://www.youtube.com/shorts/wuqvxFAEAyI",
+   "embed_url": "https://www.youtube.com/embed/wuqvxFAEAyI?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/wuqvxFAEAyI/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/wuqvxFAEAyI/hqdefault.jpg"
+  },
   {
    "id": "8tMGwABXeyg",
    "title": "Missed the first one, Phenom still cleaned up the glass 🧹",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/2nS8pOqC3_c?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/2nS8pOqC3_c/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/2nS8pOqC3_c/hqdefault.jpg"
-  },
-  {
-   "id": "ArHCzN8Z7lw",
-   "title": "Visible Progress From Isaiah Ortiz 📈",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T20:15:18Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/ArHCzN8Z7lw",
-   "embed_url": "https://www.youtube.com/embed/ArHCzN8Z7lw?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ArHCzN8Z7lw/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ArHCzN8Z7lw/hqdefault.jpg"
-  },
-  {
-   "id": "YjKQbwfnAnU",
-   "title": "Stopping the Show: Pierre Rondo Jr.",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T20:00:32Z",
-   "duration_seconds": 66,
-   "url": "https://www.youtube.com/shorts/YjKQbwfnAnU",
-   "embed_url": "https://www.youtube.com/embed/YjKQbwfnAnU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/YjKQbwfnAnU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/YjKQbwfnAnU/hqdefault.jpg"
-  },
-  {
-   "id": "bp9aocoJvoU",
-   "title": "One Game at a Time, DJ Hunter Keeps Growing",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T19:30:04Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/bp9aocoJvoU",
-   "embed_url": "https://www.youtube.com/embed/bp9aocoJvoU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/bp9aocoJvoU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/bp9aocoJvoU/hqdefault.jpg"
   }
  ]
 }
