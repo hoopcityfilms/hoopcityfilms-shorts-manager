@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T04:46:06+00:00",
- "generated_at_et": "Dec 29, 2026 11:46 PM ET",
+ "generated_at_utc": "2026-12-30T12:35:23+00:00",
+ "generated_at_et": "Dec 30, 2026 7:35 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,42 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "xs9AvuFzTik",
+   "title": "That one hung on the rim forever before falling for YPG 😩",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T12:30:17Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/xs9AvuFzTik",
+   "embed_url": "https://www.youtube.com/embed/xs9AvuFzTik?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/xs9AvuFzTik/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/xs9AvuFzTik/hqdefault.jpg"
+  },
+  {
+   "id": "hmGZrS6Gq-A",
+   "title": "One catch, one rise, nothing but net 🎯",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T12:15:08Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/hmGZrS6Gq-A",
+   "embed_url": "https://www.youtube.com/embed/hmGZrS6Gq-A?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/hmGZrS6Gq-A/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/hmGZrS6Gq-A/hqdefault.jpg"
+  },
+  {
+   "id": "MWTd5f_1Rzk",
+   "title": "Maine No. 32 took it to the house and the net answered 💦",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T12:00:03Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/MWTd5f_1Rzk",
+   "embed_url": "https://www.youtube.com/embed/MWTd5f_1Rzk?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/MWTd5f_1Rzk/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/MWTd5f_1Rzk/hqdefault.jpg"
+  },
   {
    "id": "MqUy95YMsg4",
    "title": "Got his feet set and buried it right in the defender's face 🎯",
@@ -707,42 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/cckcoFVQrmc?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/cckcoFVQrmc/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/cckcoFVQrmc/hqdefault.jpg"
-  },
-  {
-   "id": "IWFAfXDw4Rg",
-   "title": "Beckham Black Came Out Firing 👀",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T17:00:11Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/IWFAfXDw4Rg",
-   "embed_url": "https://www.youtube.com/embed/IWFAfXDw4Rg?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/IWFAfXDw4Rg/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/IWFAfXDw4Rg/hqdefault.jpg"
-  },
-  {
-   "id": "v-OqbxGkPrM",
-   "title": "AB Elite found a way through the traffic 🏀",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T16:15:11Z",
-   "duration_seconds": 11,
-   "url": "https://www.youtube.com/shorts/v-OqbxGkPrM",
-   "embed_url": "https://www.youtube.com/embed/v-OqbxGkPrM?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/v-OqbxGkPrM/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/v-OqbxGkPrM/hqdefault.jpg"
-  },
-  {
-   "id": "fS5nEI-Xn2M",
-   "title": "Taking Over the Stage: Zaire Colbert 🎤",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T02:45:19Z",
-   "duration_seconds": 45,
-   "url": "https://www.youtube.com/shorts/fS5nEI-Xn2M",
-   "embed_url": "https://www.youtube.com/embed/fS5nEI-Xn2M?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/fS5nEI-Xn2M/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/fS5nEI-Xn2M/hqdefault.jpg"
   }
  ]
 }
