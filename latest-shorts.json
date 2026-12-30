@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T20:31:54+00:00",
- "generated_at_et": "Dec 30, 2026 3:31 PM ET",
+ "generated_at_utc": "2026-12-30T21:29:02+00:00",
+ "generated_at_et": "Dec 30, 2026 4:29 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "vnqT_BWvIiE",
+   "title": "Decatur No. 4 pushed the pace and finished the break 🏃‍♂️",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T20:45:22Z",
+   "duration_seconds": 10,
+   "url": "https://www.youtube.com/shorts/vnqT_BWvIiE",
+   "embed_url": "https://www.youtube.com/embed/vnqT_BWvIiE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/vnqT_BWvIiE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/vnqT_BWvIiE/hqdefault.jpg"
+  },
   {
    "id": "CQpQCgjBoFA",
    "title": "AND ONE 😤",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/GmW2rSTl1TU?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/GmW2rSTl1TU/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/GmW2rSTl1TU/hqdefault.jpg"
-  },
-  {
-   "id": "ynbPW7Gfh5o",
-   "title": "Shot Creator — Heir Jackson 👀",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T22:30:39Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/ynbPW7Gfh5o",
-   "embed_url": "https://www.youtube.com/embed/ynbPW7Gfh5o?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ynbPW7Gfh5o/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ynbPW7Gfh5o/hqdefault.jpg"
   }
  ]
 }
