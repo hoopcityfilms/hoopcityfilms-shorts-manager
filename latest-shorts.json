@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T03:45:43+00:00",
- "generated_at_et": "Dec 29, 2026 10:45 PM ET",
+ "generated_at_utc": "2026-12-30T04:46:06+00:00",
+ "generated_at_et": "Dec 29, 2026 11:46 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "MqUy95YMsg4",
+   "title": "Got his feet set and buried it right in the defender's face 🎯",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T03:45:12Z",
+   "duration_seconds": 10,
+   "url": "https://www.youtube.com/shorts/MqUy95YMsg4",
+   "embed_url": "https://www.youtube.com/embed/MqUy95YMsg4?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/MqUy95YMsg4/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/MqUy95YMsg4/hqdefault.jpg"
+  },
   {
    "id": "4Sa21UPw50M",
    "title": "Maine No. 13 turned the corner and made it look easy 😮‍💨",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/fS5nEI-Xn2M?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/fS5nEI-Xn2M/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/fS5nEI-Xn2M/hqdefault.jpg"
-  },
-  {
-   "id": "exaTQX1uTw0",
-   "title": "Add Trey Edwards to Your Watch List",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T02:20:37Z",
-   "duration_seconds": 51,
-   "url": "https://www.youtube.com/shorts/exaTQX1uTw0",
-   "embed_url": "https://www.youtube.com/embed/exaTQX1uTw0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/exaTQX1uTw0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/exaTQX1uTw0/hqdefault.jpg"
   }
  ]
 }
