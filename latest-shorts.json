@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T19:40:42+00:00",
- "generated_at_et": "Dec 30, 2026 2:40 PM ET",
+ "generated_at_utc": "2026-12-30T20:31:54+00:00",
+ "generated_at_et": "Dec 30, 2026 3:31 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "CQpQCgjBoFA",
+   "title": "AND ONE 😤",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T20:30:27Z",
+   "duration_seconds": 16,
+   "url": "https://www.youtube.com/shorts/CQpQCgjBoFA",
+   "embed_url": "https://www.youtube.com/embed/CQpQCgjBoFA?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/CQpQCgjBoFA/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/CQpQCgjBoFA/hqdefault.jpg"
+  },
+  {
+   "id": "Fzehg4XTB0w",
+   "title": "Maine moved it around and somebody was waiting wide open 👌",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T19:45:22Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/Fzehg4XTB0w",
+   "embed_url": "https://www.youtube.com/embed/Fzehg4XTB0w?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Fzehg4XTB0w/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Fzehg4XTB0w/hqdefault.jpg"
+  },
   {
    "id": "eSVAqttKuuM",
    "title": "The little fella got him one!",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/ynbPW7Gfh5o?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/ynbPW7Gfh5o/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/ynbPW7Gfh5o/hqdefault.jpg"
-  },
-  {
-   "id": "dtnENmiBbLc",
-   "title": "Is Eli Ross Unstoppable When He's Rolling?",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T22:15:14Z",
-   "duration_seconds": 65,
-   "url": "https://www.youtube.com/shorts/dtnENmiBbLc",
-   "embed_url": "https://www.youtube.com/embed/dtnENmiBbLc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/dtnENmiBbLc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/dtnENmiBbLc/hqdefault.jpg"
-  },
-  {
-   "id": "TObn3dCWd8Q",
-   "title": "Caught on Camera Early: Tyson Bucher",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T21:45:04Z",
-   "duration_seconds": 54,
-   "url": "https://www.youtube.com/shorts/TObn3dCWd8Q",
-   "embed_url": "https://www.youtube.com/embed/TObn3dCWd8Q?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/TObn3dCWd8Q/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/TObn3dCWd8Q/hqdefault.jpg"
   }
  ]
 }
