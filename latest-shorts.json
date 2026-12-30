@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T16:34:43+00:00",
- "generated_at_et": "Dec 30, 2026 11:34 AM ET",
+ "generated_at_utc": "2026-12-30T17:31:16+00:00",
+ "generated_at_et": "Dec 30, 2026 12:31 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 31,
-  "second": 29
+  "main": 30,
+  "second": 30
  },
  "shorts": [
+  {
+   "id": "OzWFFZbf_VY",
+   "title": "Maine No. 11 caught it in traffic and kept going 💨",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T17:15:17Z",
+   "duration_seconds": 10,
+   "url": "https://www.youtube.com/shorts/OzWFFZbf_VY",
+   "embed_url": "https://www.youtube.com/embed/OzWFFZbf_VY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/OzWFFZbf_VY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/OzWFFZbf_VY/hqdefault.jpg"
+  },
   {
    "id": "HT6eHugq2KU",
    "title": "How do you stop this? 😳",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/l8YL1iij0GI?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/l8YL1iij0GI/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/l8YL1iij0GI/hqdefault.jpg"
-  },
-  {
-   "id": "2nS8pOqC3_c",
-   "title": "Amir Richardson Sets the Bar High 📈",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T20:45:33Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/2nS8pOqC3_c",
-   "embed_url": "https://www.youtube.com/embed/2nS8pOqC3_c?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/2nS8pOqC3_c/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/2nS8pOqC3_c/hqdefault.jpg"
   }
  ]
 }
