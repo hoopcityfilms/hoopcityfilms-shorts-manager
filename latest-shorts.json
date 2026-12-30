@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T14:41:18+00:00",
- "generated_at_et": "Dec 30, 2026 9:41 AM ET",
+ "generated_at_utc": "2026-12-30T15:38:14+00:00",
+ "generated_at_et": "Dec 30, 2026 10:38 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "8tMGwABXeyg",
+   "title": "Missed the first one, Phenom still cleaned up the glass 🧹",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T15:15:08Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/8tMGwABXeyg",
+   "embed_url": "https://www.youtube.com/embed/8tMGwABXeyg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/8tMGwABXeyg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/8tMGwABXeyg/hqdefault.jpg"
+  },
+  {
+   "id": "-zTtbJ7oriM",
+   "title": "Maine kept fighting inside till that one dropped 💪",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T15:00:18Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/-zTtbJ7oriM",
+   "embed_url": "https://www.youtube.com/embed/-zTtbJ7oriM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/-zTtbJ7oriM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/-zTtbJ7oriM/hqdefault.jpg"
+  },
   {
    "id": "vCjvh-5MozI",
    "title": "Cooked him and got the and one. 😤",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/bp9aocoJvoU?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/bp9aocoJvoU/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/bp9aocoJvoU/hqdefault.jpg"
-  },
-  {
-   "id": "ZWD_4b2aChE",
-   "title": "Full Highlight Package: Christian Bell",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T19:15:19Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/ZWD_4b2aChE",
-   "embed_url": "https://www.youtube.com/embed/ZWD_4b2aChE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/ZWD_4b2aChE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ZWD_4b2aChE/hqdefault.jpg"
-  },
-  {
-   "id": "bndBl4Ggql0",
-   "title": "Kaeden Jones Creates His Own Shot",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T18:45:36Z",
-   "duration_seconds": 62,
-   "url": "https://www.youtube.com/shorts/bndBl4Ggql0",
-   "embed_url": "https://www.youtube.com/embed/bndBl4Ggql0?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/bndBl4Ggql0/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/bndBl4Ggql0/hqdefault.jpg"
   }
  ]
 }
