@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T12:35:23+00:00",
- "generated_at_et": "Dec 30, 2026 7:35 AM ET",
+ "generated_at_utc": "2026-12-30T13:48:38+00:00",
+ "generated_at_et": "Dec 30, 2026 8:48 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "5sh5bkJEWDU",
+   "title": "YPG No. 13 scooped it up and made the scramble count 🙌",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T13:15:39Z",
+   "duration_seconds": 13,
+   "url": "https://www.youtube.com/shorts/5sh5bkJEWDU",
+   "embed_url": "https://www.youtube.com/embed/5sh5bkJEWDU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/5sh5bkJEWDU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/5sh5bkJEWDU/hqdefault.jpg"
+  },
+  {
+   "id": "WGk53ZL49qY",
+   "title": "YPG No. 13 let it go and the net barely moved 💦",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T13:00:37Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/WGk53ZL49qY",
+   "embed_url": "https://www.youtube.com/embed/WGk53ZL49qY?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/WGk53ZL49qY/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WGk53ZL49qY/hqdefault.jpg"
+  },
   {
    "id": "xs9AvuFzTik",
    "title": "That one hung on the rim forever before falling for YPG 😩",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/razfUrRb6tY?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/razfUrRb6tY/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/razfUrRb6tY/hqdefault.jpg"
-  },
-  {
-   "id": "Sl1_zm0-5LY",
-   "title": "Amon Pickens Competes on Every Possession",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T17:45:29Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/Sl1_zm0-5LY",
-   "embed_url": "https://www.youtube.com/embed/Sl1_zm0-5LY?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Sl1_zm0-5LY/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Sl1_zm0-5LY/hqdefault.jpg"
-  },
-  {
-   "id": "cckcoFVQrmc",
-   "title": "Contested Shot, No Problem for Danye Upchurch",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T17:15:10Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/cckcoFVQrmc",
-   "embed_url": "https://www.youtube.com/embed/cckcoFVQrmc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/cckcoFVQrmc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/cckcoFVQrmc/hqdefault.jpg"
   }
  ]
 }
