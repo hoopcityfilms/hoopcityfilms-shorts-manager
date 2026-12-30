@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T02:40:27+00:00",
- "generated_at_et": "Dec 29, 2026 9:40 PM ET",
+ "generated_at_utc": "2026-12-30T03:45:43+00:00",
+ "generated_at_et": "Dec 29, 2026 10:45 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,30 @@
   "second": 29
  },
  "shorts": [
+  {
+   "id": "4Sa21UPw50M",
+   "title": "Maine No. 13 turned the corner and made it look easy 😮‍💨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T03:30:15Z",
+   "duration_seconds": 10,
+   "url": "https://www.youtube.com/shorts/4Sa21UPw50M",
+   "embed_url": "https://www.youtube.com/embed/4Sa21UPw50M?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/4Sa21UPw50M/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/4Sa21UPw50M/hqdefault.jpg"
+  },
+  {
+   "id": "ajj635ArRHg",
+   "title": "Missed the first look, knocked down the next one 🎯",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T02:45:10Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/ajj635ArRHg",
+   "embed_url": "https://www.youtube.com/embed/ajj635ArRHg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/ajj635ArRHg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/ajj635ArRHg/hqdefault.jpg"
+  },
   {
    "id": "gZV2skah5So",
    "title": "Yakai Craig Finished Through Contact",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/exaTQX1uTw0?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/exaTQX1uTw0/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/exaTQX1uTw0/hqdefault.jpg"
-  },
-  {
-   "id": "KBXn48e1KSU",
-   "title": "One Highlight After Another: Christian Bell 🔥",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T02:00:05Z",
-   "duration_seconds": 38,
-   "url": "https://www.youtube.com/shorts/KBXn48e1KSU",
-   "embed_url": "https://www.youtube.com/embed/KBXn48e1KSU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/KBXn48e1KSU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KBXn48e1KSU/hqdefault.jpg"
-  },
-  {
-   "id": "NV_Bt9VFP-g",
-   "title": "Giving Hugs before 6’7” DJ Parker Destroys Defenders. ❤️‍🔥",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T01:50:36Z",
-   "duration_seconds": 42,
-   "url": "https://www.youtube.com/shorts/NV_Bt9VFP-g",
-   "embed_url": "https://www.youtube.com/embed/NV_Bt9VFP-g?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/NV_Bt9VFP-g/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/NV_Bt9VFP-g/hqdefault.jpg"
   }
  ]
 }
