@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-29T23:28:18+00:00",
- "generated_at_et": "Dec 29, 2026 6:28 PM ET",
+ "generated_at_utc": "2026-12-30T01:34:45+00:00",
+ "generated_at_et": "Dec 29, 2026 8:34 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,70 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 31,
-  "second": 29
+  "main": 30,
+  "second": 30
  },
  "shorts": [
+  {
+   "id": "4slS7RLHyYQ",
+   "title": "Emoni Bates Was a SHOWSTOPPER in High School!",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T01:30:05Z",
+   "duration_seconds": 57,
+   "url": "https://www.youtube.com/shorts/4slS7RLHyYQ",
+   "embed_url": "https://www.youtube.com/embed/4slS7RLHyYQ?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/4slS7RLHyYQ/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/4slS7RLHyYQ/hqdefault.jpg"
+  },
+  {
+   "id": "MmoNePNFdiM",
+   "title": "Cooper Flagg Was Dunking On Everybody At EYBL!! 🤯🔥 #shorts",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T01:15:19Z",
+   "duration_seconds": 22,
+   "url": "https://www.youtube.com/shorts/MmoNePNFdiM",
+   "embed_url": "https://www.youtube.com/embed/MmoNePNFdiM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/MmoNePNFdiM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/MmoNePNFdiM/hqdefault.jpg"
+  },
+  {
+   "id": "E7z-hB7E4vc",
+   "title": "Cooper Flagg Splits Two Defenders For A tough Two Hand Slam!! 😤🔥 #shorts",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T00:50:19Z",
+   "duration_seconds": 12,
+   "url": "https://www.youtube.com/shorts/E7z-hB7E4vc",
+   "embed_url": "https://www.youtube.com/embed/E7z-hB7E4vc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/E7z-hB7E4vc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/E7z-hB7E4vc/hqdefault.jpg"
+  },
+  {
+   "id": "Ei7wh-yBiFE",
+   "title": "What Happened to Emoni Bates? His High School Highlights Were Insane!",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T00:00:27Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/Ei7wh-yBiFE",
+   "embed_url": "https://www.youtube.com/embed/Ei7wh-yBiFE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Ei7wh-yBiFE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Ei7wh-yBiFE/hqdefault.jpg"
+  },
+  {
+   "id": "tx0aY776Bdw",
+   "title": "Yakai Craig Got Busy On This Possession",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T00:00:23Z",
+   "duration_seconds": 13,
+   "url": "https://www.youtube.com/shorts/tx0aY776Bdw",
+   "embed_url": "https://www.youtube.com/embed/tx0aY776Bdw?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/tx0aY776Bdw/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/tx0aY776Bdw/hqdefault.jpg"
+  },
   {
    "id": "Af5i_3pPBjM",
    "title": "Cooper Flagg Blows Past The Defense For A Rim Rocker Slam!! 🔥💥 #shorts",
@@ -683,66 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/DaIfOnDuB6c?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/DaIfOnDuB6c/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/DaIfOnDuB6c/hqdefault.jpg"
-  },
-  {
-   "id": "hKkh2Nah3Wo",
-   "title": "BASELINE VIEWS of AJ Burns 😳",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T01:15:18Z",
-   "duration_seconds": 52,
-   "url": "https://www.youtube.com/shorts/hKkh2Nah3Wo",
-   "embed_url": "https://www.youtube.com/embed/hKkh2Nah3Wo?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/hKkh2Nah3Wo/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/hKkh2Nah3Wo/hqdefault.jpg"
-  },
-  {
-   "id": "WH8X7y7UO78",
-   "title": "One bounce, one finish, and the bench lost it",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T01:00:30Z",
-   "duration_seconds": 8,
-   "url": "https://www.youtube.com/shorts/WH8X7y7UO78",
-   "embed_url": "https://www.youtube.com/embed/WH8X7y7UO78?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/WH8X7y7UO78/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WH8X7y7UO78/hqdefault.jpg"
-  },
-  {
-   "id": "69E8s41NVvc",
-   "title": "Tanner Morgan & Pierre Rondo Jr. faces off at Jr. EYBL",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T00:50:15Z",
-   "duration_seconds": 60,
-   "url": "https://www.youtube.com/shorts/69E8s41NVvc",
-   "embed_url": "https://www.youtube.com/embed/69E8s41NVvc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/69E8s41NVvc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/69E8s41NVvc/hqdefault.jpg"
-  },
-  {
-   "id": "pTyAuiv1ZzE",
-   "title": "Juels Rios Handles are RUTHLESS 😳",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T00:45:39Z",
-   "duration_seconds": 59,
-   "url": "https://www.youtube.com/shorts/pTyAuiv1ZzE",
-   "embed_url": "https://www.youtube.com/embed/pTyAuiv1ZzE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/pTyAuiv1ZzE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/pTyAuiv1ZzE/hqdefault.jpg"
-  },
-  {
-   "id": "bdRL4wfLfTU",
-   "title": "Miles Simpson & Baby Luka Are Defining Their Game",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T00:20:35Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/bdRL4wfLfTU",
-   "embed_url": "https://www.youtube.com/embed/bdRL4wfLfTU?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/bdRL4wfLfTU/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/bdRL4wfLfTU/hqdefault.jpg"
   }
  ]
 }
