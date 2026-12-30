@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T01:34:45+00:00",
- "generated_at_et": "Dec 29, 2026 8:34 PM ET",
+ "generated_at_utc": "2026-12-30T02:40:27+00:00",
+ "generated_at_et": "Dec 29, 2026 9:40 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 31,
+  "second": 29
  },
  "shorts": [
+  {
+   "id": "gZV2skah5So",
+   "title": "Yakai Craig Finished Through Contact",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-30T02:30:01Z",
+   "duration_seconds": 19,
+   "url": "https://www.youtube.com/shorts/gZV2skah5So",
+   "embed_url": "https://www.youtube.com/embed/gZV2skah5So?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/gZV2skah5So/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/gZV2skah5So/hqdefault.jpg"
+  },
   {
    "id": "4slS7RLHyYQ",
    "title": "Emoni Bates Was a SHOWSTOPPER in High School!",
@@ -74,7 +86,7 @@
   },
   {
    "id": "tx0aY776Bdw",
-   "title": "Yakai Craig Got Busy On This Possession",
+   "title": "Yakai Craig STEAL & Layup got two points. 🔥",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-30T00:00:23Z",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/NV_Bt9VFP-g?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/NV_Bt9VFP-g/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/NV_Bt9VFP-g/hqdefault.jpg"
-  },
-  {
-   "id": "DaIfOnDuB6c",
-   "title": "Amir Richardson Is Making a Case for Himself",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T01:20:32Z",
-   "duration_seconds": 29,
-   "url": "https://www.youtube.com/shorts/DaIfOnDuB6c",
-   "embed_url": "https://www.youtube.com/embed/DaIfOnDuB6c?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/DaIfOnDuB6c/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/DaIfOnDuB6c/hqdefault.jpg"
   }
  ]
 }
