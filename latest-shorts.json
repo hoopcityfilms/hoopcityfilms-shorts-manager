@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T22:10:41+00:00",
- "generated_at_et": "Dec 30, 2026 5:10 PM ET",
+ "generated_at_utc": "2026-12-30T23:00:54+00:00",
+ "generated_at_et": "Dec 30, 2026 6:00 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 29,
+  "second": 31
  },
  "shorts": [
+  {
+   "id": "C__WvMrTF90",
+   "title": "Livon No. 32 got his shot off right over the defender 😤",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-30T22:45:13Z",
+   "duration_seconds": 13,
+   "url": "https://www.youtube.com/shorts/C__WvMrTF90",
+   "embed_url": "https://www.youtube.com/embed/C__WvMrTF90?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/C__WvMrTF90/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/C__WvMrTF90/hqdefault.jpg"
+  },
   {
    "id": "dOHqXzTt_l0",
    "title": "He took it Coast to coast at MSHTV Camp",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/C64oEWGITSE?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/C64oEWGITSE/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/C64oEWGITSE/hqdefault.jpg"
-  },
-  {
-   "id": "Z33tvA5vwQE",
-   "title": "Before the Bandwagon, There Was Decari Palmer",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-28T23:45:38Z",
-   "duration_seconds": 66,
-   "url": "https://www.youtube.com/shorts/Z33tvA5vwQE",
-   "embed_url": "https://www.youtube.com/embed/Z33tvA5vwQE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/Z33tvA5vwQE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Z33tvA5vwQE/hqdefault.jpg"
   }
  ]
 }
