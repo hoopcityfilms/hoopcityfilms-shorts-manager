@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-31T21:09:33+00:00",
- "generated_at_et": "Dec 31, 2026 4:09 PM ET",
+ "generated_at_utc": "2026-12-31T23:24:29+00:00",
+ "generated_at_et": "Dec 31, 2026 6:24 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 27
  },
  "shorts": [
+  {
+   "id": "Sjjh8lvjrXU",
+   "title": "Heir had him Reaching for Air. 😅",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-31T22:30:00Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/Sjjh8lvjrXU",
+   "embed_url": "https://www.youtube.com/embed/Sjjh8lvjrXU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/Sjjh8lvjrXU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/Sjjh8lvjrXU/hqdefault.jpg"
+  },
   {
    "id": "YpfHe-NkY5Y",
    "title": "40 Yard TD assist IS CRAZY!! 😳🔥",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/GZzthNqGEq8?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/GZzthNqGEq8/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/GZzthNqGEq8/hqdefault.jpg"
-  },
-  {
-   "id": "FFUa-s2uTPk",
-   "title": "Reactions Say It All: Josh Moore Green",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-29T01:15:00Z",
-   "duration_seconds": 58,
-   "url": "https://www.youtube.com/shorts/FFUa-s2uTPk",
-   "embed_url": "https://www.youtube.com/embed/FFUa-s2uTPk?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/FFUa-s2uTPk/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/FFUa-s2uTPk/hqdefault.jpg"
   }
  ]
 }
