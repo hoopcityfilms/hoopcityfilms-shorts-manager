@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-31T03:42:45+00:00",
- "generated_at_et": "Dec 30, 2026 10:42 PM ET",
+ "generated_at_utc": "2026-12-31T05:42:31+00:00",
+ "generated_at_et": "Dec 31, 2026 12:42 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 30
  },
  "shorts": [
+  {
+   "id": "rxcs3swxd3o",
+   "title": "8th Grade Scottie Adkinson Transition Bucket at Made Hoops",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-31T05:29:11Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/rxcs3swxd3o",
+   "embed_url": "https://www.youtube.com/embed/rxcs3swxd3o?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/rxcs3swxd3o/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/rxcs3swxd3o/hqdefault.jpg"
+  },
   {
    "id": "9rfUpE0XqtI",
    "title": "He got straight to a bucket.",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/9fcjwRWketc?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/9fcjwRWketc/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/9fcjwRWketc/hqdefault.jpg"
-  },
-  {
-   "id": "K0EUEZekIdI",
-   "title": "Khyri Tomlinson Grinded Before the Glory",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-29T00:15:19Z",
-   "duration_seconds": 48,
-   "url": "https://www.youtube.com/shorts/K0EUEZekIdI",
-   "embed_url": "https://www.youtube.com/embed/K0EUEZekIdI?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/K0EUEZekIdI/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/K0EUEZekIdI/hqdefault.jpg"
   }
  ]
 }
