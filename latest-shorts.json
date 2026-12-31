@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-31T17:36:00+00:00",
- "generated_at_et": "Dec 31, 2026 12:36 PM ET",
+ "generated_at_utc": "2026-12-31T18:32:45+00:00",
+ "generated_at_et": "Dec 31, 2026 1:32 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -18,12 +18,24 @@
    "subscribe_url": "https://www.youtube.com/@hoopcityfilms2.0?sub_confirmation=1"
   }
  },
- "count": 59,
+ "count": 60,
  "counts_by_channel": {
-  "main": 31,
+  "main": 32,
   "second": 28
  },
  "shorts": [
+  {
+   "id": "WDhoV-zFVbU",
+   "title": "Miles Simpson SHUT THE GYM DOWN 😳😳😳",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-31T18:00:20Z",
+   "duration_seconds": 22,
+   "url": "https://www.youtube.com/shorts/WDhoV-zFVbU",
+   "embed_url": "https://www.youtube.com/embed/WDhoV-zFVbU?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/WDhoV-zFVbU/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/WDhoV-zFVbU/hqdefault.jpg"
+  },
   {
    "id": "L-vNOXIQbpc",
    "title": "Jacobi left the floor and hung on the rim after that one 😤",
