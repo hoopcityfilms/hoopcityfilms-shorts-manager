@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-31T18:32:45+00:00",
- "generated_at_et": "Dec 31, 2026 1:32 PM ET",
+ "generated_at_utc": "2026-12-31T21:09:33+00:00",
+ "generated_at_et": "Dec 31, 2026 4:09 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,34 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 32,
-  "second": 28
+  "main": 33,
+  "second": 27
  },
  "shorts": [
+  {
+   "id": "YpfHe-NkY5Y",
+   "title": "40 Yard TD assist IS CRAZY!! 😳🔥",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-31T20:38:52Z",
+   "duration_seconds": 8,
+   "url": "https://www.youtube.com/shorts/YpfHe-NkY5Y",
+   "embed_url": "https://www.youtube.com/embed/YpfHe-NkY5Y?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/YpfHe-NkY5Y/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/YpfHe-NkY5Y/hqdefault.jpg"
+  },
+  {
+   "id": "pmp3ILWU6N8",
+   "title": "JJ hung on the rim, then came back with a soft one 😮‍💨",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-31T20:30:01Z",
+   "duration_seconds": 9,
+   "url": "https://www.youtube.com/shorts/pmp3ILWU6N8",
+   "embed_url": "https://www.youtube.com/embed/pmp3ILWU6N8?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/pmp3ILWU6N8/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/pmp3ILWU6N8/hqdefault.jpg"
+  },
   {
    "id": "WDhoV-zFVbU",
    "title": "Miles Simpson SHUT THE GYM DOWN 😳😳😳",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/FFUa-s2uTPk?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/FFUa-s2uTPk/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/FFUa-s2uTPk/hqdefault.jpg"
-  },
-  {
-   "id": "4IVxvPRVJtI",
-   "title": "Watch Cannon Washington Evolve",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-29T00:50:26Z",
-   "duration_seconds": 32,
-   "url": "https://www.youtube.com/shorts/4IVxvPRVJtI",
-   "embed_url": "https://www.youtube.com/embed/4IVxvPRVJtI?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/4IVxvPRVJtI/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/4IVxvPRVJtI/hqdefault.jpg"
-  },
-  {
-   "id": "M1Pj7saocSk",
-   "title": "The Story of Zac Randolph, One Play at a Time",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-29T00:45:33Z",
-   "duration_seconds": 52,
-   "url": "https://www.youtube.com/shorts/M1Pj7saocSk",
-   "embed_url": "https://www.youtube.com/embed/M1Pj7saocSk?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/M1Pj7saocSk/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/M1Pj7saocSk/hqdefault.jpg"
   }
  ]
 }
