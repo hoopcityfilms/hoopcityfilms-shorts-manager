@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-31T05:42:31+00:00",
- "generated_at_et": "Dec 31, 2026 12:42 AM ET",
+ "generated_at_utc": "2026-12-31T15:38:06+00:00",
+ "generated_at_et": "Dec 31, 2026 10:38 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 30,
-  "second": 30
+  "main": 31,
+  "second": 29
  },
  "shorts": [
+  {
+   "id": "L-vNOXIQbpc",
+   "title": "Jacobi left the floor and hung on the rim after that one 😤",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-31T15:00:33Z",
+   "duration_seconds": 10,
+   "url": "https://www.youtube.com/shorts/L-vNOXIQbpc",
+   "embed_url": "https://www.youtube.com/embed/L-vNOXIQbpc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/L-vNOXIQbpc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/L-vNOXIQbpc/hqdefault.jpg"
+  },
   {
    "id": "rxcs3swxd3o",
    "title": "8th Grade Scottie Adkinson Transition Bucket at Made Hoops",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/M1Pj7saocSk?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/M1Pj7saocSk/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/M1Pj7saocSk/hqdefault.jpg"
-  },
-  {
-   "id": "9fcjwRWketc",
-   "title": "Looking for Your Next Favorite Player? Try Kayo Griffin 👀",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-29T00:20:26Z",
-   "duration_seconds": 56,
-   "url": "https://www.youtube.com/shorts/9fcjwRWketc",
-   "embed_url": "https://www.youtube.com/embed/9fcjwRWketc?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/9fcjwRWketc/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9fcjwRWketc/hqdefault.jpg"
   }
  ]
 }
