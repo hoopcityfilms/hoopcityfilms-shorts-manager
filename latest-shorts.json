@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-31T01:49:01+00:00",
- "generated_at_et": "Dec 30, 2026 8:49 PM ET",
+ "generated_at_utc": "2026-12-31T03:42:45+00:00",
+ "generated_at_et": "Dec 30, 2026 10:42 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -18,12 +18,24 @@
    "subscribe_url": "https://www.youtube.com/@hoopcityfilms2.0?sub_confirmation=1"
   }
  },
- "count": 59,
+ "count": 60,
  "counts_by_channel": {
-  "main": 29,
+  "main": 30,
   "second": 30
  },
  "shorts": [
+  {
+   "id": "9rfUpE0XqtI",
+   "title": "He got straight to a bucket.",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2026-12-31T03:30:13Z",
+   "duration_seconds": 11,
+   "url": "https://www.youtube.com/shorts/9rfUpE0XqtI",
+   "embed_url": "https://www.youtube.com/embed/9rfUpE0XqtI?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/9rfUpE0XqtI/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9rfUpE0XqtI/hqdefault.jpg"
+  },
   {
    "id": "C__WvMrTF90",
    "title": "Livon No. 32 got his shot off right over the defender 😤",
