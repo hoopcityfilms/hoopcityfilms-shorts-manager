@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-30T23:00:54+00:00",
- "generated_at_et": "Dec 30, 2026 6:00 PM ET",
+ "generated_at_utc": "2026-12-31T00:37:18+00:00",
+ "generated_at_et": "Dec 30, 2026 7:37 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 31
  },
  "shorts": [
+  {
+   "id": "-HClYa_y6es",
+   "title": "Emoni Bates High School Raw Highlights Hit Different",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2026-12-31T00:30:30Z",
+   "duration_seconds": 59,
+   "url": "https://www.youtube.com/shorts/-HClYa_y6es",
+   "embed_url": "https://www.youtube.com/embed/-HClYa_y6es?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/-HClYa_y6es/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/-HClYa_y6es/hqdefault.jpg"
+  },
   {
    "id": "C__WvMrTF90",
    "title": "Livon No. 32 got his shot off right over the defender 😤",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/K0EUEZekIdI?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/K0EUEZekIdI/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/K0EUEZekIdI/hqdefault.jpg"
-  },
-  {
-   "id": "C64oEWGITSE",
-   "title": "Tyson Darko's Motor Never Stops",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-28T23:50:18Z",
-   "duration_seconds": 59,
-   "url": "https://www.youtube.com/shorts/C64oEWGITSE",
-   "embed_url": "https://www.youtube.com/embed/C64oEWGITSE?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/C64oEWGITSE/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/C64oEWGITSE/hqdefault.jpg"
   }
  ]
 }
