@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2027-01-01T18:32:38+00:00",
- "generated_at_et": "Jan 1, 2027 1:32 PM ET",
+ "generated_at_utc": "2027-01-01T23:03:34+00:00",
+ "generated_at_et": "Jan 1, 2027 6:03 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 27
  },
  "shorts": [
+  {
+   "id": "mlvBqVy4cuM",
+   "title": "Deloni Pughsley NEVER backed down! 😤",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2027-01-01T22:30:17Z",
+   "duration_seconds": 30,
+   "url": "https://www.youtube.com/shorts/mlvBqVy4cuM",
+   "embed_url": "https://www.youtube.com/embed/mlvBqVy4cuM?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/mlvBqVy4cuM/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/mlvBqVy4cuM/hqdefault.jpg"
+  },
   {
    "id": "0CLhiFJ3VCA",
    "title": "This was disrespectful 😳 : Tavon King",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/d_HLoylxAao?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/d_HLoylxAao/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/d_HLoylxAao/hqdefault.jpg"
-  },
-  {
-   "id": "zk5pEEHPRRA",
-   "title": "Kobe Morgan is the BEST Player in 2035! 😮‍💨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-29T02:45:34Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/zk5pEEHPRRA",
-   "embed_url": "https://www.youtube.com/embed/zk5pEEHPRRA?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/zk5pEEHPRRA/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/zk5pEEHPRRA/hqdefault.jpg"
   }
  ]
 }
