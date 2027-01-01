@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2027-01-01T17:56:35+00:00",
- "generated_at_et": "Jan 1, 2027 12:56 PM ET",
+ "generated_at_utc": "2027-01-01T18:32:38+00:00",
+ "generated_at_et": "Jan 1, 2027 1:32 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,34 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 34,
-  "second": 26
+  "main": 33,
+  "second": 27
  },
  "shorts": [
+  {
+   "id": "0CLhiFJ3VCA",
+   "title": "This was disrespectful 😳 : Tavon King",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2027-01-01T18:08:44Z",
+   "duration_seconds": 19,
+   "url": "https://www.youtube.com/shorts/0CLhiFJ3VCA",
+   "embed_url": "https://www.youtube.com/embed/0CLhiFJ3VCA?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/0CLhiFJ3VCA/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/0CLhiFJ3VCA/hqdefault.jpg"
+  },
+  {
+   "id": "u6BEWg7srKo",
+   "title": "Team United Read the Defense and Buried These 2026 Throwback Jumpers 🏀",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2027-01-01T18:00:26Z",
+   "duration_seconds": 17,
+   "url": "https://www.youtube.com/shorts/u6BEWg7srKo",
+   "embed_url": "https://www.youtube.com/embed/u6BEWg7srKo?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/u6BEWg7srKo/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/u6BEWg7srKo/hqdefault.jpg"
+  },
   {
    "id": "4JMLuUEAfHc",
    "title": "Jet Academy Team is NO Joke!",
@@ -719,30 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/zk5pEEHPRRA?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/zk5pEEHPRRA/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/zk5pEEHPRRA/hqdefault.jpg"
-  },
-  {
-   "id": "A-ZbxgPOebs",
-   "title": "Enzo Plays With a Different Kind of Confidence",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-29T02:20:32Z",
-   "duration_seconds": 64,
-   "url": "https://www.youtube.com/shorts/A-ZbxgPOebs",
-   "embed_url": "https://www.youtube.com/embed/A-ZbxgPOebs?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/A-ZbxgPOebs/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/A-ZbxgPOebs/hqdefault.jpg"
-  },
-  {
-   "id": "w3EUVyejXjo",
-   "title": "Jordan McDaniel is a PROBLEM. 💯",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-29T02:00:30Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/w3EUVyejXjo",
-   "embed_url": "https://www.youtube.com/embed/w3EUVyejXjo?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/w3EUVyejXjo/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/w3EUVyejXjo/hqdefault.jpg"
   }
  ]
 }
