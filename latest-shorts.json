@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2026-12-31T23:24:29+00:00",
- "generated_at_et": "Dec 31, 2026 6:24 PM ET",
+ "generated_at_utc": "2027-01-01T04:51:51+00:00",
+ "generated_at_et": "Dec 31, 2026 11:51 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 27
  },
  "shorts": [
+  {
+   "id": "g_o2h7J4RKE",
+   "title": "Kam Mercer and Shawn Foster USED to be a killer backcourt‼️",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2027-01-01T04:12:59Z",
+   "duration_seconds": 10,
+   "url": "https://www.youtube.com/shorts/g_o2h7J4RKE",
+   "embed_url": "https://www.youtube.com/embed/g_o2h7J4RKE?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/g_o2h7J4RKE/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/g_o2h7J4RKE/hqdefault.jpg"
+  },
   {
    "id": "Sjjh8lvjrXU",
    "title": "Heir had him Reaching for Air. 😅",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/5KWVri6M6RM?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/5KWVri6M6RM/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/5KWVri6M6RM/hqdefault.jpg"
-  },
-  {
-   "id": "GZzthNqGEq8",
-   "title": "Terry Holt Jr. Is a Product of Countless Gym Hours",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-29T01:20:27Z",
-   "duration_seconds": 61,
-   "url": "https://www.youtube.com/shorts/GZzthNqGEq8",
-   "embed_url": "https://www.youtube.com/embed/GZzthNqGEq8?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/GZzthNqGEq8/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/GZzthNqGEq8/hqdefault.jpg"
   }
  ]
 }
