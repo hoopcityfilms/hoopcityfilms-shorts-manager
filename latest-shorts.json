@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2027-01-01T04:51:51+00:00",
- "generated_at_et": "Dec 31, 2026 11:51 PM ET",
+ "generated_at_utc": "2027-01-01T14:17:38+00:00",
+ "generated_at_et": "Jan 1, 2027 9:17 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -20,10 +20,22 @@
  },
  "count": 60,
  "counts_by_channel": {
-  "main": 33,
-  "second": 27
+  "main": 34,
+  "second": 26
  },
  "shorts": [
+  {
+   "id": "4JMLuUEAfHc",
+   "title": "Jet Academy Kept the Perimeter Shots Falling in This Throwback 🏀",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2027-01-01T14:00:39Z",
+   "duration_seconds": null,
+   "url": "https://www.youtube.com/shorts/4JMLuUEAfHc",
+   "embed_url": "https://www.youtube.com/embed/4JMLuUEAfHc?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/4JMLuUEAfHc/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/4JMLuUEAfHc/hqdefault.jpg"
+  },
   {
    "id": "g_o2h7J4RKE",
    "title": "Kam Mercer and Shawn Foster USED to be a killer backcourt‼️",
@@ -38,7 +50,7 @@
   },
   {
    "id": "Sjjh8lvjrXU",
-   "title": "Heir had him Reaching for Air. 😅",
+   "title": "Heir Had Him Reaching for Air 😅",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-31T22:30:00Z",
@@ -50,7 +62,7 @@
   },
   {
    "id": "YpfHe-NkY5Y",
-   "title": "40 Yard TD assist IS CRAZY!! 😳🔥",
+   "title": "40-Yard TD Assist Is Crazy! 😳🔥",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-31T20:38:52Z",
@@ -98,7 +110,7 @@
   },
   {
    "id": "rxcs3swxd3o",
-   "title": "8th Grade Scottie Adkinson Transition Bucket at Made Hoops",
+   "title": "8th Grader Scottie Adkinson Transition Bucket at MADE Hoops",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-31T05:29:11Z",
@@ -158,7 +170,7 @@
   },
   {
    "id": "Fzehg4XTB0w",
-   "title": "Cooper Flag walks into a Calming three pointer…",
+   "title": "Cooper Flagg Walks Into a Smooth Three-Pointer",
    "channel": "second",
    "channel_label": "HoopCityFilms 2.0",
    "published_at": "2026-12-30T19:45:22Z",
@@ -422,7 +434,7 @@
   },
   {
    "id": "E7z-hB7E4vc",
-   "title": "Cooper Flagg Splits Two Defenders For A tough Two Hand Slam!! 😤🔥 #shorts",
+   "title": "Cooper Flagg Splits Two Defenders for a Tough Two-Hand Slam! 😤🔥",
    "channel": "second",
    "channel_label": "HoopCityFilms 2.0",
    "published_at": "2026-12-30T00:50:19Z",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/w3EUVyejXjo?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/w3EUVyejXjo/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/w3EUVyejXjo/hqdefault.jpg"
-  },
-  {
-   "id": "5KWVri6M6RM",
-   "title": "DJ Parker Paints on the Court 🏀",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-29T01:50:22Z",
-   "duration_seconds": 49,
-   "url": "https://www.youtube.com/shorts/5KWVri6M6RM",
-   "embed_url": "https://www.youtube.com/embed/5KWVri6M6RM?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/5KWVri6M6RM/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/5KWVri6M6RM/hqdefault.jpg"
   }
  ]
 }
