@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2027-01-02T06:34:28+00:00",
- "generated_at_et": "Jan 2, 2027 1:34 AM ET",
+ "generated_at_utc": "2027-01-02T14:25:15+00:00",
+ "generated_at_et": "Jan 2, 2027 9:25 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 27
  },
  "shorts": [
+  {
+   "id": "2OZvnKWbMTg",
+   "title": "Packed AAU gym, and Amir Richardson is right in the middle of it 👀",
+   "channel": "main",
+   "channel_label": "HOOPCITYFILMS",
+   "published_at": "2027-01-02T14:00:00Z",
+   "duration_seconds": 70,
+   "url": "https://www.youtube.com/shorts/2OZvnKWbMTg",
+   "embed_url": "https://www.youtube.com/embed/2OZvnKWbMTg?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/2OZvnKWbMTg/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/2OZvnKWbMTg/hqdefault.jpg"
+  },
   {
    "id": "mlvBqVy4cuM",
    "title": "Deloni Pughsley NEVER backed down! 😤",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/7_bQiic__Ts?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/7_bQiic__Ts/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/7_bQiic__Ts/hqdefault.jpg"
-  },
-  {
-   "id": "d_HLoylxAao",
-   "title": "That contest didn't bother Drive Nation one bit 😮‍💨",
-   "channel": "main",
-   "channel_label": "HOOPCITYFILMS",
-   "published_at": "2026-12-29T12:00:09Z",
-   "duration_seconds": 12,
-   "url": "https://www.youtube.com/shorts/d_HLoylxAao",
-   "embed_url": "https://www.youtube.com/embed/d_HLoylxAao?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/d_HLoylxAao/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/d_HLoylxAao/hqdefault.jpg"
   }
  ]
 }
