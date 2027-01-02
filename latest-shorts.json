@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2027-01-02T16:31:56+00:00",
- "generated_at_et": "Jan 2, 2027 11:31 AM ET",
+ "generated_at_utc": "2027-01-02T17:21:49+00:00",
+ "generated_at_et": "Jan 2, 2027 12:21 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -38,7 +38,7 @@
   },
   {
    "id": "2OZvnKWbMTg",
-   "title": "Packed AAU gym, and Amir Richardson is right in the middle of it 👀",
+   "title": "Amir Richardson was right in the middle Jr. EYBL WORKING.",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2027-01-02T14:00:00Z",
