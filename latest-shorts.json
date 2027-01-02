@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2027-01-02T14:25:15+00:00",
- "generated_at_et": "Jan 2, 2027 9:25 AM ET",
+ "generated_at_utc": "2027-01-02T16:31:56+00:00",
+ "generated_at_et": "Jan 2, 2027 11:31 AM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -24,6 +24,18 @@
   "second": 27
  },
  "shorts": [
+  {
+   "id": "AZlr64DF_bw",
+   "title": "AB Elite 2028 went on a RUN…",
+   "channel": "second",
+   "channel_label": "HoopCityFilms 2.0",
+   "published_at": "2027-01-02T16:00:15Z",
+   "duration_seconds": 16,
+   "url": "https://www.youtube.com/shorts/AZlr64DF_bw",
+   "embed_url": "https://www.youtube.com/embed/AZlr64DF_bw?autoplay=1&rel=0&playsinline=1",
+   "thumbnail_url": "https://i.ytimg.com/vi/AZlr64DF_bw/oar2.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/AZlr64DF_bw/hqdefault.jpg"
+  },
   {
    "id": "2OZvnKWbMTg",
    "title": "Packed AAU gym, and Amir Richardson is right in the middle of it 👀",
@@ -62,7 +74,7 @@
   },
   {
    "id": "u6BEWg7srKo",
-   "title": "Team United Read the Defense and Buried These 2026 Throwback Jumpers 🏀",
+   "title": "Team United went on a run at EYBL Super Regional",
    "channel": "second",
    "channel_label": "HoopCityFilms 2.0",
    "published_at": "2027-01-01T18:00:26Z",
@@ -731,18 +743,6 @@
    "embed_url": "https://www.youtube.com/embed/jbbCoOVtxAg?autoplay=1&rel=0&playsinline=1",
    "thumbnail_url": "https://i.ytimg.com/vi/jbbCoOVtxAg/oar2.jpg",
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/jbbCoOVtxAg/hqdefault.jpg"
-  },
-  {
-   "id": "7_bQiic__Ts",
-   "title": "TEAMWORK 🔥",
-   "channel": "second",
-   "channel_label": "HoopCityFilms 2.0",
-   "published_at": "2026-12-29T12:15:31Z",
-   "duration_seconds": null,
-   "url": "https://www.youtube.com/shorts/7_bQiic__Ts",
-   "embed_url": "https://www.youtube.com/embed/7_bQiic__Ts?autoplay=1&rel=0&playsinline=1",
-   "thumbnail_url": "https://i.ytimg.com/vi/7_bQiic__Ts/oar2.jpg",
-   "thumbnail_fallback_url": "https://i.ytimg.com/vi/7_bQiic__Ts/hqdefault.jpg"
   }
  ]
 }
