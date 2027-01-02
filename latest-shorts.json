@@ -1,7 +1,7 @@
 {
  "schema": "hcf-daily-shorts/v1",
- "generated_at_utc": "2027-01-01T23:03:34+00:00",
- "generated_at_et": "Jan 1, 2027 6:03 PM ET",
+ "generated_at_utc": "2027-01-02T03:36:55+00:00",
+ "generated_at_et": "Jan 1, 2027 10:36 PM ET",
  "source": "YouTube public channel RSS feeds + oEmbed (no API key)",
  "filter": "public RSS upload, true Short (/shorts/<id> returns 200), oEmbed 200 (public + embeddable)",
  "channels": {
@@ -458,7 +458,7 @@
   },
   {
    "id": "MmoNePNFdiM",
-   "title": "Cooper Flagg Was Dunking On Everybody At EYBL!! 🤯🔥 #shorts",
+   "title": "Cooper Flagg Was Dunking on Everybody at EYBL! 🤯🔥",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-30T01:15:19Z",
@@ -494,7 +494,7 @@
   },
   {
    "id": "tx0aY776Bdw",
-   "title": "Yakai Craig STEAL & Layup got two points. 🔥",
+   "title": "Yakai Craig Steals It and Finishes the Layup 🔥",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-30T00:00:23Z",
@@ -506,7 +506,7 @@
   },
   {
    "id": "Af5i_3pPBjM",
-   "title": "Cooper Flagg Blows Past The Defense For A Rim Rocker Slam!! 🔥💥 #shorts",
+   "title": "Cooper Flagg Blows Past the Defense for a Rim-Rocker Slam! 🔥💥",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-29T23:00:26Z",
@@ -578,7 +578,7 @@
   },
   {
    "id": "Qh81uUzpLbA",
-   "title": "Masked Cooper Flagg Swings On The Rim After Monster Dunk!! 🤯🔥 #shorts",
+   "title": "Masked Cooper Flagg Swings on the Rim After Monster Dunk! 🤯🔥",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-29T20:00:30Z",
@@ -710,7 +710,7 @@
   },
   {
    "id": "jbbCoOVtxAg",
-   "title": "6th Graders RAN a Offense like pros! 😳",
+   "title": "6th Graders Ran an Offense Like Pros! 😳",
    "channel": "main",
    "channel_label": "HOOPCITYFILMS",
    "published_at": "2026-12-29T12:30:29Z",
